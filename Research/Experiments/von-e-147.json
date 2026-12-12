@@ -1,0 +1,12 @@
+{
+  "experiment": "VON-E-147",
+  "patterns_enumerated": 4096,
+  "realisable": 24,
+  "det_distribution": {
+    "0": 24
+  },
+  "max_abs_det": 0,
+  "realisable_with_abs_det_ge_2": 0,
+  "examples": [],
+  "verdict": "nonzero realisable_with_abs_det_ge_2 refutes |det| <= 1 for 4x4 principal minors of membership matrices"
+}

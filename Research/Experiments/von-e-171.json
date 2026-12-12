@@ -1,0 +1,13 @@
+{
+  "found": true,
+  "target_det_exact": 9,
+  "n_nodes": 19,
+  "rows_and_cols_distinct": true,
+  "minor_equals_target": true,
+  "minor_det_exact": 9,
+  "extensional": true,
+  "irreflexive": true,
+  "rank_strict": true,
+  "closed_under_members": true,
+  "verdict": "minor_equals_target with det 9 => closures attain the unrestricted 0/1 maximum at k = 6"
+}

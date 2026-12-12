@@ -1,0 +1,27 @@
+{
+  "sets": 200,
+  "n": [
+    7,
+    8
+  ],
+  "rank_equals_max_matching": 183,
+  "mismatches": 17,
+  "examples": [
+    {
+      "n": 7,
+      "rank": 4,
+      "matching": 5
+    },
+    {
+      "n": 7,
+      "rank": 4,
+      "matching": 5
+    },
+    {
+      "n": 7,
+      "rank": 4,
+      "matching": 5
+    }
+  ],
+  "identity_holds": false
+}

@@ -1,0 +1,52 @@
+{
+ "widths": [
+  5,
+  6,
+  7,
+  8
+ ],
+ "rows": [
+  {
+   "width": 5,
+   "rank_hi": 4,
+   "rank_lo": 3,
+   "gap": 1,
+   "delta": 3,
+   "slack_delta_minus_gap": 2,
+   "x": 17,
+   "y": 12
+  },
+  {
+   "width": 6,
+   "rank_hi": 5,
+   "rank_lo": 4,
+   "gap": 1,
+   "delta": 3,
+   "slack_delta_minus_gap": 2,
+   "x": 65537,
+   "y": 24
+  },
+  {
+   "width": 7,
+   "rank_hi": 5,
+   "rank_lo": 4,
+   "gap": 1,
+   "delta": 4,
+   "slack_delta_minus_gap": 3,
+   "x": 65544,
+   "y": 56
+  },
+  {
+   "width": 8,
+   "rank_hi": 5,
+   "rank_lo": 4,
+   "gap": 1,
+   "delta": 4,
+   "slack_delta_minus_gap": 3,
+   "x": 65576,
+   "y": 120
+  }
+ ],
+ "violations": 0,
+ "tight_cases": []
+}

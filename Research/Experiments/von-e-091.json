@@ -1,0 +1,297 @@
+{
+  "profiles_tested": 14,
+  "all_connected_using_informative_only": false,
+  "disconnected": [
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      3,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      4,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      2,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      10,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      11,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      12,
+      1
+    ]
+  ],
+  "small_disconnected_detail": [
+    {
+      "profile": [
+        1,
+        1,
+        1
+      ],
+      "size": 2,
+      "informative_edges": 0,
+      "components_informative_only": 2,
+      "connected": false
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "size": 8,
+      "informative_edges": 0,
+      "components_informative_only": 8,
+      "connected": false
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "size": 64,
+      "informative_edges": 0,
+      "components_informative_only": 64,
+      "connected": false
+    }
+  ],
+  "detail": [
+    {
+      "profile": [
+        1
+      ],
+      "size": 1,
+      "informative_edges": 0,
+      "components_informative_only": 1,
+      "connected": true
+    },
+    {
+      "profile": [
+        1,
+        1
+      ],
+      "size": 1,
+      "informative_edges": 0,
+      "components_informative_only": 1,
+      "connected": true
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1
+      ],
+      "size": 2,
+      "informative_edges": 0,
+      "components_informative_only": 2,
+      "connected": false
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "size": 8,
+      "informative_edges": 0,
+      "components_informative_only": 8,
+      "connected": false
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "size": 64,
+      "informative_edges": 0,
+      "components_informative_only": 64,
+      "connected": false
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "size": 96,
+      "informative_edges": 0,
+      "components_informative_only": 96,
+      "connected": false
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1,
+        3,
+        1
+      ],
+      "size": 64,
+      "informative_edges": 0,
+      "components_informative_only": 64,
+      "connected": false
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1,
+        4,
+        1
+      ],
+      "size": 16,
+      "informative_edges": 0,
+      "components_informative_only": 16,
+      "connected": false
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "size": 4,
+      "informative_edges": 0,
+      "components_informative_only": 4,
+      "connected": false
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "size": 128,
+      "informative_edges": 64,
+      "components_informative_only": 64,
+      "connected": false
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "size": 960,
+      "informative_edges": 1088,
+      "components_informative_only": 160,
+      "connected": false
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        10,
+        1
+      ],
+      "size": 1056,
+      "informative_edges": 1280,
+      "components_informative_only": 160,
+      "connected": false
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        11,
+        1
+      ],
+      "size": 192,
+      "informative_edges": 128,
+      "components_informative_only": 64,
+      "connected": false
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        12,
+        1
+      ],
+      "size": 16,
+      "informative_edges": 0,
+      "components_informative_only": 16,
+      "connected": false
+    }
+  ]
+}

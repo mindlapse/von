@@ -1,0 +1,95 @@
+{
+ "by_size": [
+  {
+   "size": 0,
+   "max_rank": 0,
+   "rank_le_size": true
+  },
+  {
+   "size": 1,
+   "max_rank": 1,
+   "rank_le_size": true
+  },
+  {
+   "size": 2,
+   "max_rank": 2,
+   "rank_le_size": true
+  },
+  {
+   "size": 3,
+   "max_rank": 3,
+   "rank_le_size": true
+  },
+  {
+   "size": 4,
+   "max_rank": 4,
+   "rank_le_size": true
+  },
+  {
+   "size": 5,
+   "max_rank": 5,
+   "rank_le_size": true
+  },
+  {
+   "size": 6,
+   "max_rank": 5,
+   "rank_le_size": true
+  },
+  {
+   "size": 7,
+   "max_rank": 5,
+   "rank_le_size": true
+  },
+  {
+   "size": 8,
+   "max_rank": 5,
+   "rank_le_size": true
+  },
+  {
+   "size": 9,
+   "max_rank": 5,
+   "rank_le_size": true
+  },
+  {
+   "size": 10,
+   "max_rank": 5,
+   "rank_le_size": true
+  },
+  {
+   "size": 11,
+   "max_rank": 5,
+   "rank_le_size": true
+  },
+  {
+   "size": 12,
+   "max_rank": 5,
+   "rank_le_size": true
+  },
+  {
+   "size": 13,
+   "max_rank": 5,
+   "rank_le_size": true
+  },
+  {
+   "size": 14,
+   "max_rank": 5,
+   "rank_le_size": true
+  },
+  {
+   "size": 15,
+   "max_rank": 5,
+   "rank_le_size": true
+  },
+  {
+   "size": 16,
+   "max_rank": 5,
+   "rank_le_size": true
+  },
+  {
+   "size": 17,
+   "max_rank": 5,
+   "rank_le_size": true
+  }
+ ],
+ "violations": []
+}

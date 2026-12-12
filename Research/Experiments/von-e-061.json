@@ -1,0 +1,78 @@
+{
+  "no_repeat_sets": 76,
+  "no_repeat_all_nullity_1": true,
+  "variantA_agree": 24,
+  "variantA_disagree": 65436,
+  "variantA_examples": [
+    [
+      2,
+      1,
+      [
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    ],
+    [
+      2,
+      1,
+      [
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    ],
+    [
+      2,
+      1,
+      [
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    ]
+  ],
+  "variantB_agree": 0,
+  "variantB_disagree": 65460,
+  "variantB_examples": [
+    [
+      2,
+      3,
+      [
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    ],
+    [
+      2,
+      3,
+      [
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    ],
+    [
+      2,
+      3,
+      [
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    ]
+  ]
+}

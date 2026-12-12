@@ -1,0 +1,94 @@
+{
+  "rank_equals_matching": {
+    "count": 83,
+    "nullity": {
+      "2": 63,
+      "3": 20
+    },
+    "max_level": {
+      "2": 73,
+      "3": 10
+    },
+    "n_repeated_levels": {
+      "1": 10,
+      "2": 73
+    }
+  },
+  "rank_below_matching": {
+    "count": 17,
+    "nullity": {
+      "3": 17
+    },
+    "max_level": {
+      "2": 17
+    },
+    "n_repeated_levels": {
+      "2": 17
+    }
+  },
+  "nullity_one_implies_equality": true,
+  "nullity_gt_one_always_fails": false,
+  "mismatch_nullities": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "mismatch_profiles": [
+    [
+      1,
+      1,
+      2,
+      2,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      2,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      2,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      2,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      2,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      2,
+      1
+    ]
+  ]
+}

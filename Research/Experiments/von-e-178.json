@@ -1,0 +1,52 @@
+{
+  "2": {
+    "cost_distribution": {
+      "2": 4,
+      "3": 10,
+      "4": 2
+    },
+    "max": 4,
+    "pattern_failures": 0,
+    "bound_2k": 4,
+    "rows_only": 2
+  },
+  "3": {
+    "cost_distribution": {
+      "3": 27,
+      "4": 185,
+      "5": 240,
+      "6": 60
+    },
+    "max": 6,
+    "pattern_failures": 0,
+    "bound_2k": 6,
+    "rows_only": 3
+  },
+  "4": {
+    "cost_distribution": {
+      "4": 256,
+      "5": 4428,
+      "6": 19932,
+      "7": 29040,
+      "8": 11880
+    },
+    "max": 8,
+    "pattern_failures": 0,
+    "bound_2k": 8,
+    "rows_only": 4
+  },
+  "5": {
+    "cost_distribution": {
+      "5": 3125,
+      "6": 125577,
+      "7": 1537380,
+      "8": 7458750,
+      "9": 14742000,
+      "10": 9687600
+    },
+    "max": 10,
+    "pattern_failures": 0,
+    "bound_2k": 10,
+    "rows_only": 5
+  }
+}

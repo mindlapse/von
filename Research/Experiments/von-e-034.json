@@ -1,0 +1,42 @@
+{
+  "population": 65536,
+  "violations_level_bound": 0,
+  "violations_sufficiency": 0,
+  "singleton_levels_but_not_clique": 71,
+  "examples": [
+    {
+      "width": 3,
+      "E": 2,
+      "clique": 3,
+      "ranks": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "width": 4,
+      "E": 3,
+      "clique": 6,
+      "ranks": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "width": 5,
+      "E": 4,
+      "clique": 10,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "note": "incomparability is not only a same-level phenomenon; the level-profile bound is necessary, not sufficient"
+}

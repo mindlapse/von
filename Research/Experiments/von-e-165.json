@@ -1,0 +1,10 @@
+{
+  "experiment": "VON-E-165",
+  "n": 7,
+  "trials": 30000,
+  "best_by_submatrix_size": {
+    "4": 3,
+    "5": 4
+  },
+  "verdict": "4 anywhere at n=7 supports max = n-3; 3 everywhere means the growth is not n-3"
+}

@@ -1,0 +1,7 @@
+{
+  "experiment": "VON-E-157",
+  "triples_tried": 192,
+  "rejected": 192,
+  "witness": null,
+  "verdict": "a transitively-closed witness refutes TU for closures; none means the constraints really do forbid it at this radius"
+}

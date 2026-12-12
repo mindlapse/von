@@ -1,0 +1,16 @@
+{
+  "experiment": "VON-E-168",
+  "trials": {
+    "9": 1200,
+    "10": 500
+  },
+  "best_abs_det_by_size": {
+    "6": 7,
+    "7": 9
+  },
+  "prediction_k_minus_1": {
+    "6": 5,
+    "7": 6
+  },
+  "verdict": "any best_abs_det above k-1 refutes the ceiling |det| <= k-1"
+}

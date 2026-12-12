@@ -1,0 +1,62 @@
+{
+ "sets_below_rank_5": 65536,
+ "widths_considered": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "min_distortion_by_rank_pair": {
+  "0-0": 0,
+  "1-1": 0,
+  "2-2": 0,
+  "3-3": 0,
+  "3-4": 1,
+  "4-4": 0
+ },
+ "violations_rank_gap": 0,
+ "example_a": [],
+ "violations_height_L1": 8,
+ "example_b": [
+  [
+   12,
+   132,
+   1,
+   2
+  ],
+  [
+   12,
+   1032,
+   1,
+   2
+  ],
+  [
+   13,
+   133,
+   1,
+   2
+  ]
+ ],
+ "violations_two_rank_gap": 8,
+ "example_c": [
+  [
+   12,
+   132,
+   1,
+   2
+  ],
+  [
+   12,
+   1032,
+   1,
+   2
+  ],
+  [
+   13,
+   133,
+   1,
+   2
+  ]
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "experiment": "VON-E-136",
+  "fibres_with_E_range": 36,
+  "swap_unit_steps_connect_extremes": 0,
+  "swap_or_toggle_connects": 36,
+  "failures": [],
+  "verdict": "if swap_or_toggle_connects == fibres_with_E_range, contiguity has a mechanism"
+}

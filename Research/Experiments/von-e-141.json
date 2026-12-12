@@ -1,0 +1,7 @@
+{
+  "experiment": "VON-E-141",
+  "fibres": 41,
+  "failures": 0,
+  "examples": [],
+  "verdict": "zero failures makes E_min closed-form in the profile and completes the extremal analysis"
+}

@@ -1,0 +1,20 @@
+{
+  "experiment": "VON-E-151",
+  "witness_transitivity_violations": 2,
+  "submatrices_checked": 287444,
+  "max_abs_det_transitive": 1,
+  "witness": {
+    "n": 7,
+    "size": 2,
+    "rows": [
+      0,
+      2
+    ],
+    "cols": [
+      0,
+      1
+    ],
+    "det": -1
+  },
+  "verdict": "if witness_transitivity_violations > 0 the -000199 witness is unrealisable; if max_abs_det_transitive == 1 the closure matrix is TU-like"
+}

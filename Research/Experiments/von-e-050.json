@@ -1,0 +1,172 @@
+[
+ {
+  "width": 1,
+  "count": 1,
+  "min_rank": 0,
+  "max_rank": 0,
+  "max_nullity": 1,
+  "min_set_rank": 0,
+  "tower_inv": 0,
+  "min_rank_eq_set_rank": true
+ },
+ {
+  "width": 2,
+  "count": 1,
+  "min_rank": 1,
+  "max_rank": 1,
+  "max_nullity": 1,
+  "min_set_rank": 1,
+  "tower_inv": 1,
+  "min_rank_eq_set_rank": true
+ },
+ {
+  "width": 3,
+  "count": 2,
+  "min_rank": 2,
+  "max_rank": 2,
+  "max_nullity": 1,
+  "min_set_rank": 2,
+  "tower_inv": 2,
+  "min_rank_eq_set_rank": true
+ },
+ {
+  "width": 4,
+  "count": 8,
+  "min_rank": 3,
+  "max_rank": 3,
+  "max_nullity": 1,
+  "min_set_rank": 3,
+  "tower_inv": 2,
+  "min_rank_eq_set_rank": true
+ },
+ {
+  "width": 5,
+  "count": 68,
+  "min_rank": 3,
+  "max_rank": 4,
+  "max_nullity": 2,
+  "min_set_rank": 3,
+  "tower_inv": 3,
+  "min_rank_eq_set_rank": true
+ },
+ {
+  "width": 6,
+  "count": 224,
+  "min_rank": 4,
+  "max_rank": 4,
+  "max_nullity": 2,
+  "min_set_rank": 4,
+  "tower_inv": 3,
+  "min_rank_eq_set_rank": true
+ },
+ {
+  "width": 7,
+  "count": 1024,
+  "min_rank": 4,
+  "max_rank": 5,
+  "max_nullity": 3,
+  "min_set_rank": 4,
+  "tower_inv": 3,
+  "min_rank_eq_set_rank": true
+ },
+ {
+  "width": 8,
+  "count": 3472,
+  "min_rank": 4,
+  "max_rank": 5,
+  "max_nullity": 4,
+  "min_set_rank": 4,
+  "tower_inv": 3,
+  "min_rank_eq_set_rank": true
+ },
+ {
+  "width": 9,
+  "count": 7904,
+  "min_rank": 4,
+  "max_rank": 5,
+  "max_nullity": 5,
+  "min_set_rank": 4,
+  "tower_inv": 3,
+  "min_rank_eq_set_rank": true
+ },
+ {
+  "width": 10,
+  "count": 12672,
+  "min_rank": 5,
+  "max_rank": 5,
+  "max_nullity": 5,
+  "min_set_rank": 4,
+  "tower_inv": 3,
+  "min_rank_eq_set_rank": false
+ },
+ {
+  "width": 11,
+  "count": 14784,
+  "min_rank": 5,
+  "max_rank": 5,
+  "max_nullity": 6,
+  "min_set_rank": 4,
+  "tower_inv": 3,
+  "min_rank_eq_set_rank": false
+ },
+ {
+  "width": 12,
+  "count": 12672,
+  "min_rank": 5,
+  "max_rank": 5,
+  "max_nullity": 7,
+  "min_set_rank": 4,
+  "tower_inv": 3,
+  "min_rank_eq_set_rank": false
+ },
+ {
+  "width": 13,
+  "count": 7920,
+  "min_rank": 5,
+  "max_rank": 5,
+  "max_nullity": 8,
+  "min_set_rank": 4,
+  "tower_inv": 3,
+  "min_rank_eq_set_rank": false
+ },
+ {
+  "width": 14,
+  "count": 3520,
+  "min_rank": 5,
+  "max_rank": 5,
+  "max_nullity": 9,
+  "min_set_rank": 4,
+  "tower_inv": 3,
+  "min_rank_eq_set_rank": false
+ },
+ {
+  "width": 15,
+  "count": 1056,
+  "min_rank": 5,
+  "max_rank": 5,
+  "max_nullity": 10,
+  "min_set_rank": 4,
+  "tower_inv": 3,
+  "min_rank_eq_set_rank": false
+ },
+ {
+  "width": 16,
+  "count": 192,
+  "min_rank": 5,
+  "max_rank": 5,
+  "max_nullity": 11,
+  "min_set_rank": 4,
+  "tower_inv": 3,
+  "min_rank_eq_set_rank": false
+ },
+ {
+  "width": 17,
+  "count": 16,
+  "min_rank": 5,
+  "max_rank": 5,
+  "max_nullity": 12,
+  "min_set_rank": 4,
+  "tower_inv": 4,
+  "min_rank_eq_set_rank": false
+ }
+]

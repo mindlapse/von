@@ -1,0 +1,18 @@
+Papers and prose in this repository — every file under `Papers/`, and the prose documents at the
+repository root and under `Documentation/` and `Research/` — are licensed under the
+
+    Creative Commons Attribution 4.0 International licence (CC BY 4.0)
+    SPDX-License-Identifier: CC-BY-4.0
+    https://creativecommons.org/licenses/by/4.0/
+
+You are free to share and adapt this material (including commercially) provided you give
+appropriate credit, link to the licence, and indicate whether changes were made.
+
+Scope: this applies to the *prose*.  The Lean code under `Von/`, and the scripts under `Scripts/`
+and `Research/Experiments/`, are licensed under Apache-2.0 (see `../LICENSE`).  Where a file
+contains both (for example a paper quoting a Lean declaration), the code quotation remains
+Apache-2.0 and the surrounding text is CC BY 4.0.
+
+The canonical legal code is at the URL above; it is not vendored here to avoid carrying a second
+copy of a long document that upstream may revise.  If you need the text bundled for a distribution,
+copy `legalcode.txt` from that page into this directory.

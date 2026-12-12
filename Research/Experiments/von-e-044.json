@@ -1,0 +1,17 @@
+{
+  "population": 65536,
+  "nondeterministic_feature_values": {
+    "width": 4,
+    "E": 22,
+    "sameRank2": 5,
+    "distinct_ranks": 1,
+    "height": 1,
+    "pairs_of_members": 18,
+    "sum_sq_members": 61
+  },
+  "all_features_together_determine_rank": false,
+  "rank_range": [
+    0,
+    5
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "population": 65536,
+  "witness_pair": {
+    "invariants": {
+      "E": 10,
+      "distinct_ranks": 5,
+      "height": 4,
+      "pairs_of_members": 7,
+      "sameRank2": 2,
+      "sum_sq_members": 20,
+      "width": 7
+    },
+    "rank_of_first": 4,
+    "rank_of_second": 5,
+    "first_profile_members_by_vertex": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        4,
+        5
+      ]
+    ],
+    "second_profile_members_by_vertex": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        2
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "first": "{{{{},{…}}},{{{}}},{{},{{},{…}}}}",
+    "second": "{{{{…}}},{{},{{}},{{},{…}}}}"
+  },
+  "note": "equal values of every tested invariant, different matrix rank"
+}

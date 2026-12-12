@@ -1,0 +1,147 @@
+{
+  "2": {
+    "worst_closure_size": {
+      "chain": 6,
+      "power": 7
+    },
+    "collisions": {
+      "chain": 0,
+      "power": 0
+    },
+    "bound_2k": 4,
+    "worst_pattern": {
+      "chain": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "power": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  "3": {
+    "worst_closure_size": {
+      "chain": 8,
+      "power": 9
+    },
+    "collisions": {
+      "chain": 0,
+      "power": 0
+    },
+    "bound_2k": 6,
+    "worst_pattern": {
+      "chain": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "power": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  "4": {
+    "worst_closure_size": {
+      "chain": 11,
+      "power": 12
+    },
+    "collisions": {
+      "chain": 0,
+      "power": 0
+    },
+    "bound_2k": 8,
+    "worst_pattern": {
+      "chain": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "power": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    }
+  }
+}

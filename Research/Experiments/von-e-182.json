@@ -1,0 +1,26 @@
+{
+  "2": {
+    "patterns": 16,
+    "difference_distribution": {
+      "-1": 3,
+      "0": 10,
+      "1": 3
+    },
+    "max_abs_difference": 1,
+    "patterns_at_floor": 5,
+    "floor_patterns_whose_transpose_is_dearer": 3
+  },
+  "3": {
+    "patterns": 512,
+    "difference_distribution": {
+      "-2": 3,
+      "-1": 107,
+      "0": 292,
+      "1": 107,
+      "2": 3
+    },
+    "max_abs_difference": 2,
+    "patterns_at_floor": 55,
+    "floor_patterns_whose_transpose_is_dearer": 15
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "population": 65536,
+  "violations_of_iff": 0,
+  "chain_closure_count": 5,
+  "chain_closures_width_code": [
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      5,
+      2059
+    ]
+  ],
+  "note": "expected: one chain-closure set per width 1..5, the von Neumann numerals"
+}

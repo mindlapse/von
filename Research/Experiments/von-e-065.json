@@ -1,0 +1,32 @@
+{
+  "note": "diff = nullity(A) - nullity(A[rank<r, rank<r])",
+  "diff_distribution": {
+    "0": 768,
+    "1": 3748,
+    "2": 8064,
+    "3": 12720,
+    "4": 14784,
+    "5": 12672,
+    "6": 7920,
+    "7": 3520,
+    "8": 1056,
+    "9": 192,
+    "10": 16
+  },
+  "diff_determined_by_|L_r|": false,
+  "diff_determined_by_(profile,|L_r|)": false,
+  "ambiguous_profile_groups": {
+    "((1, 1, 1, 2, 2), 2)": [
+      0,
+      1
+    ],
+    "((1, 1, 1, 2, 3), 3)": [
+      1,
+      2
+    ],
+    "((1, 1, 1, 2, 4), 4)": [
+      2,
+      3
+    ]
+  }
+}

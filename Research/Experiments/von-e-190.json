@@ -1,0 +1,25 @@
+{
+  "k": 3,
+  "closures": {
+    "0": {
+      "closure": [
+        "frozenset()",
+        "frozenset({frozenset()})",
+        "frozenset({frozenset({frozenset()})})"
+      ],
+      "count": 37
+    },
+    "1": {
+      "closure": [
+        "frozenset()",
+        "frozenset({frozenset(), frozenset({frozenset()})})",
+        "frozenset({frozenset()})"
+      ],
+      "count": 37
+    }
+  },
+  "union": 55,
+  "intersection": 19,
+  "only_first": 18,
+  "only_second": 18
+}

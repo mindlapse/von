@@ -1,0 +1,10 @@
+import Von.LinearAlgebra.MatrixEdgeCount
+#check @ZFSet.rank
+#check @ZFSet.rank_eq
+#check @ZFSet.rank_le_iff
+#check @ZFSet.lt_rank
+#check @ZFSet.rank_le
+#check @ZFSet.exists_mem_of_ne_empty
+#check @ZFSet.not_mem_empty
+#check @Ordinal.sSup_lt_iff
+#check @Ordinal.lt_sSup

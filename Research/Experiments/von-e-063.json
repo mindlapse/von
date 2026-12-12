@@ -1,0 +1,8 @@
+{
+  "formula": "nullity(A) = nullity(A[rank < r, rank <= r]), r = highest repeated level; nullity = 1 if none",
+  "agree": 65460,
+  "disagree": 0,
+  "violations": [],
+  "no_repeat_sets": 76,
+  "exact": true
+}

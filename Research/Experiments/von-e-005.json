@@ -1,0 +1,115 @@
+{
+  "experiment": "VON-E-005",
+  "bound": 65536,
+  "tower": [
+    0,
+    1,
+    2,
+    4,
+    16,
+    65536
+  ],
+  "width_le_tower_rank_plus_1": true,
+  "num_violations": 0,
+  "tight_sets_by_rank": [
+    {
+      "rank": 0,
+      "bound": 1,
+      "smallest_code": 0,
+      "count": 1
+    },
+    {
+      "rank": 1,
+      "bound": 2,
+      "smallest_code": 1,
+      "count": 1
+    }
+  ],
+  "defect_determined_by_rank_card_width": false,
+  "num_defect_collisions": 61,
+  "first_defect_collisions": [
+    {
+      "key": [
+        3,
+        2,
+        4
+      ],
+      "defects": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": [
+        3,
+        3,
+        5
+      ],
+      "defects": [
+        3,
+        4
+      ]
+    },
+    {
+      "key": [
+        4,
+        2,
+        5
+      ],
+      "defects": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": [
+        4,
+        2,
+        6
+      ],
+      "defects": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": [
+        4,
+        2,
+        7
+      ],
+      "defects": [
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "first_collision_witnesses": {
+    "key": [
+      3,
+      2,
+      4
+    ],
+    "witnesses": [
+      {
+        "code": 5,
+        "defect": 1
+      },
+      {
+        "code": 6,
+        "defect": 2
+      },
+      {
+        "code": 9,
+        "defect": 1
+      },
+      {
+        "code": 10,
+        "defect": 2
+      }
+    ]
+  }
+}

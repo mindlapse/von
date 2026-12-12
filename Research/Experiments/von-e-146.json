@@ -1,0 +1,113 @@
+{
+  "experiment": "VON-E-146",
+  "fibres": 13,
+  "palindromic": 9,
+  "non_palindromic": [
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "trees": 128,
+      "coeffs": [
+        3,
+        16,
+        35,
+        40,
+        25,
+        8,
+        1
+      ],
+      "palindromic": false,
+      "chain": false,
+      "chain_binomial_ok": null
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "trees": 6144,
+      "coeffs": [
+        6,
+        56,
+        240,
+        626,
+        1108,
+        1400,
+        1288,
+        860,
+        406,
+        128,
+        24,
+        2
+      ],
+      "palindromic": false,
+      "chain": false,
+      "chain_binomial_ok": null
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "trees": 5120,
+      "coeffs": [
+        5,
+        49,
+        217,
+        573,
+        1002,
+        1218,
+        1050,
+        642,
+        273,
+        77,
+        13,
+        1
+      ],
+      "palindromic": false,
+      "chain": false,
+      "chain_binomial_ok": null
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "trees": 960,
+      "coeffs": [
+        1,
+        10,
+        48,
+        130,
+        220,
+        246,
+        184,
+        90,
+        27,
+        4
+      ],
+      "palindromic": false,
+      "chain": false,
+      "chain_binomial_ok": null
+    }
+  ],
+  "chains": 5,
+  "chains_matching_binomial": 2,
+  "verdict": "palindromic in every fibre means the fibre carries a complement involution on E"
+}

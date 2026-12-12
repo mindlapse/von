@@ -1,0 +1,44 @@
+{
+  "experiment": "VON-E-152",
+  "set_level_minor": [
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ]
+  ],
+  "set_level_det": 2,
+  "closure_minor": [
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1
+    ]
+  ],
+  "closure_det": 0,
+  "added_memberships": [
+    "a in d",
+    "b in e"
+  ],
+  "verdict": "det 2 at the set level and not at the closure level is exactly the collision: the two matrices are different objects"
+}

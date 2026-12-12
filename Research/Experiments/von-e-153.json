@@ -1,0 +1,7 @@
+{
+  "experiment": "VON-E-153",
+  "submatrices_checked": 114800,
+  "hits": 0,
+  "first_hit": null,
+  "verdict": "hits > 0 REFUTES the total-unimodularity conjecture for closures"
+}

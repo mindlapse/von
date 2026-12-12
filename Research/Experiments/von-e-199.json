@@ -1,0 +1,8 @@
+{
+ "chains": 283,
+ "first_version_false_alarms": 107,
+ "ordered_pairs_required": true,
+ "tested": 6868,
+ "universe": 16,
+ "violations": 0
+}

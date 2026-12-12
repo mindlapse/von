@@ -1,0 +1,15 @@
+{
+  "von_neumann_subset_chains": 6,
+  "equal_to_rank_toZFSet_on_subset_chains": true,
+  "zermelo_sets_that_are_subset_chains": 2,
+  "equal_to_rank_toZFSet_per_zermelo_set": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+  ],
+  "count_zermelo_equal": 2,
+  "note": "equality holds on subset-chains (trivially, they are the numerals) but fails off them, so it cannot be the step that establishes ordinality -- `IsOrdinal.toZFSet_rank_eq` takes ordinality as a hypothesis"
+}

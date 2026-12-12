@@ -1,0 +1,120 @@
+{
+ "by_size": [
+  {
+   "size": 0,
+   "transitive_sets": 1,
+   "topologies": 1,
+   "match": true
+  },
+  {
+   "size": 1,
+   "transitive_sets": 1,
+   "topologies": 1,
+   "match": true
+  },
+  {
+   "size": 2,
+   "transitive_sets": 1,
+   "topologies": 4,
+   "match": false
+  },
+  {
+   "size": 3,
+   "transitive_sets": 2,
+   "topologies": 29,
+   "match": false
+  },
+  {
+   "size": 4,
+   "transitive_sets": 9,
+   "topologies": 355,
+   "match": false
+  },
+  {
+   "size": 5,
+   "transitive_sets": 26,
+   "topologies": 6942,
+   "match": false
+  },
+  {
+   "size": 6,
+   "transitive_sets": 83,
+   "topologies": 209527,
+   "match": false
+  },
+  {
+   "size": 7,
+   "transitive_sets": 254,
+   "topologies": null,
+   "match": false
+  },
+  {
+   "size": 8,
+   "transitive_sets": 617,
+   "topologies": null,
+   "match": false
+  },
+  {
+   "size": 9,
+   "transitive_sets": 1144,
+   "topologies": null,
+   "match": false
+  },
+  {
+   "size": 10,
+   "transitive_sets": 1618,
+   "topologies": null,
+   "match": false
+  },
+  {
+   "size": 11,
+   "transitive_sets": 1745,
+   "topologies": null,
+   "match": false
+  },
+  {
+   "size": 12,
+   "transitive_sets": 1431,
+   "topologies": null,
+   "match": false
+  },
+  {
+   "size": 13,
+   "transitive_sets": 882,
+   "topologies": null,
+   "match": false
+  },
+  {
+   "size": 14,
+   "transitive_sets": 396,
+   "topologies": null,
+   "match": false
+  },
+  {
+   "size": 15,
+   "transitive_sets": 122,
+   "topologies": null,
+   "match": false
+  },
+  {
+   "size": 16,
+   "transitive_sets": 23,
+   "topologies": null,
+   "match": false
+  },
+  {
+   "size": 17,
+   "transitive_sets": 2,
+   "topologies": null,
+   "match": false
+  }
+ ],
+ "by_rank": {
+  "0": 1,
+  "1": 1,
+  "2": 1,
+  "3": 3,
+  "4": 4125,
+  "5": 4226
+ }
+}

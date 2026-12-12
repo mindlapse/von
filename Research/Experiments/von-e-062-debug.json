@@ -1,0 +1,17 @@
+{
+  "n": 6,
+  "profile": [
+    1,
+    1,
+    1,
+    1,
+    2
+  ],
+  "r": 2,
+  "nullity": 2,
+  "rows": 2,
+  "cols": 2,
+  "minor_rank": 2,
+  "minor_nullity": 0,
+  "support_ok": false
+}

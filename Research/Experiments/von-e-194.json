@@ -1,0 +1,20 @@
+{
+  "sets_checked": 1328,
+  "violations": [],
+  "num_violations": 0,
+  "max_members_by_rank": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 4,
+    "4": 5,
+    "5": 5
+  },
+  "tower_values": {
+    "0": 1,
+    "1": 1,
+    "2": 2,
+    "3": 4,
+    "4": 16
+  }
+}

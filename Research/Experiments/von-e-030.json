@@ -1,0 +1,51 @@
+[
+ {
+  "n": 1,
+  "trees": 1,
+  "realizable": 1,
+  "criterion_says": 1,
+  "mismatches": 0
+ },
+ {
+  "n": 2,
+  "trees": 1,
+  "realizable": 1,
+  "criterion_says": 1,
+  "mismatches": 0
+ },
+ {
+  "n": 3,
+  "trees": 2,
+  "realizable": 1,
+  "criterion_says": 1,
+  "mismatches": 0
+ },
+ {
+  "n": 4,
+  "trees": 4,
+  "realizable": 2,
+  "criterion_says": 2,
+  "mismatches": 0
+ },
+ {
+  "n": 5,
+  "trees": 9,
+  "realizable": 3,
+  "criterion_says": 3,
+  "mismatches": 0
+ },
+ {
+  "n": 6,
+  "trees": 20,
+  "realizable": 6,
+  "criterion_says": 6,
+  "mismatches": 0
+ },
+ {
+  "n": 7,
+  "trees": 48,
+  "realizable": 12,
+  "criterion_says": 12,
+  "mismatches": 0
+ }
+]

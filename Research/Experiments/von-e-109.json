@@ -1,0 +1,10 @@
+{
+ "profiles_tested": 5,
+ "edges": 16,
+ "coords_changed_per_edge": {
+  "1": 16
+ },
+ "max_delta_per_edge": {
+  "1": 16
+ }
+}

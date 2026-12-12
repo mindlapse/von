@@ -1,0 +1,10 @@
+{
+  "experiment": "VON-E-131",
+  "profiles_enumerated": 80,
+  "structures_total": 47337,
+  "largest_fibre": 7168,
+  "profiles_with_gaps": 0,
+  "gap_examples": [],
+  "truncated": [],
+  "verdict": "zero gaps across every complete small profile: the interval property holds exactly on this population"
+}

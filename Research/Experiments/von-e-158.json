@@ -1,0 +1,31 @@
+{
+  "experiment": "VON-E-158",
+  "sets_examined": 15,
+  "submatrices_checked": 948,
+  "max_abs_det": 1,
+  "witness": {
+    "x": "{0,{0}}",
+    "n_nodes": 3,
+    "size": 2,
+    "rows": [
+      "0",
+      "{0}"
+    ],
+    "cols": [
+      "{0}",
+      "{0,{0}}"
+    ],
+    "det": 1,
+    "minor": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "verdict": "max_abs_det >= 2 REFUTES total unimodularity for closures; 1 supports it"
+}

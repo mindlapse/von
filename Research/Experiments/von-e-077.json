@@ -1,0 +1,38 @@
+{
+  "sets": 80,
+  "minors_3x3": 6930,
+  "max_abs_det_3x3": 2,
+  "witness_3x3": {
+    "n": 5,
+    "rows": [
+      0,
+      1,
+      2
+    ],
+    "cols": [
+      2,
+      3,
+      4
+    ],
+    "det": 2
+  },
+  "minors_4x4": 1708,
+  "max_abs_det_4x4": 1,
+  "witness_4x4": {
+    "n": 5,
+    "rows": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "cols": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "det": 1
+  },
+  "all_nonprincipal_unimodular_up_to_4_for_n_le_5": false
+}

@@ -1,0 +1,15 @@
+{
+  "experiment": "VON-E-127",
+  "sampling": "3000 random trees per rank (4, 5), branching <= 3, up to 4 random lower-rank toggles each",
+  "rows": 2370,
+  "delta_c_distribution": {
+    "-6": 1,
+    "-5": 2,
+    "-4": 10,
+    "-3": 31,
+    "-2": 12,
+    "-1": 2314
+  },
+  "max_closure_size": 9,
+  "verdict": "any key other than -1 in delta_c_distribution refutes the unit-step conjecture beyond rank 3"
+}

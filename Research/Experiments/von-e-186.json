@@ -1,0 +1,398 @@
+{
+  "stats": {
+    "hole_off_diagonal|2": 36,
+    "hole_off_diagonal|1": 36,
+    "hole_off_diagonal|-2": 36,
+    "hole_on_diagonal|1": 18,
+    "hole_off_diagonal|-1": 36,
+    "hole_on_diagonal|3": 6,
+    "hole_on_diagonal|-3": 6,
+    "hole_on_diagonal|-1": 18
+  },
+  "extremal": [
+    {
+      "M": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "gap": 3,
+      "full_row": 3,
+      "missing_col": 3,
+      "hole_on_diagonal": true
+    },
+    {
+      "M": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "gap": 3,
+      "full_row": 3,
+      "missing_col": 3,
+      "hole_on_diagonal": true
+    },
+    {
+      "M": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "gap": -3,
+      "full_row": 3,
+      "missing_col": 3,
+      "hole_on_diagonal": true
+    },
+    {
+      "M": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "gap": -3,
+      "full_row": 3,
+      "missing_col": 3,
+      "hole_on_diagonal": true
+    },
+    {
+      "M": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "gap": 3,
+      "full_row": 3,
+      "missing_col": 3,
+      "hole_on_diagonal": true
+    },
+    {
+      "M": [
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "gap": 3,
+      "full_row": 3,
+      "missing_col": 3,
+      "hole_on_diagonal": true
+    },
+    {
+      "M": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "gap": -3,
+      "full_row": 3,
+      "missing_col": 3,
+      "hole_on_diagonal": true
+    },
+    {
+      "M": [
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "gap": -3,
+      "full_row": 3,
+      "missing_col": 3,
+      "hole_on_diagonal": true
+    },
+    {
+      "M": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "gap": 3,
+      "full_row": 3,
+      "missing_col": 3,
+      "hole_on_diagonal": true
+    },
+    {
+      "M": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "gap": 3,
+      "full_row": 3,
+      "missing_col": 3,
+      "hole_on_diagonal": true
+    },
+    {
+      "M": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "gap": -3,
+      "full_row": 3,
+      "missing_col": 3,
+      "hole_on_diagonal": true
+    },
+    {
+      "M": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "gap": -3,
+      "full_row": 3,
+      "missing_col": 3,
+      "hole_on_diagonal": true
+    }
+  ]
+}

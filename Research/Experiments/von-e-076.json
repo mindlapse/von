@@ -1,0 +1,59 @@
+{
+  "zero_diagonal_4x4_patterns": 4096,
+  "patterns_with_abs_det_ge_2": 129,
+  "of_those_ACYCLIC_(realisable)": 0,
+  "conclusion": "all 4x4 minors unimodular: every |det|>=2 pattern is cyclic, hence unrealisable",
+  "example_violating_patterns": [
+    {
+      "det": -2,
+      "rows": [
+        "0001",
+        "1010",
+        "1100",
+        "0110"
+      ],
+      "acyclic": false
+    },
+    {
+      "det": -2,
+      "rows": [
+        "0001",
+        "1010",
+        "1101",
+        "0110"
+      ],
+      "acyclic": false
+    },
+    {
+      "det": -2,
+      "rows": [
+        "0001",
+        "1011",
+        "1100",
+        "0110"
+      ],
+      "acyclic": false
+    }
+  ],
+  "realisable_violations": [],
+  "k_5_to_7_random_acyclic_dags": {
+    "5": {
+      "samples": 4000,
+      "max_abs_det": 0,
+      "violation": false,
+      "witness": null
+    },
+    "6": {
+      "samples": 4000,
+      "max_abs_det": 0,
+      "violation": false,
+      "witness": null
+    },
+    "7": {
+      "samples": 4000,
+      "max_abs_det": 0,
+      "violation": false,
+      "witness": null
+    }
+  }
+}

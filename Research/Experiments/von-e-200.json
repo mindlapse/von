@@ -1,0 +1,11 @@
+{
+ "D_distribution_size3": {
+  "0": 110,
+  "1": 194,
+  "2": 192,
+  "3": 64
+ },
+ "tested": 6868,
+ "universe": 16,
+ "violations": 0
+}

@@ -1,0 +1,9 @@
+{
+ "sets_tested": 65536,
+ "distinct_canonical_forms": 65536,
+ "collisions": [],
+ "collision_count": 0,
+ "verdict": [
+  "canonical graph form determines the set: isomorphic membership graphs imply equal sets (Mostowski collapse)"
+ ]
+}

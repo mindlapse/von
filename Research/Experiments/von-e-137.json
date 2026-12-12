@@ -1,0 +1,133 @@
+{
+  "experiment": "VON-E-137",
+  "fibres": 41,
+  "E_lo_equals_N_minus_1": 19,
+  "E_lo_strictly_above": 22,
+  "E_hi_equals_choose2": 19,
+  "E_hi_strictly_below": 22,
+  "lo_failures": [
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "N": 5,
+      "E_lo": 6,
+      "E_hi": 8,
+      "N_minus_1": 4,
+      "choose2": 10,
+      "lo_matches": false,
+      "hi_matches": false
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "N": 5,
+      "E_lo": 6,
+      "E_hi": 8,
+      "N_minus_1": 4,
+      "choose2": 10,
+      "lo_matches": false,
+      "hi_matches": false
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "N": 5,
+      "E_lo": 6,
+      "E_hi": 8,
+      "N_minus_1": 4,
+      "choose2": 10,
+      "lo_matches": false,
+      "hi_matches": false
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "N": 5,
+      "E_lo": 6,
+      "E_hi": 8,
+      "N_minus_1": 4,
+      "choose2": 10,
+      "lo_matches": false,
+      "hi_matches": false
+    }
+  ],
+  "hi_failures": [
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "N": 5,
+      "E_lo": 6,
+      "E_hi": 8,
+      "N_minus_1": 4,
+      "choose2": 10,
+      "lo_matches": false,
+      "hi_matches": false
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "N": 5,
+      "E_lo": 6,
+      "E_hi": 8,
+      "N_minus_1": 4,
+      "choose2": 10,
+      "lo_matches": false,
+      "hi_matches": false
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "N": 5,
+      "E_lo": 6,
+      "E_hi": 8,
+      "N_minus_1": 4,
+      "choose2": 10,
+      "lo_matches": false,
+      "hi_matches": false
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "N": 5,
+      "E_lo": 6,
+      "E_hi": 8,
+      "N_minus_1": 4,
+      "choose2": 10,
+      "lo_matches": false,
+      "hi_matches": false
+    }
+  ],
+  "verdict": "closed formulas hold iff the counters equal the fibre count"
+}

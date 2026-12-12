@@ -1,0 +1,10 @@
+{
+ "vertices": 17,
+ "distinct_graphs": {
+  "1": 1,
+  "2": 1,
+  "3": 2,
+  "4": 8
+ },
+ "note": "counts are of membership graphs (rooted, up to relabelling) induced by sets of that closure size"
+}

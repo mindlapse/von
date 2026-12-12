@@ -1,0 +1,10 @@
+{
+  "experiment": "VON-E-139",
+  "fibres": 41,
+  "chain_fibres": 19,
+  "chain_all_naive": true,
+  "both_naive": 19,
+  "both_naive_are_chains": true,
+  "non_chain_with_lo_naive": [],
+  "verdict": "if both_naive_are_chains and chain_all_naive, the naive formulas hold exactly for chains"
+}

@@ -1,0 +1,11 @@
+{
+  "experiment": "VON-E-124",
+  "population": "all 243 trees of rank <= 3 with <= 3 children per node; a, b in closure(t); a not in b; height a < height b",
+  "rows": 205,
+  "profile_preserved": 178,
+  "delta_c_distribution": {
+    "-1": 205
+  },
+  "max_abs_delta_c": 1,
+  "verdict": "unit step holds in the sharp form; delta c is NOT always -1, because ancestors are re-coded"
+}

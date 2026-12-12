@@ -1,0 +1,75 @@
+{
+  "experiment": "VON-E-132",
+  "fibres_checked": 75,
+  "fibre_preserving_toggles": 285386,
+  "toggles_with_jump_gt_1": 24936,
+  "jump_examples": [
+    {
+      "profile": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "dc": -2
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "dc": -2
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "dc": -2
+    }
+  ],
+  "fibres_where_unit_steps_miss_the_max": 75,
+  "disconnected_examples": [
+    {
+      "profile": [
+        1,
+        1,
+        1
+      ],
+      "lo": 0,
+      "hi": 1,
+      "reach": 1,
+      "fibre": 2
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1
+      ],
+      "lo": 0,
+      "hi": 1,
+      "reach": 1,
+      "fibre": 2
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1
+      ],
+      "lo": 0,
+      "hi": 1,
+      "reach": 1,
+      "fibre": 2
+    }
+  ],
+  "verdict": "Q1 answered by toggles_with_jump_gt_1; Q2 by fibres_where_unit_steps_miss_the_max"
+}

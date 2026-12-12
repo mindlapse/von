@@ -1,0 +1,29 @@
+{
+  "profiles": 21,
+  "profiles_not_even_interval": {},
+  "profiles_with_odd_count": {},
+  "single_valued_profiles": 2,
+  "widest_profile": [
+    1,
+    1,
+    2,
+    5,
+    1
+  ],
+  "widest_profile_counts": [
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    34
+  ],
+  "note": "each level profile realises a contiguous run of even cross counts, or the data says otherwise"
+}

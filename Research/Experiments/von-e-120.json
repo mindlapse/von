@@ -1,0 +1,20 @@
+{
+  "experiment": "VON-E-120",
+  "population": "t in 1..256, b a child of t, a in 0..40",
+  "rows": 42025,
+  "naive_bound_failures": 39093,
+  "minimal_naive_counterexample": {
+    "a": 65536,
+    "t": 1,
+    "b": 0,
+    "H_a": 5,
+    "H_t": 1,
+    "H_rebuilt": 7,
+    "naive_bound": 6
+  },
+  "maxdepth_bound_failures": 0,
+  "sharpness_of_maxdepth_bound": 42025,
+  "equality_exact_match": true,
+  "monotone_failures": 0,
+  "note": "a = 2^16 is outside the a-range of the sweep; it is reported separately because forming its move is infeasible"
+}

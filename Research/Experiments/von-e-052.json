@@ -1,0 +1,15 @@
+{
+  "population": 65536,
+  "row_collisions": 328060,
+  "column_collisions": 0,
+  "first_row_collision": {
+    "width": 6,
+    "set_rank": 4,
+    "pair": [
+      2,
+      3
+    ]
+  },
+  "reading": "rows = up-set indicators (collide); columns = member-set indicators (injective by extensionality)",
+  "consequence": "rank(A) = dim span{member-set indicators} by row rank = column rank, and width <= 2^rank counts the COLUMNS"
+}

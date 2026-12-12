@@ -1,0 +1,12 @@
+{
+  "delta_by_toggle_class": {
+    "already_member": {
+      "0": 9409
+    },
+    "new_member": {
+      "-1": 2560
+    }
+  },
+  "new_member_always_minus_one": true,
+  "already_member_always_zero": true
+}

@@ -1,0 +1,15 @@
+{
+  "population": 65536,
+  "violations_split": 0,
+  "violations_identity": 0,
+  "singleton_level_sets_by_cross_nonedges": {
+    "0": 5,
+    "2": 10,
+    "4": 18,
+    "6": 21,
+    "8": 15,
+    "10": 6,
+    "12": 1
+  },
+  "note": "cross-level non-edges are the structural part of the defect; same-level pairs are forced by the profile"
+}

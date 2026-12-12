@@ -1,0 +1,13 @@
+{
+  "sets_tested": 72,
+  "principal_minors_by_size": {
+    "2": 895,
+    "3": 1114,
+    "4": 788,
+    "5": 300,
+    "6": 48
+  },
+  "total_principal_minors": 3145,
+  "nonzero_det_count": 0,
+  "all_principal_minors_size_ge_2_are_zero": true
+}

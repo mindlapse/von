@@ -1,0 +1,614 @@
+{
+ "groups": 19,
+ "deficit_low": {
+  "0": 10,
+  "1": 3,
+  "2": 2,
+  "3": 3,
+  "4": 1
+ },
+ "deficit_high": {
+  "0": 9,
+  "1": 4,
+  "2": 2,
+  "3": 3,
+  "4": 1
+ },
+ "both_ends_ok": 8,
+ "gapless": 19,
+ "max_deficit": 4,
+ "rows": [
+  {
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "sets": 2,
+   "tot_min": 0,
+   "tot_max": 1,
+   "indep_min": 0,
+   "indep_max": 1,
+   "deficit_low": 0,
+   "deficit_high": 0,
+   "gapless": true
+  },
+  {
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "sets": 8,
+   "tot_min": 0,
+   "tot_max": 3,
+   "indep_min": 0,
+   "indep_max": 3,
+   "deficit_low": 0,
+   "deficit_high": 0,
+   "gapless": true
+  },
+  {
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "sets": 64,
+   "tot_min": 0,
+   "tot_max": 6,
+   "indep_min": 0,
+   "indep_max": 6,
+   "deficit_low": 0,
+   "deficit_high": 0,
+   "gapless": true
+  },
+  {
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "sets": 96,
+   "tot_min": 1,
+   "tot_max": 7,
+   "indep_min": 0,
+   "indep_max": 8,
+   "deficit_low": 1,
+   "deficit_high": 1,
+   "gapless": true
+  },
+  {
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "sets": 64,
+   "tot_min": 2,
+   "tot_max": 8,
+   "indep_min": 2,
+   "indep_max": 8,
+   "deficit_low": 0,
+   "deficit_high": 0,
+   "gapless": true
+  },
+  {
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "sets": 16,
+   "tot_min": 4,
+   "tot_max": 8,
+   "indep_min": 4,
+   "indep_max": 8,
+   "deficit_low": 0,
+   "deficit_high": 0,
+   "gapless": true
+  },
+  {
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "sets": 4,
+   "tot_min": 1,
+   "tot_max": 3,
+   "indep_min": 1,
+   "indep_max": 3,
+   "deficit_low": 0,
+   "deficit_high": 0,
+   "gapless": true
+  },
+  {
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "sets": 128,
+   "tot_min": 1,
+   "tot_max": 7,
+   "indep_min": 1,
+   "indep_max": 8,
+   "deficit_low": 0,
+   "deficit_high": 1,
+   "gapless": true
+  },
+  {
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "sets": 960,
+   "tot_min": 2,
+   "tot_max": 11,
+   "indep_min": 1,
+   "indep_max": 11,
+   "deficit_low": 1,
+   "deficit_high": 0,
+   "gapless": true
+  },
+  {
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "sets": 3456,
+   "tot_min": 3,
+   "tot_max": 13,
+   "indep_min": 1,
+   "indep_max": 14,
+   "deficit_low": 2,
+   "deficit_high": 1,
+   "gapless": true
+  },
+  {
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "sets": 7904,
+   "tot_min": 4,
+   "tot_max": 15,
+   "indep_min": 1,
+   "indep_max": 17,
+   "deficit_low": 3,
+   "deficit_high": 2,
+   "gapless": true
+  },
+  {
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "sets": 12672,
+   "tot_min": 5,
+   "tot_max": 17,
+   "indep_min": 2,
+   "indep_max": 20,
+   "deficit_low": 3,
+   "deficit_high": 3,
+   "gapless": true
+  },
+  {
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "sets": 14784,
+   "tot_min": 7,
+   "tot_max": 19,
+   "indep_min": 3,
+   "indep_max": 23,
+   "deficit_low": 4,
+   "deficit_high": 4,
+   "gapless": true
+  },
+  {
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "sets": 12672,
+   "tot_min": 9,
+   "tot_max": 21,
+   "indep_min": 6,
+   "indep_max": 24,
+   "deficit_low": 3,
+   "deficit_high": 3,
+   "gapless": true
+  },
+  {
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "sets": 7920,
+   "tot_min": 11,
+   "tot_max": 22,
+   "indep_min": 9,
+   "indep_max": 25,
+   "deficit_low": 2,
+   "deficit_high": 3,
+   "gapless": true
+  },
+  {
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "sets": 3520,
+   "tot_min": 13,
+   "tot_max": 23,
+   "indep_min": 12,
+   "indep_max": 25,
+   "deficit_low": 1,
+   "deficit_high": 2,
+   "gapless": true
+  },
+  {
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     10
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "sets": 1056,
+   "tot_min": 15,
+   "tot_max": 24,
+   "indep_min": 15,
+   "indep_max": 25,
+   "deficit_low": 0,
+   "deficit_high": 1,
+   "gapless": true
+  },
+  {
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "sets": 192,
+   "tot_min": 18,
+   "tot_max": 25,
+   "indep_min": 18,
+   "indep_max": 25,
+   "deficit_low": 0,
+   "deficit_high": 0,
+   "gapless": true
+  },
+  {
+   "profile": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     12
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "sets": 16,
+   "tot_min": 21,
+   "tot_max": 25,
+   "indep_min": 21,
+   "indep_max": 25,
+   "deficit_low": 0,
+   "deficit_high": 0,
+   "gapless": true
+  }
+ ]
+}

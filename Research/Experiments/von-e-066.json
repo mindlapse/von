@@ -1,0 +1,74 @@
+{
+  "C1_nullity_=_|Lr|_+_def(block)": {
+    "agree": 10036,
+    "disagree": 55424,
+    "examples": [
+      {
+        "sizes": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "excess": 1,
+        "blk_def": 0,
+        "pred": 2,
+        "actual": 3
+      },
+      {
+        "sizes": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "excess": 1,
+        "blk_def": 0,
+        "pred": 2,
+        "actual": 3
+      },
+      {
+        "sizes": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "excess": 1,
+        "blk_def": 0,
+        "pred": 2,
+        "actual": 3
+      },
+      {
+        "sizes": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "excess": 1,
+        "blk_def": 0,
+        "pred": 2,
+        "actual": 3
+      }
+    ]
+  },
+  "pairs_(excess,_block_def)": {
+    "(0, 0)": 10004,
+    "(0, 1)": 14224,
+    "(0, 2)": 15392,
+    "(0, 3)": 12784,
+    "(0, 4)": 7920,
+    "(0, 5)": 3520,
+    "(0, 6)": 1056,
+    "(0, 7)": 192,
+    "(0, 8)": 16,
+    "(1, 0)": 320,
+    "(1, 1)": 32
+  },
+  "excess_determined_by_block_def": null
+}

@@ -1,0 +1,76 @@
+{
+ "population": 16,
+ "inclusion_pairs": 65,
+ "code_violations": 0,
+ "first_violation": null,
+ "chains": 24,
+ "chains_code_ordered": 24,
+ "chains_all_transitive": 2,
+ "chain_ok_and_transitive": 2,
+ "example_code_but_not_transitive": [
+  [
+   [],
+   [
+    0
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   [
+    0,
+    1,
+    3,
+    2
+   ]
+  ],
+  [
+   [],
+   [
+    0
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    3,
+    2
+   ],
+   [
+    0,
+    1,
+    3,
+    2
+   ]
+  ],
+  [
+   [],
+   [
+    0
+   ],
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    0,
+    1,
+    3,
+    2
+   ]
+  ]
+ ],
+ "example_transitive_but_not_code": []
+}

@@ -1,0 +1,94 @@
+{
+  "experiment": "VON-E-142",
+  "rows": [
+    {
+      "profile": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "structures": 491520,
+      "E_lo": 9,
+      "E_hi": 26,
+      "pred_lo": 9,
+      "pred_hi": 26,
+      "lo_ok": true,
+      "hi_ok": true
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "structures": 360448,
+      "E_lo": 9,
+      "E_hi": 26,
+      "pred_lo": 9,
+      "pred_hi": 26,
+      "lo_ok": true,
+      "hi_ok": true
+    },
+    {
+      "profile": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "structures": 0,
+      "note": "empty fibre"
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "structures": 458752,
+      "E_lo": 9,
+      "E_hi": 26,
+      "pred_lo": 9,
+      "pred_hi": 26,
+      "lo_ok": true,
+      "hi_ok": true
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "structures": 2097152,
+      "E_lo": 7,
+      "E_hi": 28,
+      "pred_lo": 7,
+      "pred_hi": 28,
+      "lo_ok": true,
+      "hi_ok": true
+    }
+  ],
+  "all_ok": true,
+  "note": "a truncated row is invalid, not a counterexample",
+  "verdict": "out-of-sample confirmation of both closed forms"
+}

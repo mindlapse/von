@@ -1,0 +1,41 @@
+{
+  "E_best": 26,
+  "observed_level_sums": [
+    0,
+    1,
+    2,
+    5,
+    5,
+    6,
+    7
+  ],
+  "predicted_level_max": [
+    0,
+    1,
+    2,
+    5,
+    5,
+    6,
+    7
+  ],
+  "profile": [
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1
+  ],
+  "shortfall_per_level": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "tops_enumerated": 491520,
+  "truncated": false
+}

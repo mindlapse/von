@@ -1,0 +1,19 @@
+name = "von"
+version = "0.1.0"
+
+defaultTargets = ["Von"]
+
+[[require]]
+name = "mathlib"
+path = ".lake/packages/mathlib"
+
+[[lean_lib]]
+name = "Von"
+
+[[lean_lib]]
+name = "VonResearch"
+globs = ["Research.+"]
+
+[[lean_exe]]
+name = "von-enumerate"
+root = "Research.Experiments.EnumerateMain"

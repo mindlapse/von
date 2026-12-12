@@ -1,0 +1,79 @@
+{
+  "2": {
+    "floor": 5,
+    "floor_with_perfect_matching": 1,
+    "examples": [
+      [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    ],
+    "layer_k_plus_1": 7,
+    "with_perfect_matching": 2
+  },
+  "3": {
+    "floor": 55,
+    "floor_with_perfect_matching": 6,
+    "examples": [
+      [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    ],
+    "layer_k_plus_1": 122,
+    "with_perfect_matching": 29
+  }
+}

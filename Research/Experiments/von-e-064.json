@@ -1,0 +1,63 @@
+{
+  "lowest_repeated_level_rule": {
+    "agree": 1076,
+    "disagree": 64384,
+    "examples": [
+      {
+        "sizes": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "r0": 2,
+        "actual": 3,
+        "pred_lowest": 2
+      },
+      {
+        "sizes": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "r0": 2,
+        "actual": 3,
+        "pred_lowest": 2
+      },
+      {
+        "sizes": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "r0": 2,
+        "actual": 3,
+        "pred_lowest": 2
+      },
+      {
+        "sizes": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "r0": 2,
+        "actual": 3,
+        "pred_lowest": 2
+      }
+    ],
+    "exact": false
+  },
+  "iterated_peeling_every_step_exact": {
+    "agree": 1076,
+    "disagree": 64384,
+    "exact": false
+  },
+  "no_repeat_sets": 76
+}

@@ -1,0 +1,49 @@
+{
+  "experiment": "VON-E-161",
+  "witness_5": {
+    "nodes": [
+      "0",
+      "{0}",
+      "{0,{0}}",
+      "{{0,{0}},{0}}",
+      "{0,{0,{0}}}"
+    ],
+    "rows": [
+      "0",
+      "{0}",
+      "{0,{0}}"
+    ],
+    "cols": [
+      "{0,{0}}",
+      "{{0,{0}},{0}}",
+      "{0,{0,{0}}}"
+    ],
+    "minor": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    "det": 2,
+    "checks": {
+      "distinct": true,
+      "irreflexive": true,
+      "rank_strict": true,
+      "closed_under_members": true
+    }
+  },
+  "closures_of_size_4_enumerated": 10,
+  "max_abs_det_size_4": 1,
+  "verdict": "witness at 5 with all checks passing, and no det >= 2 among all size-4 closures => the minimum is 5"
+}

@@ -1,0 +1,28 @@
+{
+  "sets": 5011,
+  "agree": 265,
+  "disagree": 4746,
+  "rank_eq_distinct_minus_1_iff_forest": false,
+  "disagreements": [
+    {
+      "n": 4,
+      "rank_equals_pred": true,
+      "forest": false
+    },
+    {
+      "n": 5,
+      "rank_equals_pred": true,
+      "forest": false
+    },
+    {
+      "n": 5,
+      "rank_equals_pred": true,
+      "forest": false
+    },
+    {
+      "n": 5,
+      "rank_equals_pred": true,
+      "forest": false
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "experiment": "VON-E-166",
+  "n": 8,
+  "trials": 134,
+  "best_abs_det_6x6": 5,
+  "witness": {
+    "rows": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "cols": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "member_sets": [
+      [],
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        0,
+        2,
+        4,
+        5
+      ],
+      [
+        1,
+        2,
+        3,
+        5,
+        6
+      ]
+    ],
+    "det": 5
+  },
+  "prediction": 5,
+  "verdict": "5 supports min(k-1, n-3); 4 or less leaves it unconfirmed"
+}

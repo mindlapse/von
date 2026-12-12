@@ -1,0 +1,119 @@
+{
+  "count": 960,
+  "nullity_distribution": {
+    "2": 768,
+    "3": 192
+  },
+  "determining_features": [],
+  "detail": {
+    "sizes": {
+      "determines": false,
+      "n_values": 9,
+      "ambiguous_values": [
+        "(1, 2)",
+        "(1, 3)",
+        "(2, 2)",
+        "(2, 3)"
+      ]
+    },
+    "cmp": {
+      "determines": false,
+      "n_values": 2,
+      "ambiguous_values": [
+        "inc",
+        "sub"
+      ]
+    },
+    "lower_parts_equal": {
+      "determines": false,
+      "n_values": 1,
+      "ambiguous_values": [
+        "False"
+      ]
+    },
+    "lower_parts_comparable": {
+      "determines": false,
+      "n_values": 2,
+      "ambiguous_values": [
+        "False",
+        "True"
+      ]
+    },
+    "share_below": {
+      "determines": false,
+      "n_values": 4,
+      "ambiguous_values": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "share_at_L2": {
+      "determines": false,
+      "n_values": 3,
+      "ambiguous_values": [
+        "1"
+      ]
+    },
+    "union_size": {
+      "determines": false,
+      "n_values": 3,
+      "ambiguous_values": [
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "inter_size": {
+      "determines": false,
+      "n_values": 4,
+      "ambiguous_values": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "sym_diff": {
+      "determines": false,
+      "n_values": 4,
+      "ambiguous_values": [
+        "2",
+        "1"
+      ]
+    },
+    "lo_sizes": {
+      "determines": false,
+      "n_values": 9,
+      "ambiguous_values": [
+        "(1, 2)",
+        "(1, 3)",
+        "(2, 2)",
+        "(2, 3)"
+      ]
+    },
+    "x4_has_empty": {
+      "determines": false,
+      "n_values": 2,
+      "ambiguous_values": [
+        "False",
+        "True"
+      ]
+    },
+    "x5_has_empty": {
+      "determines": false,
+      "n_values": 2,
+      "ambiguous_values": [
+        "False",
+        "True"
+      ]
+    },
+    "both_have_empty": {
+      "determines": false,
+      "n_values": 2,
+      "ambiguous_values": [
+        "True",
+        "False"
+      ]
+    }
+  }
+}

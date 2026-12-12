@@ -1,0 +1,14 @@
+{
+  "population": 65536,
+  "violations_partition": 0,
+  "violations_choose": 0,
+  "violations_extremal_iff": 0,
+  "incomparable_zero_widths": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "note": "identity (incomp + 2E + width = width^2) verified on the whole population below rank 5"
+}

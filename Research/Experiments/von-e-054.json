@@ -1,0 +1,74 @@
+{
+  "population": 65536,
+  "non_sharp_sets": 65460,
+  "with_a_decomposable_vertex": 65428,
+  "without": 32,
+  "examples_without": [
+    {
+      "width": 6,
+      "set_rank": 4,
+      "nullity": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        4
+      ]
+    },
+    {
+      "width": 6,
+      "set_rank": 4,
+      "nullity": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        4
+      ]
+    },
+    {
+      "width": 6,
+      "set_rank": 4,
+      "nullity": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        4
+      ]
+    },
+    {
+      "width": 6,
+      "set_rank": 4,
+      "nullity": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        4
+      ]
+    },
+    {
+      "width": 6,
+      "set_rank": 4,
+      "nullity": 2,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        4
+      ]
+    }
+  ],
+  "decomposability_is_necessary": false
+}

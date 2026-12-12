@@ -1,0 +1,41 @@
+{
+  "population": 65536,
+  "sharp_instances": 76,
+  "numerals": 5,
+  "H1_rank_max_iff_distinct_ranks_violations": 0,
+  "H2_rank_max_iff_numeral_violations": 71,
+  "sharp_but_not_numeral_examples": [
+    {
+      "width": 3,
+      "set_rank": 2,
+      "rank_profile": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "width": 4,
+      "set_rank": 3,
+      "rank_profile": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "width": 5,
+      "set_rank": 4,
+      "rank_profile": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "distinct_but_not_sharp_examples": [],
+  "H3_rank_ge_distinct_minus_1_violations": 0
+}

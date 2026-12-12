@@ -1,0 +1,42 @@
+{
+ "population_rank_le_3": 16,
+ "brute_comparable": 81,
+ "formula_3^4": 81,
+ "diagonal_16": 16,
+ "strict_pairs": 65,
+ "matches_E112_65": true,
+ "identity_table": {
+  "r=2": {
+   "N_prev": "2",
+   "N_r": "4",
+   "comparable_pairs": "3^2",
+   "total_pairs": "4^2",
+   "fraction": "(3/4)^2",
+   "fraction_float": 0.5625
+  },
+  "r=3": {
+   "N_prev": "4",
+   "N_r": "16",
+   "comparable_pairs": "3^4",
+   "total_pairs": "4^4",
+   "fraction": "(3/4)^4",
+   "fraction_float": 0.31640625
+  },
+  "r=4": {
+   "N_prev": "16",
+   "N_r": "65536",
+   "comparable_pairs": "3^16",
+   "total_pairs": "4^16",
+   "fraction": "(3/4)^16",
+   "fraction_float": 0.010022595757618546
+  },
+  "r=5": {
+   "N_prev": "65536",
+   "N_r": "2^65536",
+   "comparable_pairs": "3^65536",
+   "total_pairs": "4^65536",
+   "fraction": "(3/4)^65536",
+   "fraction_float": null
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "k": 4,
+  "closures_by_height": {
+    "3": 8
+  },
+  "patterns": 1057,
+  "min_height_distribution": {
+    "3": 1057
+  },
+  "predicted_floor": 3
+}

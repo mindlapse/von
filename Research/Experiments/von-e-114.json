@@ -1,0 +1,89 @@
+{
+ "rows": [
+  {
+   "N": 1,
+   "m": 1,
+   "chains": 2,
+   "predicted": 2,
+   "match": true
+  },
+  {
+   "N": 1,
+   "m": 2,
+   "chains": 3,
+   "predicted": 3,
+   "match": true
+  },
+  {
+   "N": 1,
+   "m": 3,
+   "chains": 4,
+   "predicted": 4,
+   "match": true
+  },
+  {
+   "N": 2,
+   "m": 1,
+   "chains": 4,
+   "predicted": 4,
+   "match": true
+  },
+  {
+   "N": 2,
+   "m": 2,
+   "chains": 9,
+   "predicted": 9,
+   "match": true
+  },
+  {
+   "N": 2,
+   "m": 3,
+   "chains": 16,
+   "predicted": 16,
+   "match": true
+  },
+  {
+   "N": 3,
+   "m": 1,
+   "chains": 8,
+   "predicted": 8,
+   "match": true
+  },
+  {
+   "N": 3,
+   "m": 2,
+   "chains": 27,
+   "predicted": 27,
+   "match": true
+  },
+  {
+   "N": 3,
+   "m": 3,
+   "chains": 64,
+   "predicted": 64,
+   "match": true
+  },
+  {
+   "N": 4,
+   "m": 1,
+   "chains": 16,
+   "predicted": 16,
+   "match": true
+  },
+  {
+   "N": 4,
+   "m": 2,
+   "chains": 81,
+   "predicted": 81,
+   "match": true
+  },
+  {
+   "N": 4,
+   "m": 3,
+   "chains": 256,
+   "predicted": 256,
+   "match": true
+  }
+ ],
+ "all_match": true
+}

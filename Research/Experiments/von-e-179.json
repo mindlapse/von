@@ -1,0 +1,41 @@
+{
+  "2": {
+    "patterns_at_floor_k": 4,
+    "of_which_singular": 4,
+    "cheap_but_nonsingular": 0,
+    "example": [],
+    "costs_of_nonsingular": {
+      "3": 4,
+      "4": 2
+    },
+    "min_cost_nonsingular": 3,
+    "k_plus_1": 3
+  },
+  "3": {
+    "patterns_at_floor_k": 27,
+    "of_which_singular": 27,
+    "cheap_but_nonsingular": 0,
+    "example": [],
+    "costs_of_nonsingular": {
+      "4": 24,
+      "5": 96,
+      "6": 54
+    },
+    "min_cost_nonsingular": 4,
+    "k_plus_1": 4
+  },
+  "4": {
+    "patterns_at_floor_k": 256,
+    "of_which_singular": 256,
+    "cheap_but_nonsingular": 0,
+    "example": [],
+    "costs_of_nonsingular": {
+      "5": 192,
+      "6": 2880,
+      "7": 10368,
+      "8": 9120
+    },
+    "min_cost_nonsingular": 5,
+    "k_plus_1": 5
+  }
+}

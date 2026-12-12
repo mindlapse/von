@@ -1,0 +1,79 @@
+{
+  "no_repeat_sets": 76,
+  "no_repeat_all_nullity_1": true,
+  "formula": "nullity = |L_r| + nullity(minor)",
+  "variantA_agree": 1164,
+  "variantA_disagree": 64296,
+  "variantA_examples": [
+    [
+      2,
+      3,
+      [
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    ],
+    [
+      2,
+      3,
+      [
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    ],
+    [
+      2,
+      3,
+      [
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    ]
+  ],
+  "variantB_agree": 0,
+  "variantB_disagree": 65460,
+  "variantB_examples": [
+    [
+      2,
+      4,
+      [
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    ],
+    [
+      2,
+      4,
+      [
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    ],
+    [
+      2,
+      4,
+      [
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "experiment": "VON-E-140",
+  "fibres": 41,
+  "min_formula_failures": 7,
+  "min_failures": [
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "pred": 6,
+      "actual": 7
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "pred": 6,
+      "actual": 7
+    },
+    {
+      "profile": [
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "pred": 6,
+      "actual": 7
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "pred": 7,
+      "actual": 8
+    }
+  ],
+  "max_formula_failures": 0,
+  "max_failures": [],
+  "verdict": "zero failures on both sides makes the extremes closed-form in the profile"
+}

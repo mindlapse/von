@@ -1,0 +1,32 @@
+{
+  "sets": 4112,
+  "rank_equals_distinct_rows_minus_one": 4062,
+  "mismatches": 50,
+  "examples": [
+    {
+      "n": 6,
+      "rank": 4,
+      "distinct_rows": 6,
+      "pred": 5
+    },
+    {
+      "n": 6,
+      "rank": 4,
+      "distinct_rows": 6,
+      "pred": 5
+    },
+    {
+      "n": 6,
+      "rank": 4,
+      "distinct_rows": 6,
+      "pred": 5
+    },
+    {
+      "n": 6,
+      "rank": 4,
+      "distinct_rows": 6,
+      "pred": 5
+    }
+  ],
+  "identity_holds": false
+}

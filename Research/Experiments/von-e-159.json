@@ -1,0 +1,47 @@
+{
+  "experiment": "VON-E-159",
+  "nodes": [
+    "0",
+    "{0}",
+    "{0,{0}}",
+    "{{0}}",
+    "{0,{0},{{0}}}",
+    "{{0,{0}}}",
+    "{0,{0,{0}},{{0,{0}}}}",
+    "{{0,{0}},{0},{{0,{0}}},{{0}}}"
+  ],
+  "n_nodes": 8,
+  "irreflexive": true,
+  "extensional": true,
+  "rank_strict": true,
+  "closed_under_members": true,
+  "rows": [
+    "0",
+    "{{0}}",
+    "{{0,{0}}}"
+  ],
+  "cols": [
+    "{0,{0},{{0}}}",
+    "{{0,{0}},{0},{{0,{0}}},{{0}}}",
+    "{0,{0,{0}},{{0,{0}}}}"
+  ],
+  "minor": [
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ]
+  ],
+  "det": 2,
+  "verdict": "all four structural checks pass with det 2 => total unimodularity of closure membership matrices is REFUTED"
+}

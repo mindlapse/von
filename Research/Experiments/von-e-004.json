@@ -1,0 +1,100 @@
+{
+  "experiment": "VON-E-004",
+  "bound": 65536,
+  "tower": [
+    0,
+    1,
+    2,
+    4,
+    16,
+    65536
+  ],
+  "level_sizes_match_theorem": true,
+  "level_table": [
+    {
+      "rank": 0,
+      "counted": 1,
+      "T(k+1)-T(k)": 1,
+      "ok": true
+    },
+    {
+      "rank": 1,
+      "counted": 1,
+      "T(k+1)-T(k)": 1,
+      "ok": true
+    },
+    {
+      "rank": 2,
+      "counted": 2,
+      "T(k+1)-T(k)": 2,
+      "ok": true
+    },
+    {
+      "rank": 3,
+      "counted": 12,
+      "T(k+1)-T(k)": 12,
+      "ok": true
+    },
+    {
+      "rank": 4,
+      "counted": 65520,
+      "T(k+1)-T(k)": 65520,
+      "ok": true
+    }
+  ],
+  "width_determined_by_rank_and_card": false,
+  "num_collisions": 17,
+  "first_collisions": [
+    {
+      "rank": 3,
+      "card": 2,
+      "widths": [
+        4,
+        5
+      ]
+    },
+    {
+      "rank": 3,
+      "card": 3,
+      "widths": [
+        4,
+        5
+      ]
+    },
+    {
+      "rank": 4,
+      "card": 1,
+      "widths": [
+        5,
+        6
+      ]
+    },
+    {
+      "rank": 4,
+      "card": 2,
+      "widths": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "rank": 4,
+      "card": 3,
+      "widths": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "smallest_witness": {
+    "rank": 3,
+    "card": 2,
+    "witnesses": {
+      "4": 5,
+      "5": 12
+    }
+  }
+}

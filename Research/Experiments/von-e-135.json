@@ -1,0 +1,9 @@
+{
+  "experiment": "VON-E-135",
+  "structures_checked": 35743,
+  "max_identity_violation": 0,
+  "fibres": 41,
+  "fibres_with_E_gaps": 0,
+  "gap_examples": [],
+  "verdict": "identity holds iff max_identity_violation == 0; interval property <=> no E gaps"
+}

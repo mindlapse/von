@@ -1,0 +1,65 @@
+{
+  "experiment": "VON-E-006",
+  "bound": 65536,
+  "tower": [
+    0,
+    1,
+    2,
+    4,
+    16,
+    65536
+  ],
+  "max_width_equals_one_plus_tower": true,
+  "table": [
+    {
+      "rank": 0,
+      "max_width": 1,
+      "1 + T(r)": 1,
+      "agrees": true,
+      "argmax_code": 0,
+      "V_r_code": 0,
+      "argmax_is_V_r": true,
+      "T(r+1)_bound": 1
+    },
+    {
+      "rank": 1,
+      "max_width": 2,
+      "1 + T(r)": 2,
+      "agrees": true,
+      "argmax_code": 1,
+      "V_r_code": 1,
+      "argmax_is_V_r": true,
+      "T(r+1)_bound": 2
+    },
+    {
+      "rank": 2,
+      "max_width": 3,
+      "1 + T(r)": 3,
+      "agrees": true,
+      "argmax_code": 2,
+      "V_r_code": 3,
+      "argmax_is_V_r": false,
+      "T(r+1)_bound": 4
+    },
+    {
+      "rank": 3,
+      "max_width": 5,
+      "1 + T(r)": 5,
+      "agrees": true,
+      "argmax_code": 12,
+      "V_r_code": 15,
+      "argmax_is_V_r": false,
+      "T(r+1)_bound": 16
+    },
+    {
+      "rank": 4,
+      "max_width": 17,
+      "1 + T(r)": 17,
+      "agrees": true,
+      "argmax_code": 65520,
+      "V_r_code": 65535,
+      "argmax_is_V_r": false,
+      "T(r+1)_bound": 65536
+    }
+  ]
+}

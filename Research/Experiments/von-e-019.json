@@ -1,0 +1,21 @@
+{
+ "widths": [
+  6,
+  7,
+  8
+ ],
+ "additive_violations": 0,
+ "multiplicative_violations": 0,
+ "pairs_tested": 1800,
+ "worst": [
+  -1,
+  {
+   "x": 197,
+   "y": 101,
+   "delta": 1,
+   "rank_gap": 0,
+   "width": 6
+  }
+ ],
+ "examples": []
+}

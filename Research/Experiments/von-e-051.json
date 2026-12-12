@@ -1,0 +1,98 @@
+{
+  "integer_subspace_violations": 0,
+  "zero_one_subspace_violations": 0,
+  "lemma_holds_in_sample": true,
+  "max_observed_count": 4,
+  "extremal_family": [
+    {
+      "k": 1,
+      "n": 2,
+      "r": 1,
+      "count_01": 2,
+      "2^r": 2,
+      "attains": true
+    },
+    {
+      "k": 2,
+      "n": 4,
+      "r": 2,
+      "count_01": 4,
+      "2^r": 4,
+      "attains": true
+    },
+    {
+      "k": 3,
+      "n": 6,
+      "r": 3,
+      "count_01": 8,
+      "2^r": 8,
+      "attains": true
+    },
+    {
+      "k": 4,
+      "n": 8,
+      "r": 4,
+      "count_01": 16,
+      "2^r": 16,
+      "attains": true
+    }
+  ],
+  "sample": [
+    {
+      "kind": "integer",
+      "n": 7,
+      "r": 1,
+      "count": 1,
+      "ratio": 0.5
+    },
+    {
+      "kind": "integer",
+      "n": 7,
+      "r": 3,
+      "count": 2,
+      "ratio": 0.25
+    },
+    {
+      "kind": "integer",
+      "n": 6,
+      "r": 2,
+      "count": 1,
+      "ratio": 0.25
+    },
+    {
+      "kind": "integer",
+      "n": 5,
+      "r": 2,
+      "count": 1,
+      "ratio": 0.25
+    },
+    {
+      "kind": "integer",
+      "n": 7,
+      "r": 3,
+      "count": 1,
+      "ratio": 0.125
+    },
+    {
+      "kind": "integer",
+      "n": 5,
+      "r": 1,
+      "count": 1,
+      "ratio": 0.5
+    },
+    {
+      "kind": "integer",
+      "n": 4,
+      "r": 2,
+      "count": 1,
+      "ratio": 0.25
+    },
+    {
+      "kind": "integer",
+      "n": 4,
+      "r": 3,
+      "count": 2,
+      "ratio": 0.25
+    }
+  ]
+}

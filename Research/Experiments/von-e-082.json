@@ -1,0 +1,9 @@
+{
+  "sets": 92,
+  "rank_equals_max_matching": 92,
+  "rank_less_than_matching": 0,
+  "rank_greater_than_matching": 0,
+  "examples_rank_lt": [],
+  "examples_rank_gt": [],
+  "identity_holds": true
+}

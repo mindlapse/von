@@ -1,0 +1,9 @@
+import Von.LinearAlgebra.MatrixEdgeCount
+open Matrix
+#check @Nat.card_le_one_iff
+#check @Nat.card_le_one_iff_subsingleton
+#check @Nat.decreasingInduction
+#check @ZFSet.rank_le_of_mem_tc
+#check @Ordinal.toNat_natCast
+#check @Nat.card_congr
+#check @Nat.card_subtype_le

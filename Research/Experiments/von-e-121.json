@@ -1,0 +1,20 @@
+{
+  "experiment": "VON-E-121",
+  "disagreements": 511,
+  "first_disagreement": {
+    "t": 6,
+    "b": 2,
+    "lean_depth": 2,
+    "true_depth": 1
+  },
+  "law_failures_with_lean_depth": 3940,
+  "law_failures_with_true_depth": 0,
+  "first_law_failure": {
+    "t": 6,
+    "b": 2,
+    "a": 1,
+    "H_rebuilt": 3,
+    "predicted_lean": 4
+  },
+  "verdict": "Von.depth is not the measured quantity; exactness needs an absence sentinel (see VON-C-000303)"
+}

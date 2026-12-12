@@ -1,0 +1,16 @@
+{
+  "seed": 20261210,
+  "sample": 3000,
+  "max_width": 10,
+  "rank_profile": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "H1_violations": 0,
+  "H3_violations": 0,
+  "field_dependence": 0,
+  "H1_examples": []
+}

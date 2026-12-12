@@ -1,0 +1,7 @@
+{
+  "population": 65536,
+  "subset_chain_closures": 5,
+  "no_gap_failures_on_chain_closures": [],
+  "sets_off_the_hypothesis_where_no_gap_fails": 65531,
+  "note": "no-gap holds on every subset-chain closure and fails widely off the hypothesis, so it is a genuine consequence of the chain condition and not an accident of the numerals"
+}

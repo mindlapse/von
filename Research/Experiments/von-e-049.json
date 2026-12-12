@@ -1,0 +1,116 @@
+{
+  "population": 65536,
+  "kernel_dimension_distribution": {
+    "1": 76,
+    "2": 996,
+    "3": 3584,
+    "4": 8016,
+    "5": 12704,
+    "6": 14784,
+    "7": 12672,
+    "8": 7920,
+    "9": 3520,
+    "10": 1056,
+    "11": 192,
+    "12": 16
+  },
+  "sets_with_nontrivial_kernel_beyond_root": 65460,
+  "max_abs_coefficient_in_kernel_basis": 3,
+  "hypothesis_boolean_relations_holds": false,
+  "counterexamples": [
+    {
+      "width": 6,
+      "kerdim": 2,
+      "maxcoef": 2,
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          1,
+          -1,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "width": 6,
+      "kerdim": 2,
+      "maxcoef": 2,
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          1,
+          -1,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "width": 6,
+      "kerdim": 2,
+      "maxcoef": 2,
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          1,
+          -1,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "width": 7,
+      "kerdim": 3,
+      "maxcoef": 2,
+      "basis": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1,
+          -1,
+          1,
+          0,
+          0
+        ]
+      ]
+    }
+  ]
+}

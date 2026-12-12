@@ -1,0 +1,10 @@
+{
+  "experiment": "VON-E-123",
+  "population": "all 11 trees of rank <= 2, every node b of each closure, every a in the population",
+  "rows": 253,
+  "profile_preserving": 52,
+  "profile_preserving_fraction": 0.2055,
+  "unit_step_violations_within_preserving": 0,
+  "first_violations": [],
+  "verdict": "the interned edit is VON-P-014's toggle; the level profile is preserved only on a subrelation, which is exactly why Mechanism 5.1 fixes the profile"
+}

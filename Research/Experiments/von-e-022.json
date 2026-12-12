@@ -1,0 +1,63 @@
+{
+ "sets": {
+  "A": {
+   "rank": 7,
+   "width": 8
+  },
+  "B": {
+   "rank": 6,
+   "width": 9
+  },
+  "C": {
+   "rank": 4,
+   "width": 9
+  },
+  "D": {
+   "rank": 7,
+   "width": 9
+  }
+ },
+ "pairs": [
+  {
+   "pair": "A-B",
+   "gap": 1,
+   "delta": null,
+   "ratio": null
+  },
+  {
+   "pair": "A-C",
+   "gap": 3,
+   "delta": null,
+   "ratio": null
+  },
+  {
+   "pair": "A-D",
+   "gap": 0,
+   "delta": null,
+   "ratio": null
+  },
+  {
+   "pair": "B-C",
+   "gap": 2,
+   "delta": 9,
+   "ratio": 4.5
+  },
+  {
+   "pair": "B-D",
+   "gap": 1,
+   "delta": 4,
+   "ratio": 4.0
+  },
+  {
+   "pair": "C-D",
+   "gap": 3,
+   "delta": 13,
+   "ratio": 4.333
+  }
+ ],
+ "ratios": [
+  4.0,
+  4.333,
+  4.5
+ ]
+}

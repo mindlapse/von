@@ -1,0 +1,139 @@
+[
+  {
+    "profile": [
+      1,
+      1
+    ],
+    "trees": 1,
+    "E_lo": 1,
+    "E_hi": 1,
+    "coeffs": [
+      1
+    ]
+  },
+  {
+    "profile": [
+      1,
+      1,
+      1
+    ],
+    "trees": 2,
+    "E_lo": 2,
+    "E_hi": 3,
+    "coeffs": [
+      1,
+      1
+    ]
+  },
+  {
+    "profile": [
+      1,
+      2
+    ],
+    "trees": 0,
+    "note": "empty fibre"
+  },
+  {
+    "profile": [
+      1,
+      1,
+      2
+    ],
+    "trees": 0,
+    "note": "empty fibre"
+  },
+  {
+    "profile": [
+      1,
+      2,
+      1
+    ],
+    "trees": 0,
+    "note": "empty fibre"
+  },
+  {
+    "profile": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "trees": 8,
+    "E_lo": 3,
+    "E_hi": 6,
+    "coeffs": [
+      1,
+      3,
+      3,
+      1
+    ]
+  },
+  {
+    "profile": [
+      1,
+      1,
+      2,
+      1
+    ],
+    "trees": 4,
+    "E_lo": 6,
+    "E_hi": 8,
+    "coeffs": [
+      1,
+      2,
+      1
+    ]
+  },
+  {
+    "profile": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "trees": 0,
+    "note": "empty fibre"
+  },
+  {
+    "profile": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "trees": 64,
+    "E_lo": 4,
+    "E_hi": 10,
+    "coeffs": [
+      1,
+      6,
+      15,
+      20,
+      15,
+      6,
+      1
+    ]
+  },
+  {
+    "profile": [
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "trees": 96,
+    "E_lo": 7,
+    "E_hi": 13,
+    "coeffs": [
+      2,
+      10,
+      22,
+      28,
+      22,
+      10,
+      2
+    ]
+  }
+]

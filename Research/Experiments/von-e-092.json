@@ -1,0 +1,28 @@
+{
+  "sets": 5911,
+  "holds_with_rectangle": 5494,
+  "holds_without_rectangle": 352,
+  "fails_with_rectangle": 51,
+  "fails_without_rectangle": 14,
+  "rectangle_predicts_dependence": false,
+  "examples_of_failure": [
+    {
+      "n": 6,
+      "rank": 4,
+      "distinct_rows": 6,
+      "rectangle": false
+    },
+    {
+      "n": 6,
+      "rank": 4,
+      "distinct_rows": 6,
+      "rectangle": false
+    },
+    {
+      "n": 6,
+      "rank": 4,
+      "distinct_rows": 6,
+      "rectangle": false
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "closures": {
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "4": 8
+  },
+  "k=1": {
+    "closures": 1,
+    "per_closure": [
+      1
+    ],
+    "union": 1,
+    "new_at_this_k": 1,
+    "cumulative_floor": 1
+  },
+  "k=2": {
+    "closures": 1,
+    "per_closure": [
+      5
+    ],
+    "union": 5,
+    "new_at_this_k": 5,
+    "cumulative_floor": 6
+  },
+  "k=3": {
+    "closures": 2,
+    "per_closure": [
+      37,
+      37
+    ],
+    "union": 55,
+    "new_at_this_k": 55,
+    "cumulative_floor": 61
+  },
+  "k=4": {
+    "closures": 8,
+    "per_closure": [
+      249,
+      337,
+      333,
+      337,
+      259,
+      389,
+      391,
+      201
+    ],
+    "union": 1057,
+    "new_at_this_k": 1057,
+    "cumulative_floor": 1118
+  }
+}

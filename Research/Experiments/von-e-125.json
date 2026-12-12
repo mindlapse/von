@@ -1,0 +1,13 @@
+{
+  "experiment": "VON-E-125",
+  "rows": 205,
+  "dnodes_to_dc_values": {
+    "-1": [
+      -1
+    ],
+    "0": [
+      -1
+    ]
+  },
+  "verdict": "if the only key is 0, no toggle in the population identified two nodes and the unit step is unqualified there"
+}

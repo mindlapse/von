@@ -1,0 +1,32 @@
+[
+ {
+  "n": 1,
+  "trees": 1,
+  "realizable_as_tree": 1
+ },
+ {
+  "n": 2,
+  "trees": 1,
+  "realizable_as_tree": 1
+ },
+ {
+  "n": 3,
+  "trees": 2,
+  "realizable_as_tree": 1
+ },
+ {
+  "n": 4,
+  "trees": 4,
+  "realizable_as_tree": 1
+ },
+ {
+  "n": 5,
+  "trees": 9,
+  "realizable_as_tree": 1
+ },
+ {
+  "n": 6,
+  "trees": 20,
+  "realizable_as_tree": 1
+ }
+]

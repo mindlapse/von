@@ -1,0 +1,74 @@
+{
+ "ns_tested": 2000,
+ "ms": [
+  1,
+  2,
+  3
+ ],
+ "cases": 6000,
+ "mismatches": 2355,
+ "first_bad": [
+  {
+   "n": 4,
+   "m": 1,
+   "got": 3,
+   "pred": 2
+  },
+  {
+   "n": 4,
+   "m": 2,
+   "got": 6,
+   "pred": 3
+  },
+  {
+   "n": 4,
+   "m": 3,
+   "got": 10,
+   "pred": 4
+  }
+ ],
+ "sample": [
+  {
+   "n": 1,
+   "omega": 0,
+   "chains_m2": 1,
+   "pred": 1
+  },
+  {
+   "n": 6,
+   "omega": 2,
+   "chains_m2": 9,
+   "pred": 9
+  },
+  {
+   "n": 12,
+   "omega": 2,
+   "chains_m2": 18,
+   "pred": 9
+  },
+  {
+   "n": 30,
+   "omega": 3,
+   "chains_m2": 27,
+   "pred": 27
+  },
+  {
+   "n": 210,
+   "omega": 4,
+   "chains_m2": 81,
+   "pred": 81
+  },
+  {
+   "n": 1024,
+   "omega": 1,
+   "chains_m2": 66,
+   "pred": 3
+  },
+  {
+   "n": 1980,
+   "omega": 4,
+   "chains_m2": 324,
+   "pred": 81
+  }
+ ]
+}

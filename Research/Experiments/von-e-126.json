@@ -1,0 +1,14 @@
+{
+  "experiment": "VON-E-126",
+  "merge_witnesses": 27,
+  "smallest": {
+    "t": "{{0,{0}},{{0}}}",
+    "a": "0",
+    "b": "{{0}}",
+    "rebuilt": "{{0,{0}}}",
+    "nodes_before": 5,
+    "nodes_after": 4,
+    "delta_c": -1
+  },
+  "verdict": "a toggle can identify two nodes and still drop c by exactly one, so a bijection on closures cannot prove the unit step"
+}

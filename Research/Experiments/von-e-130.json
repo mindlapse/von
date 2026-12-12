@@ -1,0 +1,69 @@
+{
+  "experiment": "VON-E-130",
+  "profiles": {
+    "(1, 1, 1, 1, 2, 1)": {
+      "structures": 4608,
+      "c_values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gaps": []
+    },
+    "(1, 1, 1, 1, 1, 1)": {
+      "structures": 1024,
+      "c_values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "gaps": []
+    },
+    "(1, 1, 1, 1, 2)": {
+      "structures": 64,
+      "c_values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gaps": []
+    },
+    "(1, 1, 1, 2, 1)": {
+      "structures": 160,
+      "c_values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gaps": []
+    }
+  },
+  "verdict": "empty gaps for an exhaustively enumerated profile confirm the interval property there; nonempty refutes it"
+}

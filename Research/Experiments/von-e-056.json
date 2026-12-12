@@ -1,0 +1,12 @@
+{
+  "population": 65536,
+  "sets_with_no_repeated_level": 76,
+  "of_those_with_nullity_1": 76,
+  "violations_of_nullity_ge_level_size": 0,
+  "gap_distribution_nullity_minus_bound": {
+    "0": 65108,
+    "1": 352
+  },
+  "examples": [],
+  "claim": "nullity >= |highest repeated level| (implies #380: nullity >= 2 when any level repeats)"
+}

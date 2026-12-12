@@ -1,0 +1,20 @@
+{
+  "population": 65536,
+  "distinct_profiles": 20,
+  "profiles_with_more_than_one_nullity": 3,
+  "examples_of_ambiguity": {
+    "(1, 1, 1, 2, 2)": [
+      2,
+      3
+    ],
+    "(1, 1, 1, 2, 3)": [
+      3,
+      4
+    ],
+    "(1, 1, 1, 2, 4)": [
+      4,
+      5
+    ]
+  },
+  "nullity_is_a_function_of_the_profile": false
+}

@@ -1,0 +1,6 @@
+{
+  "experiment": "VON-E-148",
+  "principal_submatrices_checked": 23348,
+  "max_abs_det": 0,
+  "verdict": "max_abs_det == 0 confirms every principal submatrix of a membership matrix is singular"
+}

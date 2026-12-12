@@ -1,0 +1,64 @@
+{
+  "experiment": "VON-E-144",
+  "fibres": 29,
+  "fibres_with_full_support": 29,
+  "examples": [
+    {
+      "profile": [
+        1,
+        1
+      ],
+      "coeffs": [
+        1
+      ]
+    },
+    {
+      "profile": [
+        1,
+        1
+      ],
+      "coeffs": [
+        1
+      ]
+    },
+    {
+      "profile": [
+        1,
+        1
+      ],
+      "coeffs": [
+        1
+      ]
+    },
+    {
+      "profile": [
+        1,
+        1
+      ],
+      "coeffs": [
+        1
+      ]
+    },
+    {
+      "profile": [
+        1,
+        1
+      ],
+      "coeffs": [
+        1
+      ]
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1
+      ],
+      "coeffs": [
+        1,
+        1
+      ]
+    }
+  ],
+  "verdict": "full support for every fibre turns contiguity into a statement about positive coefficients"
+}

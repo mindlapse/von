@@ -1,0 +1,14 @@
+{
+  "count": 960,
+  "nullity_distribution": {
+    "2": 768,
+    "3": 192
+  },
+  "table_(twinsL2,twinsL3)_-> nullity counts": {
+    "(False, False)": {
+      "2": 768,
+      "3": 192
+    }
+  },
+  "twins_determine_nullity": false
+}

@@ -1,0 +1,77 @@
+{
+  "population": 65536,
+  "non_sharp_sets": 65460,
+  "pair_decomposition_explains": 65420,
+  "k_ary_decomposition_explains": 65428,
+  "two_distinct_decompositions_explains": 65444,
+  "residual": 16,
+  "residual_examples": [
+    {
+      "width": 6,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        4
+      ]
+    },
+    {
+      "width": 6,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        4
+      ]
+    },
+    {
+      "width": 6,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        4
+      ]
+    },
+    {
+      "width": 6,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        4
+      ]
+    },
+    {
+      "width": 6,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        4
+      ]
+    },
+    {
+      "width": 6,
+      "ranks": [
+        0,
+        1,
+        2,
+        3,
+        3,
+        4
+      ]
+    }
+  ],
+  "reading": "the Boolean mechanism (two distinct disjoint decompositions) explains all but the residual; each weakening of the hypothesis shrinks the residual"
+}

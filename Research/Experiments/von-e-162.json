@@ -1,0 +1,21 @@
+{
+  "experiment": "VON-E-162",
+  "by_size": {
+    "5": {
+      "closures": 120,
+      "max_abs_det_distribution": {
+        "1": 116,
+        "2": 4
+      }
+    },
+    "6": {
+      "closures": 3240,
+      "max_abs_det_distribution": {
+        "1": 2788,
+        "2": 444,
+        "3": 8
+      }
+    }
+  },
+  "verdict": "a key >= 3 in any distribution refutes the ceiling |det| <= 2"
+}

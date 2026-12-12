@@ -1,0 +1,312 @@
+{
+ "universe_size": 65536,
+ "by_width": [
+  {
+   "width": 1,
+   "sets": 1,
+   "distinct_profiles": 1,
+   "rigid_profiles": 1,
+   "most_common": [
+    [
+     1
+    ],
+    1
+   ]
+  },
+  {
+   "width": 2,
+   "sets": 1,
+   "distinct_profiles": 1,
+   "rigid_profiles": 1,
+   "most_common": [
+    [
+     1,
+     1
+    ],
+    1
+   ]
+  },
+  {
+   "width": 3,
+   "sets": 2,
+   "distinct_profiles": 1,
+   "rigid_profiles": 0,
+   "most_common": [
+    [
+     1,
+     1,
+     1
+    ],
+    2
+   ]
+  },
+  {
+   "width": 4,
+   "sets": 8,
+   "distinct_profiles": 1,
+   "rigid_profiles": 0,
+   "most_common": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    8
+   ]
+  },
+  {
+   "width": 5,
+   "sets": 68,
+   "distinct_profiles": 2,
+   "rigid_profiles": 0,
+   "most_common": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    64
+   ]
+  },
+  {
+   "width": 6,
+   "sets": 224,
+   "distinct_profiles": 2,
+   "rigid_profiles": 0,
+   "most_common": [
+    [
+     1,
+     1,
+     2,
+     1,
+     1
+    ],
+    128
+   ]
+  },
+  {
+   "width": 7,
+   "sets": 1024,
+   "distinct_profiles": 2,
+   "rigid_profiles": 0,
+   "most_common": [
+    [
+     1,
+     1,
+     2,
+     2,
+     1
+    ],
+    960
+   ]
+  },
+  {
+   "width": 8,
+   "sets": 3472,
+   "distinct_profiles": 2,
+   "rigid_profiles": 0,
+   "most_common": [
+    [
+     1,
+     1,
+     2,
+     3,
+     1
+    ],
+    3456
+   ]
+  },
+  {
+   "width": 9,
+   "sets": 7904,
+   "distinct_profiles": 1,
+   "rigid_profiles": 0,
+   "most_common": [
+    [
+     1,
+     1,
+     2,
+     4,
+     1
+    ],
+    7904
+   ]
+  },
+  {
+   "width": 10,
+   "sets": 12672,
+   "distinct_profiles": 1,
+   "rigid_profiles": 0,
+   "most_common": [
+    [
+     1,
+     1,
+     2,
+     5,
+     1
+    ],
+    12672
+   ]
+  },
+  {
+   "width": 11,
+   "sets": 14784,
+   "distinct_profiles": 1,
+   "rigid_profiles": 0,
+   "most_common": [
+    [
+     1,
+     1,
+     2,
+     6,
+     1
+    ],
+    14784
+   ]
+  },
+  {
+   "width": 12,
+   "sets": 12672,
+   "distinct_profiles": 1,
+   "rigid_profiles": 0,
+   "most_common": [
+    [
+     1,
+     1,
+     2,
+     7,
+     1
+    ],
+    12672
+   ]
+  },
+  {
+   "width": 13,
+   "sets": 7920,
+   "distinct_profiles": 1,
+   "rigid_profiles": 0,
+   "most_common": [
+    [
+     1,
+     1,
+     2,
+     8,
+     1
+    ],
+    7920
+   ]
+  },
+  {
+   "width": 14,
+   "sets": 3520,
+   "distinct_profiles": 1,
+   "rigid_profiles": 0,
+   "most_common": [
+    [
+     1,
+     1,
+     2,
+     9,
+     1
+    ],
+    3520
+   ]
+  },
+  {
+   "width": 15,
+   "sets": 1056,
+   "distinct_profiles": 1,
+   "rigid_profiles": 0,
+   "most_common": [
+    [
+     1,
+     1,
+     2,
+     10,
+     1
+    ],
+    1056
+   ]
+  },
+  {
+   "width": 16,
+   "sets": 192,
+   "distinct_profiles": 1,
+   "rigid_profiles": 0,
+   "most_common": [
+    [
+     1,
+     1,
+     2,
+     11,
+     1
+    ],
+    192
+   ]
+  },
+  {
+   "width": 17,
+   "sets": 16,
+   "distinct_profiles": 1,
+   "rigid_profiles": 0,
+   "most_common": [
+    [
+     1,
+     1,
+     2,
+     12,
+     1
+    ],
+    16
+   ]
+  }
+ ],
+ "profiles_seen": 21,
+ "profiles_mixing_transitivity": 19,
+ "examples_mixed": [
+  [
+   1,
+   1,
+   1
+  ],
+  [
+   1,
+   1,
+   1,
+   1
+  ],
+  [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  [
+   1,
+   1,
+   2,
+   1,
+   1
+  ],
+  [
+   1,
+   1,
+   2,
+   1
+  ]
+ ],
+ "transitive_count": 4131,
+ "transitive_profiles": [
+  [
+   1
+  ],
+  [
+   1,
+   1
+  ]
+ ]
+}

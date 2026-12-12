@@ -1,0 +1,36 @@
+{
+  "experiment": "VON-E-134",
+  "true_fibres": 41,
+  "structures": 35743,
+  "largest_fibre": 6144,
+  "fibres_with_gaps": 0,
+  "gap_examples": [],
+  "fibre_preserving_toggles": 206613,
+  "toggles_jumping_gt_1": 0,
+  "jump_examples": [],
+  "fibres_where_unit_steps_miss_max": 36,
+  "disconnect_examples": [
+    {
+      "profile": [
+        1,
+        1,
+        1
+      ],
+      "lo": 0,
+      "hi": 1,
+      "reach": 1,
+      "fibre": 2
+    },
+    {
+      "profile": [
+        1,
+        1,
+        1
+      ],
+      "lo": 0,
+      "hi": 1,
+      "reach": 1,
+      "fibre": 2
+    }
+  ]
+}

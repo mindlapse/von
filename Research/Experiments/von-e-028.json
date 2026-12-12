@@ -1,0 +1,69 @@
+{
+ "tested": 65536,
+ "violations": 0,
+ "equality": [
+  {
+   "rank": 0,
+   "code": 0,
+   "width": 1,
+   "max_indeg": 0,
+   "in_degrees": [
+    0
+   ]
+  },
+  {
+   "rank": 1,
+   "code": 1,
+   "width": 2,
+   "max_indeg": 1,
+   "in_degrees": [
+    0,
+    1
+   ]
+  },
+  {
+   "rank": 2,
+   "code": 2,
+   "width": 3,
+   "max_indeg": 1,
+   "in_degrees": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "rank": 3,
+   "code": 4,
+   "width": 4,
+   "max_indeg": 1,
+   "in_degrees": [
+    0,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "rank": 4,
+   "code": 16,
+   "width": 5,
+   "max_indeg": 1,
+   "in_degrees": [
+    0,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "all_max_indegree_le_one": true,
+ "by_rank": {
+  "0": 1,
+  "1": 1,
+  "2": 2,
+  "3": 12,
+  "4": 65520
+ }
+}

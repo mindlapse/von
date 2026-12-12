@@ -1,0 +1,74 @@
+[
+ {
+  "n": 0,
+  "zermelo": {
+   "V": 1,
+   "E": 0
+  },
+  "neumann": {
+   "V": 1,
+   "E": 0,
+   "clique_E": 0
+  }
+ },
+ {
+  "n": 1,
+  "zermelo": {
+   "V": 2,
+   "E": 1
+  },
+  "neumann": {
+   "V": 2,
+   "E": 1,
+   "clique_E": 1
+  }
+ },
+ {
+  "n": 2,
+  "zermelo": {
+   "V": 3,
+   "E": 2
+  },
+  "neumann": {
+   "V": 3,
+   "E": 3,
+   "clique_E": 3
+  }
+ },
+ {
+  "n": 3,
+  "zermelo": {
+   "V": 4,
+   "E": 3
+  },
+  "neumann": {
+   "V": 4,
+   "E": 6,
+   "clique_E": 6
+  }
+ },
+ {
+  "n": 4,
+  "zermelo": {
+   "V": 5,
+   "E": 4
+  },
+  "neumann": {
+   "V": 5,
+   "E": 10,
+   "clique_E": 10
+  }
+ },
+ {
+  "n": 5,
+  "zermelo": {
+   "V": 6,
+   "E": 5
+  },
+  "neumann": {
+   "V": 6,
+   "E": 15,
+   "clique_E": 15
+  }
+ }
+]

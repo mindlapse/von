@@ -1,0 +1,9 @@
+{
+ "coordinate_pairs": 753,
+ "row_convex_ok": 753,
+ "row_convex_bad": 0,
+ "overlap_ok": 753,
+ "overlap_bad": 0,
+ "bad_convex": [],
+ "bad_overlap": []
+}
