@@ -1,0 +1,35 @@
+{
+  "experiment": "von-e-280",
+  "question": "is -000609 lemma 5's formula true in mShape/esymmSub vocabulary?",
+  "claim": "e_p * e_q = sum_{s=0}^{min p q} C(p+q-2s, p-s) * m_{2^s 1^{p+q-2s}}",
+  "weights": "w x = 2 + 3x",
+  "range": {
+    "h": [
+      2,
+      6
+    ],
+    "p": [
+      0,
+      4
+    ],
+    "q": [
+      0,
+      4
+    ]
+  },
+  "checks": 125,
+  "nonzero": 100,
+  "zero": 25,
+  "zero_rule": "e_p = 0 iff p > |U|, so both sides vanish only at p > h or q > h; a zero elsewhere is counted as a failure",
+  "failures": 0,
+  "failure_samples": [],
+  "multi_term_checks": 46,
+  "multi_term_of": 125,
+  "extremal_witness": {
+    "h": 6,
+    "p": 4,
+    "q": 4,
+    "lhs": 6535752336
+  },
+  "verdict": "PASS"
+}

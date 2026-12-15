@@ -4,6 +4,8 @@ public import Von.SetTheory.EdgeCountCode
 public import Von.SetTheory.EvenCard
 public import Von.Combinatorics.InitialSegment
 
+set_option autoImplicit false
+
 /-!
 # The upper extremum is exactly the von Neumann numerals
 
@@ -429,6 +431,23 @@ public noncomputable def crossNonEdges (x : ZFSet.{u}) (h : ZFSet.HF x) :
   exact (ZFSet.tc x h ×ˢ ZFSet.tc x h).filter
     (fun p => (ZFSet.rank p.1 < ZFSet.rank p.2 ∧ ¬ (p.1 ∈ p.2)) ∨
               (ZFSet.rank p.2 < ZFSet.rank p.1 ∧ ¬ (p.2 ∈ p.1)))
+
+/-- **The oriented half of the defect.**  Of the two orientations `crossNonEdges` records, the one with the lower vertex first is
+the plain low-to-high pair set — the form in which the code layer counts the same defect (`VON-C-000379`, `-000382`). -/
+public theorem filter_crossNonEdges_rank_lt {x : ZFSet.{u}} (h : ZFSet.HF x) :
+    (crossNonEdges x h).filter (fun p => ZFSet.rank p.1 < ZFSet.rank p.2)
+      = (ZFSet.tc x h ×ˢ ZFSet.tc x h).filter
+          (fun p => ZFSet.rank p.1 < ZFSet.rank p.2 ∧ ¬ (p.1 ∈ p.2)) := by
+  classical
+  rw [crossNonEdges, Finset.filter_filter]
+  refine Finset.filter_congr ?_
+  intro p _
+  constructor
+  · rintro ⟨h1 | h1, h2⟩
+    · exact ⟨h2, h1.2⟩
+    · exact absurd h2 (not_lt.mpr (le_of_lt h1.1))
+  · rintro ⟨h1, h2⟩
+    exact ⟨Or.inl ⟨h1, h2⟩, h1⟩
 
 /-- **The defect splits.** `incomparablePairs = sameRankPairs ⊔ crossNonEdges`. -/
 public theorem incomparablePairs_eq_union {x : ZFSet.{u}} (h : ZFSet.HF x) :

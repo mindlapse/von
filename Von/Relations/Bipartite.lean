@@ -15,6 +15,8 @@ public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
 
+set_option autoImplicit false
+
 @[expose] public section
 
 /-!

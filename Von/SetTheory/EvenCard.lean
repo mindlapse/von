@@ -2,6 +2,8 @@ module
 
 public import Mathlib.Tactic
 
+set_option autoImplicit false
+
 /-!
 # A fixed-point-free involution halves a finset
 

@@ -11,6 +11,8 @@ public import Mathlib.SetTheory.Ordinal.Arithmetic
 public import Mathlib.Data.Set.Finite.Basic
 public import Mathlib.Data.Finset.Powerset
 
+set_option autoImplicit false
+
 @[expose] public section
 
 /-!
@@ -45,23 +47,23 @@ open Classical
 variable {x y : ZFSet.{u}}
 
 /-- A material set is finite when its class of elements is a finite set. -/
-def IsFinite (x : ZFSet.{u}) : Prop := Set.Finite {y : ZFSet.{u} | y ∈ x}
+public def IsFinite (x : ZFSet.{u}) : Prop := Set.Finite {y : ZFSet.{u} | y ∈ x}
 
 /-- The elements of a hereditarily finite set form a finite set. -/
-theorem HF.isFinite (h : HF x) : x.IsFinite := by
+public theorem HF.isFinite (h : HF x) : x.IsFinite := by
   refine ((Classical.choose h).finite_toSet).subset ?_
   intro y hy
   exact HF.mem_choose (h := h) hy
 
 /-- A material set built from a finset is finite. -/
-theorem isFinite_ofFinset (s : Finset ZFSet.{u}) : (ofFinset s).IsFinite := by
+public theorem isFinite_ofFinset (s : Finset ZFSet.{u}) : (ofFinset s).IsFinite := by
   have h : {y : ZFSet.{u} | y ∈ ofFinset s} = (↑s : Set ZFSet.{u}) := by
     ext y
     simp [mem_ofFinset]
   rw [IsFinite, h]
   exact s.finite_toSet
 
-theorem isFinite_empty : (∅ : ZFSet.{u}).IsFinite := by
+public theorem isFinite_empty : (∅ : ZFSet.{u}).IsFinite := by
   have h : {y : ZFSet.{u} | y ∈ (∅ : ZFSet.{u})} = (∅ : Set ZFSet.{u}) := by
     ext y
     simp
@@ -69,13 +71,13 @@ theorem isFinite_empty : (∅ : ZFSet.{u}).IsFinite := by
   exact Set.finite_empty
 
 /-- A finite material set is the material set of a finset. -/
-theorem IsFinite.exists_finset (h : x.IsFinite) :
+public theorem IsFinite.exists_finset (h : x.IsFinite) :
     ∃ s : Finset ZFSet.{u}, ∀ y, y ∈ x ↔ y ∈ s :=
   ⟨h.toFinset, fun _ => (h.mem_toFinset).symm⟩
 
 /-- **Subsets of a finite set are coded by finsets.**  This is the lemma that makes the powerset
 finite: a subset `b ⊆ x` is exactly the material set of the elements of `x` that it contains. -/
-theorem IsFinite.eq_ofFinset_filter (h : x.IsFinite) {b : ZFSet.{u}} (hb : b ⊆ x) :
+public theorem IsFinite.eq_ofFinset_filter (h : x.IsFinite) {b : ZFSet.{u}} (hb : b ⊆ x) :
     b = ofFinset (h.toFinset.filter (fun z => z ∈ b)) := by
   classical
   apply ZFSet.ext
@@ -84,7 +86,7 @@ theorem IsFinite.eq_ofFinset_filter (h : x.IsFinite) {b : ZFSet.{u}} (hb : b ⊆
   exact ⟨fun hz => ⟨hb hz, hz⟩, fun hz => hz.2⟩
 
 /-- **The powerset of a finite set is finite.** -/
-theorem IsFinite.powerset (h : x.IsFinite) : x.powerset.IsFinite := by
+public theorem IsFinite.powerset (h : x.IsFinite) : x.powerset.IsFinite := by
   classical
   have key : {b : ZFSet.{u} | b ⊆ x}
       = Set.range (fun t : {t : Finset ZFSet.{u} // t ⊆ h.toFinset} => ofFinset t.1) := by
@@ -110,7 +112,7 @@ theorem IsFinite.powerset (h : x.IsFinite) : x.powerset.IsFinite := by
 
 /-- **`V_ n` is finite for `n : ℕ`.**  Induction, using `V_ (n+1) = 𝒫 (V_ n)` and finiteness of the
 powerset — the lemma Mathlib does not have. -/
-theorem finite_vonNeumann_nat : ∀ n : ℕ, (vonNeumann (n : Ordinal.{u})).IsFinite
+public theorem finite_vonNeumann_nat : ∀ n : ℕ, (vonNeumann (n : Ordinal.{u})).IsFinite
   | 0 => by
     have h : ((0 : ℕ) : Ordinal.{u}) = 0 := Nat.cast_zero
     rw [h, vonNeumann_zero]
@@ -123,7 +125,7 @@ theorem finite_vonNeumann_nat : ∀ n : ℕ, (vonNeumann (n : Ordinal.{u})).IsFi
 
 /-- **A set of rank below `ω` is hereditarily finite.**  The witness is `V_ (n+1)` where `rank x = n`:
 it is finite, transitive, and contains `x`. -/
-theorem HF.of_rank_lt_omega {x : ZFSet.{u}} (h : rank x < Ordinal.omega0.{u}) : HF x := by
+public theorem HF.of_rank_lt_omega {x : ZFSet.{u}} (h : rank x < Ordinal.omega0.{u}) : HF x := by
   obtain ⟨n, hn⟩ := Ordinal.lt_omega0.mp h
   have hfin : (vonNeumann ((n + 1 : ℕ) : Ordinal.{u})).IsFinite := finite_vonNeumann_nat (n + 1)
   obtain ⟨s, hs⟩ := hfin.exists_finset
@@ -135,11 +137,11 @@ theorem HF.of_rank_lt_omega {x : ZFSet.{u}} (h : rank x < Ordinal.omega0.{u}) : 
     exact isTransitive_vonNeumann _ a ha hb
 
 /-- **The hereditarily finite sets are exactly the sets of rank below `ω`.** -/
-theorem hf_iff_rank_lt_omega {x : ZFSet.{u}} : HF x ↔ rank x < Ordinal.omega0.{u} :=
+public theorem hf_iff_rank_lt_omega {x : ZFSet.{u}} : HF x ↔ rank x < Ordinal.omega0.{u} :=
   ⟨HF.rank_lt_omega, HF.of_rank_lt_omega⟩
 
 /-- **The hereditarily finite sets are exactly the elements of some finite von Neumann level.** -/
-theorem hf_iff_exists_mem_vonNeumann {x : ZFSet.{u}} :
+public theorem hf_iff_exists_mem_vonNeumann {x : ZFSet.{u}} :
     HF x ↔ ∃ n : ℕ, x ∈ vonNeumann (n : Ordinal.{u}) := by
   rw [hf_iff_rank_lt_omega, Ordinal.lt_omega0]
   constructor

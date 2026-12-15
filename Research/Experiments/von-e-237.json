@@ -1,0 +1,32 @@
+{
+  "claims": {
+    "one_weight_increase_moves_the_peak_at_most_one_rung": true,
+    "coefficients_are_unimodal_at_every_length": true,
+    "deleted_sequences_are_unimodal_too": true
+  },
+  "witnesses": {
+    "one_rung_configurations": 2450,
+    "one_rung_violations": [],
+    "largest_observed_move": {
+      "size": 1,
+      "witness": {
+        "family": "geometric_2",
+        "h": 4,
+        "index": 0,
+        "delta": 9,
+        "from": 3,
+        "to": 4
+      }
+    },
+    "families_checked_for_unimodality": 35,
+    "deletions_checked_for_unimodality": 245,
+    "unimodality_violations": [],
+    "deletion_unimodality_violations": []
+  },
+  "notes": [
+    "Lengths run 4 to 10 rather than more deltas at length 5. A peak claim that held at length 5 and failed at length 9 would be invisible in the earlier population, and the programme's rule is to move the parameter.",
+    "Unimodality of the DELETED sequences matters separately: VON-C-000515 states the interior threshold as the peak step of the sequence with one weight removed, so a claim about interior rungs is a claim about the shape of a shorter family's coefficients.",
+    "VON-C-000516 proves the ladder's descent is irreversible from `1 < sum 1/w_j` alone, needing nothing about the tower's growth; that is why unimodality survived every length here. The one-rung bound is not proved and would need a comparison between the peak-step sequences of a family and of its deletions.",
+    "All arithmetic is exact integer arithmetic; the largest intermediate at h=10 is about 3^(45), no floating point."
+  ]
+}

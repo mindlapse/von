@@ -1,0 +1,36 @@
+{
+  "experiment": "von-e-278",
+  "question": "is sum_disjoint_pairs non-vacuous, and are its zeros legitimate?",
+  "declaration": "Von.sum_disjoint_pairs",
+  "weight": "w x = 3 + 7x + x^2",
+  "range": {
+    "h": [
+      3,
+      7
+    ],
+    "p": [
+      0,
+      4
+    ],
+    "q": [
+      0,
+      4
+    ]
+  },
+  "checks": 125,
+  "nonzero": 90,
+  "zero": 35,
+  "failures": 0,
+  "zero_rule": "both sides vanish exactly when p + q > h: no (p+q)-subset of a h-set, and no disjoint pair of total size p+q",
+  "unexplained_zeros": [],
+  "failure_samples": [],
+  "extremal_witness": {
+    "h": 7,
+    "p": 3,
+    "q": 4,
+    "lhs": 191972334015,
+    "rhs": 191972334015,
+    "identity": "35 * e_7"
+  },
+  "verdict": "PASS"
+}

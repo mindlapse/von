@@ -1,0 +1,237 @@
+{
+  "families": [
+    {
+      "family": "ladder",
+      "weights_head": [
+        1,
+        1,
+        2,
+        12,
+        65520
+      ],
+      "holds": true,
+      "tail_bound_satisfied_where_hypothesis_holds": true,
+      "hypothesis_failures": [],
+      "best_bound_float": 0.63197,
+      "best_cut_J": 3,
+      "best_rho_float": 0.000183,
+      "certified": true
+    },
+    {
+      "family": "geometric",
+      "weights_head": [
+        1,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "holds": false,
+      "tail_bound_satisfied_where_hypothesis_holds": true,
+      "hypothesis_failures": [],
+      "best_bound_float": 1.33334,
+      "best_cut_J": 10,
+      "best_rho_float": 0.5,
+      "certified": false
+    },
+    {
+      "family": "gap_t_0.05",
+      "weights_head": [
+        1,
+        1,
+        3,
+        6,
+        12,
+        25,
+        51,
+        104
+      ],
+      "holds": true,
+      "tail_bound_satisfied_where_hypothesis_holds": true,
+      "hypothesis_failures": [],
+      "best_bound_float": 0.80668,
+      "best_cut_J": 8,
+      "best_rho_float": 0.488584,
+      "certified": true
+    },
+    {
+      "family": "gap_t_0.2",
+      "weights_head": [
+        1,
+        1,
+        3,
+        6,
+        14,
+        30,
+        66,
+        146
+      ],
+      "holds": true,
+      "tail_bound_satisfied_where_hypothesis_holds": true,
+      "hypothesis_failures": [],
+      "best_bound_float": 0.759808,
+      "best_cut_J": 8,
+      "best_rho_float": 0.454674,
+      "certified": true
+    },
+    {
+      "family": "gap_t_0.5",
+      "weights_head": [
+        1,
+        1,
+        3,
+        8,
+        20,
+        50,
+        125,
+        312
+      ],
+      "holds": true,
+      "tail_bound_satisfied_where_hypothesis_holds": true,
+      "hypothesis_failures": [],
+      "best_bound_float": 0.623528,
+      "best_cut_J": 8,
+      "best_rho_float": 0.4,
+      "certified": true
+    },
+    {
+      "family": "gap_t_1.0",
+      "weights_head": [
+        1,
+        1,
+        4,
+        12,
+        36,
+        108,
+        324,
+        972
+      ],
+      "holds": true,
+      "tail_bound_satisfied_where_hypothesis_holds": true,
+      "hypothesis_failures": [],
+      "best_bound_float": 0.410156,
+      "best_cut_J": 8,
+      "best_rho_float": 0.333333,
+      "certified": true
+    },
+    {
+      "family": "pure_geometric_r_0.5",
+      "weights_head": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "holds": true,
+      "tail_bound_satisfied_where_hypothesis_holds": true,
+      "hypothesis_failures": [],
+      "best_bound_float": 0.33374,
+      "best_cut_J": 6,
+      "best_rho_float": 0.5,
+      "certified": true
+    },
+    {
+      "family": "pure_geometric_r_0.6",
+      "weights_head": [
+        1,
+        2,
+        3,
+        5,
+        8,
+        13,
+        21,
+        36
+      ],
+      "holds": true,
+      "tail_bound_satisfied_where_hypothesis_holds": true,
+      "hypothesis_failures": [],
+      "best_bound_float": 0.701392,
+      "best_cut_J": 6,
+      "best_rho_float": 0.583333,
+      "certified": true
+    },
+    {
+      "family": "pure_geometric_r_0.7",
+      "weights_head": [
+        1,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        12
+      ],
+      "holds": false,
+      "tail_bound_satisfied_where_hypothesis_holds": true,
+      "hypothesis_failures": [],
+      "best_bound_float": 2.727431,
+      "best_cut_J": 6,
+      "best_rho_float": 0.666667,
+      "certified": false
+    },
+    {
+      "family": "pure_geometric_r_0.9",
+      "weights_head": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "holds": false,
+      "tail_bound_satisfied_where_hypothesis_holds": true,
+      "hypothesis_failures": [
+        {
+          "J": 2,
+          "rho_float": 1.0
+        },
+        {
+          "J": 3,
+          "rho_float": 1.0
+        },
+        {
+          "J": 4,
+          "rho_float": 1.0
+        },
+        {
+          "J": 5,
+          "rho_float": 1.0
+        },
+        {
+          "J": 6,
+          "rho_float": 1.0
+        }
+      ],
+      "best_bound_float": null,
+      "best_cut_J": null,
+      "best_rho_float": null,
+      "certified": false
+    }
+  ],
+  "claims": {
+    "tail_bound_holds_wherever_rho_lt_one": true,
+    "decay_hypothesis_can_fail_by_rounding": true,
+    "criterion_is_sound": true,
+    "criterion_is_not_vacuous": true,
+    "certifies_the_ladder": true,
+    "never_certifies_a_failing_family": true
+  },
+  "notes": [
+    "Soundness is checked first and stated as 'never certifies a failing family', because a criterion that certifies a failing family would license a false lemma. Non-vacuity is checked separately: a criterion that certifies nothing is equally useless and easier to mistake for safety.",
+    "The decay hypothesis rho < 1 and the bound itself are reported separately. A cut where two consecutive reciprocals are equal -- which rounding produces, see pure_geometric_r_0.9 -- has no admissible rho and is evidence about the hypothesis, not about the bound. Conflating the two was a defect of the first version.",
+    "tau is computed twice (explicit pair sum and the recipPair recursion) and the assertion fires if they differ, so the quantity the criterion is tested against cannot be misindexed.",
+    "The sweep over the cut J is reported with its best value: the criterion needs an exhibited J, so a family that is certified only at an unstated cut is not certified by the experiment.",
+    "pure_geometric families use w_j = ceil(r^-j) so u_j is only approximately r^j; VON-C-000500 already found one measurement invalidated by rounding of exactly this kind, so the ratio is reported as measured, not as nominal."
+  ]
+}

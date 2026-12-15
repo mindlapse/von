@@ -1,0 +1,21 @@
+{
+  "experiment": "von-e-262",
+  "claim_A": "4*e4 + e2*p2 + p4 = e3*p1 + e1*p3  (Newton at degree 4, subtraction-free)",
+  "claim_B": "the degree-4 induction step's w-bracket 3e3 + e1*p2 - e2*p1 - p3 vanishes (it is the cube identity)",
+  "parameters": {
+    "seed": 13,
+    "points": 200,
+    "n_range": [
+      0,
+      7
+    ],
+    "weight_range": [
+      0,
+      9
+    ]
+  },
+  "A_mismatches": 0,
+  "B_mismatches": 0,
+  "correction_to_VON_C_000594": "k=3 needs e_4 only, not e_4 and e_5; e_5 belongs to k=4",
+  "verdict": "identity holds and the step's bracket vanishes identically; the degree-4 induction therefore consumes degree 3, so `nlinarith [ih]` alone cannot close it"
+}

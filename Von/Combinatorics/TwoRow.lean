@@ -6,6 +6,8 @@ Released under Apache 2.0 license.
 -/
 public import Mathlib
 
+set_option autoImplicit false
+
 /-!
 # Union of two adjacent integer intervals
 

@@ -3,6 +3,10 @@ module
 public import Von.SetTheory.RankTower
 public import Von.SetTheory.HF
 
+
+universe u
+set_option autoImplicit false
+
 /-!
 # How many members a set can have, by rank
 

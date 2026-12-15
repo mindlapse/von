@@ -1,0 +1,69 @@
+{
+  "experiment": "von-e-279",
+  "question": "is sum_psc_subset non-vacuous, and is s <= p load-bearing?",
+  "declaration": "Von.sum_psc_subset",
+  "summand": "f S X = 1000*sum(x+1 for x in S) + sum(x+1 for x in X)  [asymmetric]",
+  "range": {
+    "h": [
+      2,
+      6
+    ],
+    "p": [
+      0,
+      7
+    ],
+    "s": [
+      0,
+      7
+    ]
+  },
+  "checks": 110,
+  "nonzero": 75,
+  "zero": 35,
+  "failures": 0,
+  "failure_samples": [],
+  "extremal_witness": {
+    "h": 6,
+    "s": 2,
+    "p": 4,
+    "lhs": 630630,
+    "identity": "p-subsets of U with an s-subset of each"
+  },
+  "verdict": "PASS",
+  "hypothesis_probe": {
+    "description": "same identity evaluated at s > p, where the lemma's hypothesis fails",
+    "pairs_tested": 55,
+    "violations": 55,
+    "reading": "measured with \u2115 TRUNCATION EMULATED (max(0, p-s)): the identity is false at s > p, because p - s truncates to 0 on the right while the left side is empty. Without that emulation Python's signed subtraction makes both sides 0 and the probe reports a false 'not load-bearing'.",
+    "samples": [
+      {
+        "h": 2,
+        "s": 1,
+        "p": 0,
+        "lhs": 0,
+        "rhs": 3000
+      },
+      {
+        "h": 2,
+        "s": 2,
+        "p": 0,
+        "lhs": 0,
+        "rhs": 3000
+      },
+      {
+        "h": 2,
+        "s": 2,
+        "p": 1,
+        "lhs": 0,
+        "rhs": 3000
+      },
+      {
+        "h": 3,
+        "s": 1,
+        "p": 0,
+        "lhs": 0,
+        "rhs": 6000
+      }
+    ]
+  }
+}

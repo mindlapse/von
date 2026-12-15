@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" data-theme="sets">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hereditarily finite set · Von</title>
+<meta name="description" content="Concept · the objects of the library">
+<link rel="stylesheet" href="../assets/style.css?v=1">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <button class="navtoggle" aria-expanded="false" aria-controls="sidebar">☰ <span>Menu</span></button>
+  <a class="brand" href="../index.html"><span class="brandmark">V</span> Von</a>
+  <div class="search">
+    <input id="q" type="search" placeholder="Search concepts and theorems…" aria-label="Search" autocomplete="off">
+    <div id="qres" class="qres" hidden></div>
+  </div>
+  <a class="repo" href="https://github.com/examesh/von" title="Source repository">repo ↗</a>
+</header>
+<div class="shell">
+  <aside id="sidebar" class="sidebar">
+    <nav><div class='navgroup'><div class='navtitle'>Start</div><ul>
+<li><a class='navlink' href='../index.html'>Overview</a></li>
+<li><a class='navlink' href='../start.html'>Guided tour</a></li>
+<li><a class='navlink' href='../map.html'>Concept map</a></li>
+<li><a class='navlink' href='../glossary.html'>Glossary</a></li>
+</ul></div>
+<div class='navgroup'><div class='navtitle'>Concepts</div><ul>
+<li><a class='navlink' href='../concepts/set.html'>Set</a></li>
+<li><a class='navlink' href='../concepts/membership.html'>Membership</a></li>
+<li><a class='navlink' href='../concepts/subset.html'>Subset</a></li>
+<li><a class='navlink' href='../concepts/union-intersection.html'>∪, ∩, ∖</a></li>
+<li><a class='navlink' href='../concepts/finite.html'>Finite</a></li>
+<li><a class='navlink active' href='../concepts/hereditarily-finite.html'>Hereditarily finite</a></li>
+<li><a class='navlink' href='../concepts/function.html'>Functions</a></li>
+<li><a class='navlink' href='../concepts/well-founded.html'>Well-founded</a></li>
+<li><a class='navlink' href='../concepts/rank.html'>Rank</a></li>
+<li><a class='navlink' href='../concepts/ordinal.html'>Ordinal</a></li>
+<li><a class='navlink' href='../concepts/transitive-set.html'>Transitive set</a></li>
+<li><a class='navlink' href='../concepts/transitive-closure.html'>Transitive closure</a></li>
+<li><a class='navlink' href='../concepts/cardinality.html'>Cardinality</a></li>
+<li><a class='navlink' href='../concepts/binary.html'>Binary and bits</a></li>
+<li><a class='navlink' href='../concepts/ackermann-code.html'>Ackermann code</a></li>
+<li><a class='navlink' href='../concepts/tower.html'>Tower and log*</a></li>
+<li><a class='navlink' href='../concepts/numeral-von-neumann.html'>von Neumann numerals</a></li>
+<li><a class='navlink' href='../concepts/numeral-zermelo.html'>Zermelo numerals</a></li>
+<li><a class='navlink' href='../concepts/chain.html'>Chain</a></li>
+<li><a class='navlink' href='../concepts/graph.html'>Graph</a></li>
+<li><a class='navlink' href='../concepts/digraph.html'>Digraph and height</a></li>
+<li><a class='navlink' href='../concepts/membership-graph.html'>Membership graph</a></li>
+<li><a class='navlink' href='../concepts/path.html'>Path</a></li>
+<li><a class='navlink' href='../concepts/tree.html'>Tree</a></li>
+<li><a class='navlink' href='../concepts/clique.html'>Clique</a></li>
+<li><a class='navlink' href='../concepts/bipartite-graph.html'>Bipartite graph</a></li>
+<li><a class='navlink' href='../concepts/width.html'>Width</a></li>
+<li><a class='navlink' href='../concepts/level-profile.html'>Level profile</a></li>
+<li><a class='navlink' href='../concepts/walk.html'>Walk</a></li>
+<li><a class='navlink' href='../concepts/mostowski.html'>Mostowski collapse</a></li>
+<li><a class='navlink' href='../concepts/matrix.html'>Matrix</a></li>
+<li><a class='navlink' href='../concepts/nilpotent.html'>Nilpotent</a></li>
+<li><a class='navlink' href='../concepts/charpoly.html'>Characteristic polynomial</a></li>
+<li><a class='navlink' href='../concepts/matrix-rank.html'>Matrix rank</a></li>
+<li><a class='navlink' href='../concepts/minor.html'>Minors and cost</a></li>
+<li><a class='navlink' href='../concepts/double-counting.html'>Double counting</a></li>
+</ul></div>
+<div class='navgroup'><div class='navtitle'>Theorems</div>
+<div class='navsub'>Sets</div><ul>
+<li><a class='navlink' href='../theorems/relComp_invertible_iff_bijective.html'>Isomorphism ⟺ bijection</a></li>
+<li><a class='navlink' href='../theorems/memChain_iff.html'>Rank = longest chain</a></li>
+</ul>
+<div class='navsub'>Codes</div><ul>
+<li><a class='navlink' href='../theorems/enc_injective.html'>Code is injective</a></li>
+<li><a class='navlink' href='../theorems/subset_iff_land_eq.html'>⊆ is a bit test</a></li>
+<li><a class='navlink' href='../theorems/enc_union.html'>∪ is +</a></li>
+<li><a class='navlink' href='../theorems/EncTower_rank_tight.html'>Rank = log*</a></li>
+<li><a class='navlink' href='../theorems/enc_reflects_iff_isOrdinal.html'>Order reflection</a></li>
+</ul>
+<div class='navsub'>Graphs</div><ul>
+<li><a class='navlink' href='../theorems/edgeCount_squeeze.html'>The squeeze</a></li>
+<li><a class='navlink' href='../theorems/edgeCount_eq_iff_exists_chain.html'>Floor ⟺ Zermelo</a></li>
+<li><a class='navlink' href='../theorems/edgeCount_eq_choose_iff.html'>Ceiling ⟺ numerals</a></li>
+<li><a class='navlink' href='../theorems/edgeCount_mono.html'>E is monotone</a></li>
+<li><a class='navlink' href='../theorems/build_mem_iff_of_path.html'>Hamiltonian ⟹ set graph</a></li>
+<li><a class='navlink' href='../theorems/height_eq_rank.html'>height = rank</a></li>
+<li><a class='navlink' href='../theorems/mem_collapse.html'>Collapse ⟹ membership</a></li>
+</ul>
+<div class='navsub'>Matrices</div><ul>
+<li><a class='navlink' href='../theorems/code_kids.html'>Tree from a number</a></li>
+<li><a class='navlink' href='../theorems/exists_minor_realisation.html'>Every pattern realisable</a></li>
+<li><a class='navlink' href='../theorems/det_eq_zero_of_acyclic.html'>Acyclic ⟹ det 0</a></li>
+<li><a class='navlink' href='../theorems/pow_adjMatrix_eq_walkCount.html'>Powers count walks</a></li>
+<li><a class='navlink' href='../theorems/memMatrixTC_nilpotency_index.html'>Nilpotency = rank + 1</a></li>
+<li><a class='navlink' href='../theorems/charpoly_eq_of_iso.html'>charpoly is functorial</a></li>
+<li><a class='navlink' href='../theorems/rank_memMatrixTC_le.html'>rank ≤ width − 1</a></li>
+<li><a class='navlink' href='../theorems/chain_le_rank.html'>Chain ⟹ rank</a></li>
+<li><a class='navlink' href='../theorems/card_level_le_finrank_ker.html'>Nullity ≥ |level|</a></li>
+<li><a class='navlink' href='../theorems/exists_minor_realisation_cost.html'>Cost of a pattern</a></li>
+</ul>
+<div class='navsub'>Ordinals</div><ul>
+<li><a class='navlink' href='../theorems/transitive_vertices_iff_vNum.html'>Every vertex transitive</a></li>
+<li><a class='navlink' href='../theorems/vNum_union.html'>∪ on numerals</a></li>
+<li><a class='navlink' href='../theorems/chain_union_not_chain.html'>No operation on chain</a></li>
+</ul>
+<div class='navsub'>Counting</div><ul>
+<li><a class='navlink' href='../theorems/card_hfRankLt.html'>Counting a level</a></li>
+<li><a class='navlink' href='../theorems/card_incomparable_eq.html'>Gap = incomparable</a></li>
+<li><a class='navlink' href='../theorems/even_card_crossNonEdges.html'>Defect is even</a></li>
+<li><a class='navlink' href='../theorems/sum_leftDeg_eq_sum_rightDeg.html'>Degrees balance</a></li>
+<li><a class='navlink' href='../theorems/card_elems_funs.html'>|T^S| = |T|^|S|</a></li>
+</ul>
+</div>
+<div class='navgroup'><div class='navtitle'>Reference</div><ul>
+<li><a class='navlink' href='../all-theorems.html'>All declarations</a></li>
+</ul></div></nav>
+    <div class="navfoot">Every statement on this site is copied from <code>Documentation/theorem-index.tsv</code>; every proof is in <code>Von/</code>.</div>
+  </aside>
+  <main id="main" class="main">
+    <nav class='crumbs'><a href='../index.html'>Overview</a><span class='sep'>/</span><span>Concepts</span><span class='sep'>/</span><span>Hereditarily finite set</span></nav>
+    <p class='kicker'>Concept · the objects of the library</p>
+    <h1>Hereditarily finite set</h1>
+<p class='lede'><code>HF x</code> says: <code>x</code> is finite, every member of <code>x</code> is finite, every member of a member is finite, and so on down to <code>∅</code>. These are the objects the whole library is about — and they are exactly the sets that can be written down with brackets alone.</p>
+<div class='prose '><p>A set is <strong>hereditarily finite</strong> when its transitive closure is finite — equivalently, when the nesting terminates and every set you meet on the way down is finite. <code>∅</code> is HF; <code>{∅}</code> is HF; <code>{{{∅}}}</code> is HF. A set whose member is an infinite set is not.</p><p>The predicate is <code>ZFSet.HF</code>, and it comes with closure properties the library needs: <code>HF</code> is closed under <code>insert</code>, <code>union</code>, <code>sep</code>, <code>sUnion</code>, <code>ofFinset</code>, intersection, difference, product, and powerset. So the operations of the previous page preserve the class.</p><h3 class='sub'>Why this class and not all sets</h3><ul class='tight'><li><strong>It can be enumerated.</strong> There are countably many HF sets, and the library builds an explicit bijection with <code>ℕ</code> (<a class='xref' href='../theorems/enc_injective.html' title='Code is injective'>the Ackermann equivalence</a>).</li><li><strong>It is the class where <code>rank</code> is a natural number.</strong> <code>HF x ↔ rank x &lt; ω</code>.</li><li><strong>It is closed under everything the library does</strong>, so no theorem needs a side condition about straying outside the class.</li></ul><h3 class='sub'>The counting theorem</h3><p>The class is not just countable, it is counted exactly, level by level. Write <code>T r</code> for the tower <code>0, 1, 2, 4, 16, 65536, …</code> (each entry is two to the previous). Then</p><div class='formula'>#{x : HF x and rank x &lt; r} = T r        #{x : rank x = k} = T(k+1) − T k</div><p>The first is <code>Von.card_hfRankLt</code>, the second <code>Von.card_hfRankEq</code>. So the HF sets are not a vague collection: below rank 3 there are exactly 4 of them, below rank 4 exactly 16, below rank 5 exactly 65,536 — which is why the experiments in this repository can be exhaustive at that scale.</p><aside class='note'>The name is standard (and old). What is not standard is that this library proves the class has a <strong>code</strong> that is itself a monoid homomorphism, and that the class's graph invariants have sharp extremes. The mathematics is classical; the machine-checked interface is the contribution.</aside></div>
+<div class='prose aside'><h3 class='sub'>In Lean</h3><pre class='lean'><code>#check ZFSet.HF            -- the class
+#check ZFSet.hf_empty      -- ∅ is HF
+#check ZFSet.hf_singleton  -- {x} is HF when x is
+#check Von.card_hfRankLt   -- exactly T r sets below rank r</code></pre></div>
+<section class='related'><h2>Where this concept is used</h2><ul class='linklist'><li><a class='xref' href='../theorems/enc_injective.html'>No two sets share a code</a> <span class='mono dim'>enc_injective</span></li><li><a class='xref' href='../theorems/card_hfRankLt.html'>Exactly T r sets below rank r</a> <span class='mono dim'>card_hfRankLt</span></li></ul></section>
+<section class='related'><h2>Builds on</h2><ul class='linklist row'><li><a class='xref' href='finite.html'>Finite</a></li><li><a class='xref' href='rank.html'>Rank</a></li></ul></section>
+    <nav class='pagerbar'><a class='pager prev' href='../concepts/finite.html'><span>Previous</span>Finite</a><a class='pager next' href='../concepts/function.html'><span>Next</span>Function, injective, bijective</a></nav>
+  </main>
+</div>
+<script type="application/json" id="search-index">[{"t": "Binary and bitwise operations", "u": "../concepts/binary.html", "k": "concept"}, {"t": "The Ackermann code", "u": "../concepts/ackermann-code.html", "k": "concept"}, {"t": "The tower of twos, and log*", "u": "../concepts/tower.html", "k": "concept"}, {"t": "The von Neumann numerals", "u": "../concepts/numeral-von-neumann.html", "k": "concept"}, {"t": "The Zermelo numerals", "u": "../concepts/numeral-zermelo.html", "k": "concept"}, {"t": "Chain (total order)", "u": "../concepts/chain.html", "k": "concept"}, {"t": "Tree", "u": "../concepts/tree.html", "k": "concept"}, {"t": "Bipartite graph", "u": "../concepts/bipartite-graph.html", "k": "concept"}, {"t": "Graph", "u": "../concepts/graph.html", "k": "concept"}, {"t": "Directed graph, extensionality, height", "u": "../concepts/digraph.html", "k": "concept"}, {"t": "The membership graph", "u": "../concepts/membership-graph.html", "k": "concept"}, {"t": "Path and Hamiltonian path", "u": "../concepts/path.html", "k": "concept"}, {"t": "Clique and comparability", "u": "../concepts/clique.html", "k": "concept"}, {"t": "Width", "u": "../concepts/width.html", "k": "concept"}, {"t": "Level profile", "u": "../concepts/level-profile.html", "k": "concept"}, {"t": "Walk", "u": "../concepts/walk.html", "k": "concept"}, {"t": "Matrix", "u": "../concepts/matrix.html", "k": "concept"}, {"t": "Nilpotent matrix", "u": "../concepts/nilpotent.html", "k": "concept"}, {"t": "Characteristic polynomial", "u": "../concepts/charpoly.html", "k": "concept"}, {"t": "Matrix rank (and why it is not the set's rank)", "u": "../concepts/matrix-rank.html", "k": "concept"}, {"t": "Minor, determinant, and representation cost", "u": "../concepts/minor.html", "k": "concept"}, {"t": "Double counting", "u": "../concepts/double-counting.html", "k": "concept"}, {"t": "Function, injective, bijective", "u": "../concepts/function.html", "k": "concept"}, {"t": "Well-founded relation", "u": "../concepts/well-founded.html", "k": "concept"}, {"t": "Rank", "u": "../concepts/rank.html", "k": "concept"}, {"t": "Ordinal", "u": "../concepts/ordinal.html", "k": "concept"}, {"t": "Transitive set", "u": "../concepts/transitive-set.html", "k": "concept"}, {"t": "Transitive closure", "u": "../concepts/transitive-closure.html", "k": "concept"}, {"t": "Cardinality", "u": "../concepts/cardinality.html", "k": "concept"}, {"t": "Mostowski collapse", "u": "../concepts/mostowski.html", "k": "concept"}, {"t": "Set", "u": "../concepts/set.html", "k": "concept"}, {"t": "Membership and extensionality", "u": "../concepts/membership.html", "k": "concept"}, {"t": "Subset and inclusion", "u": "../concepts/subset.html", "k": "concept"}, {"t": "Union, intersection, difference", "u": "../concepts/union-intersection.html", "k": "concept"}, {"t": "Finite", "u": "../concepts/finite.html", "k": "concept"}, {"t": "Hereditarily finite set", "u": "../concepts/hereditarily-finite.html", "k": "concept"}, {"t": "No two sets share a code", "u": "../theorems/enc_injective.html", "k": "theorem"}, {"t": "Inclusion is bitwise containment", "u": "../theorems/subset_iff_land_eq.html", "k": "theorem"}, {"t": "Disjoint union is addition", "u": "../theorems/enc_union.html", "k": "theorem"}, {"t": "Rank is the iterated logarithm of the code, sharply", "u": "../theorems/EncTower_rank_tight.html", "k": "theorem"}, {"t": "Exactly T r sets below rank r", "u": "../theorems/card_hfRankLt.html", "k": "theorem"}, {"t": "Every set's picture is squeezed between two formulas", "u": "../theorems/edgeCount_squeeze.html", "k": "theorem"}, {"t": "The floor is exactly the Zermelo numerals", "u": "../theorems/edgeCount_eq_iff_exists_chain.html", "k": "theorem"}, {"t": "The ceiling is exactly the von Neumann numerals", "u": "../theorems/edgeCount_eq_choose_iff.html", "k": "theorem"}, {"t": "The gap is half the incomparable pairs", "u": "../theorems/card_incomparable_eq.html", "k": "theorem"}, {"t": "Cross-level incomparability comes in pairs", "u": "../theorems/even_card_crossNonEdges.html", "k": "theorem"}, {"t": "Adding members never removes arrows", "u": "../theorems/edgeCount_mono.html", "k": "theorem"}, {"t": "A tree is recoverable from one number", "u": "../theorems/code_kids.html", "k": "theorem"}, {"t": "Every 0/1 pattern is a membership pattern", "u": "../theorems/exists_minor_realisation.html", "k": "theorem"}, {"t": "An acyclic matrix has zero determinant", "u": "../theorems/det_eq_zero_of_acyclic.html", "k": "theorem"}, {"t": "Degrees balance: one edge, counted twice", "u": "../theorems/sum_leftDeg_eq_sum_rightDeg.html", "k": "theorem"}, {"t": "The exponential row: |T^S| = |T|^|S|", "u": "../theorems/card_elems_funs.html", "k": "theorem"}, {"t": "Invertible under composition ⟺ bijective", "u": "../theorems/relComp_invertible_iff_bijective.html", "k": "theorem"}, {"t": "Matrix powers count walks", "u": "../theorems/pow_adjMatrix_eq_walkCount.html", "k": "theorem"}, {"t": "The nilpotency index is the set's rank plus one", "u": "../theorems/memMatrixTC_nilpotency_index.html", "k": "theorem"}, {"t": "Isomorphic pictures have the same characteristic polynomial", "u": "../theorems/charpoly_eq_of_iso.html", "k": "theorem"}, {"t": "The matrix rank is at most width − 1", "u": "../theorems/rank_memMatrixTC_le.html", "k": "theorem"}, {"t": "A chain is a certificate of matrix rank", "u": "../theorems/chain_le_rank.html", "k": "theorem"}, {"t": "A repeated level forces kernel dimension", "u": "../theorems/card_level_le_finrank_ker.html", "k": "theorem"}, {"t": "Along a path, adjacency becomes membership", "u": "../theorems/build_mem_iff_of_path.html", "k": "theorem"}, {"t": "Every pattern is hosted cheaply: k ≤ cost ≤ 2k+1", "u": "../theorems/exists_minor_realisation_cost.html", "k": "theorem"}, {"t": "Rank is the length of the longest membership chain", "u": "../theorems/memChain_iff.html", "k": "theorem"}, {"t": "The picture's height is the set's rank", "u": "../theorems/height_eq_rank.html", "k": "theorem"}, {"t": "Membership in a collapse is the edge relation", "u": "../theorems/mem_collapse.html", "k": "theorem"}, {"t": "When the numeric order means inclusion", "u": "../theorems/enc_reflects_iff_isOrdinal.html", "k": "theorem"}, {"t": "Three faces of the von Neumann numerals", "u": "../theorems/transitive_vertices_iff_vNum.html", "k": "theorem"}, {"t": "Union of numerals is the larger one", "u": "../theorems/vNum_union.html", "k": "theorem"}, {"t": "The Zermelo numerals support no binary operation", "u": "../theorems/chain_union_not_chain.html", "k": "theorem"}]</script>
+<script src="../assets/diagrams.js?v=1"></script>
+<script src="../assets/site.js?v=1"></script>
+</body>
+</html>

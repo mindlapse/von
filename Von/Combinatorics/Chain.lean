@@ -2,6 +2,8 @@ module
 
 public import Mathlib
 
+set_option autoImplicit false
+
 /-!
 # Helper lemmas for the interval-chain argument
 

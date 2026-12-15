@@ -1,0 +1,60 @@
+{
+  "experiment": "von-e-263",
+  "question": "do the k=3 sum-of-squares families collapse to small power-sum forms as k=2's do?",
+  "k": 3,
+  "n": 8,
+  "basis": "p_lambda = prod p_{lambda_i} over partitions of 6",
+  "design_matrix_full_rank": true,
+  "result": {
+    "2": {
+      "nonzero_terms": 8,
+      "coefficients": {
+        "6": "16",
+        "5,1": "-4",
+        "4,2": "-20",
+        "4,1,1": "1",
+        "3,3": "-2",
+        "3,2,1": "4",
+        "2,2,2": "6",
+        "2,2,1,1": "-1"
+      }
+    },
+    "3": {
+      "nonzero_terms": 10,
+      "coefficients": {
+        "6": "-48",
+        "5,1": "40",
+        "4,2": "38",
+        "4,1,1": "-16",
+        "3,3": "16",
+        "3,2,1": "-36",
+        "3,1,1,1": "4",
+        "2,2,2": "-7",
+        "2,2,1,1": "10",
+        "2,1,1,1,1": "-1"
+      }
+    },
+    "4": {
+      "nonzero_terms": 11,
+      "coefficients": {
+        "6": "16",
+        "5,1": "-18",
+        "4,2": "-12",
+        "4,1,1": "21/2",
+        "3,3": "-16/3",
+        "3,2,1": "15",
+        "3,1,1,1": "-13/3",
+        "2,2,2": "2",
+        "2,2,1,1": "-21/4",
+        "2,1,1,1,1": "3/2",
+        "1,1,1,1,1,1": "-1/12"
+      }
+    }
+  },
+  "k2_comparison": {
+    "B_1": 4,
+    "B_2": 4,
+    "note": "k=2 families each have four nonzero power-sum coefficients"
+  },
+  "verdict": "the k=3 families do NOT collapse: 8, 10 and 11 nonzero coefficients of 11, with denominators to -1/12, against four at k=2 \u2014 so #894 cannot follow -000583/-000585's power-sum-per-family route"
+}

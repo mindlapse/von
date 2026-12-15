@@ -1,0 +1,46 @@
+{
+  "claims": {
+    "condition_holds_throughout": true,
+    "slack_grows_with_index": true,
+    "slack_already_huge_at_first_index": true
+  },
+  "witnesses": {
+    "families": {
+      "double": {
+        "indices_measured": 7,
+        "all_hold": true,
+        "ratio_sequence": [
+          209457888.28915662,
+          837743541.2171773,
+          3350798147.054301,
+          13402840558.652887,
+          53610658181.54743,
+          214441224626.12598,
+          857762082310.441
+        ],
+        "ratio_increasing": true,
+        "smallest_ratio": 209457888.28915662
+      },
+      "triple": {
+        "indices_measured": 7,
+        "all_hold": true,
+        "ratio_sequence": [
+          418915776.57831323,
+          3769886429.0148315,
+          33927911205.255215,
+          305348000904.3539,
+          2748122408335.0474,
+          24733072875627.703,
+          222597569482510.88
+        ],
+        "ratio_increasing": true,
+        "smallest_ratio": 418915776.57831323
+      }
+    }
+  },
+  "notes": [
+    "The models share the ladder's prefix 1,1,2,12,65520 and then multiply by a constant. The real ladder multiplies by far more, so if this trend is the right reading, the ladder's slack is larger still -- but that is an inference from the trend, not a measurement of the ladder.",
+    "The ratio is right/left of the propagation inequality. LHS grows quadratically in the previous margin while RHS grows with the weight jump times two peak steps, so the ratio increasing is the expected shape; measuring it confirms the shape holds from the very first index rather than only asymptotically.",
+    "All arithmetic is exact integers; the largest intermediate at k=8 is about 10^80, so no floating point enters the claim, only the printed ratios."
+  ]
+}

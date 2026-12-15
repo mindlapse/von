@@ -1,0 +1,79 @@
+{
+  "claims": {
+    "fails_at_h_2": true,
+    "automatic_from_some_h_at_or_below_5": true,
+    "automatic_at_every_h_measured_above_2": true
+  },
+  "per_h": {
+    "2": {
+      "families": 144,
+      "cap": 12,
+      "failures": 23,
+      "smallest_failure": [
+        1,
+        1
+      ]
+    },
+    "3": {
+      "families": 1728,
+      "cap": 12,
+      "failures": 0,
+      "smallest_failure": null
+    },
+    "4": {
+      "families": 20736,
+      "cap": 12,
+      "failures": 0,
+      "smallest_failure": null
+    },
+    "5": {
+      "families": 248832,
+      "cap": 12,
+      "failures": 0,
+      "smallest_failure": null
+    }
+  },
+  "notes": [
+    "`h = 2` is `w_0 w_1 >= w_0 + w_1`, which is `(w_0 - 1)(w_1 - 1) >= 1` and fails at `(1,5)`: `5 < 6`. So the comparison is NOT automatic at every length, and any proof must use `h >= 3`.",
+    "The mechanism, if `h >= 3` is automatic: each `w_i` occurs in `h - 1` pair products, each at least `w_i`, so `2 e_2 >= (h - 1) sum w_i`. For `h >= 3` that gives `e_2 >= sum w_i` outright -- which would make the statement trivial above `h = 2` and would mean the sub-top region starts one rung higher than `-000532` assumed.",
+    "That heuristic argument is checked against the data rather than trusted: the exhaustive half is capped at `w_i <= 12` and the random half draws weights up to `10^6`, so a failure driven by one dominant weight would show in the second population even if the first is too coarse.",
+    "If the heuristic holds, the honest statement is `e_1 <= e_2` for `h >= 3` by a two-line counting argument, and the first genuinely hard sub-top comparison is `e_2 <= e_3` -- which `von-e-245` showed already fails at `h = 4`."
+  ],
+  "witnesses": {
+    "random": [
+      {
+        "h": 2,
+        "samples": 3000,
+        "failures": 1683,
+        "example": [
+          1,
+          1
+        ]
+      },
+      {
+        "h": 3,
+        "samples": 3000,
+        "failures": 0,
+        "example": null
+      },
+      {
+        "h": 4,
+        "samples": 3000,
+        "failures": 0,
+        "example": null
+      },
+      {
+        "h": 5,
+        "samples": 3000,
+        "failures": 0,
+        "example": null
+      },
+      {
+        "h": 6,
+        "samples": 3000,
+        "failures": 0,
+        "example": null
+      }
+    ]
+  }
+}

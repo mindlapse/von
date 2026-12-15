@@ -201,3 +201,22 @@ describes a *stacked* family. Everything else follows.
 
 The bridge is a one-way street with a one-way ticket: `ℤ → ℚ` preserves vanishing and destroys divisibility. That asymmetry is the whole reason
 the kernel-lattice question (`VON-C-000199`) is about *integral* vectors inside a rational kernel rather than about the kernel itself.
+
+## The interned tree layer — trees ↔ `ℕ`, composed with the Ackermann code — `VON-C-000370`, `-000371`, `-000373`, `-000374`
+
+`code : Finset ℕ → ℕ`, `code s = Σ_{i∈s} 2^i`, with `kids` its inverse (`kids_code`, `code_kids`). A tree is one natural number;
+the recursion is well founded on `ℕ`'s own order (`kid_lt`), so no finiteness predicate and no quotient are needed (`VON-C-000288`).
+
+| property | status |
+| --- | --- |
+| **preserved** | the tree *is* the number (`code_injective`, `code_surjective`); height is a `locallyFiniteHeight` instance (`kids_wf`); the subtree set is a `Finset` (`closure`, `subtree_le` makes it an initial segment) |
+| **reflected** | `closure`, `profile`, `edgeSum` are functions of the code alone — every invariant of the layer is decidable on `ℕ` |
+| **lost** | nothing structural (bijection), but a tree is *unordered*: `kids` is a set, so sibling order is gone, which is exactly what makes the layer extensional by construction |
+| **operations preserved** | the total edit `rebuildCode` with its exact height law `H (rebuildCode a b t) = max (H a + 1 + depth b t) (H t)`; the level profile; the edge count |
+| **composed with §1** | `kids_enc : kids (enc x hx) = codes hx` (`VON-C-000374`) — **the children of a code are the codes of the members**. Hence `numCode n = enc (vNum n)` and `enc (chain r) = sp r`: the code layer's two numeral recursions produce exactly the Ackermann codes of the von Neumann and Zermelo numerals |
+| **quantitative transfer** | **proved for the numerals, open in general**: `edgeSum (enc (vNum n)) = (n+1).choose 2`, `edgeSum (enc (chain r)) = r`; `edgeSum (enc x) = ZFSet.edgeCount x` for arbitrary `x` needs `closure (enc x) = image enc (tc x)` (task `F151a`) |
+| **what this bridge is for** | it turns counting questions about sets into recurrences on `ℕ`: the chain-profile fibre's size (`2^C(n,2)`), its binomial edge-count distribution, and the two numerals as its extremes are all theorems in this layer (`§F147`–`§F151`) |
+
+**The one thing that had to change to make the composition visible**: `kids` had to be `@[expose]`d. A `public def`'s body is invisible
+across a `module` boundary, and `bitIndices_enc` said the bit positions of `enc x` are `codes hx` — the bridge is the observation that
+`kids` *is* that set. Third occurrence of this toll in the programme (`profile`, `sp`, `kids`); the rule is now in `VON-C-000327`.

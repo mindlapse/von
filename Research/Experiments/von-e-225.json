@@ -1,0 +1,104 @@
+{
+  "crossover": {
+    "first_peak_at_maxH_minus_1": 36,
+    "last_peak_at_maxH": 35
+  },
+  "full_block": {
+    "peak_rung": 3,
+    "peak_share": 0.7418739894797581
+  },
+  "max_height": 5,
+  "nmax": 65536,
+  "peak_over_block": {
+    "N": 44,
+    "rung": 3,
+    "share": 0.9613636363636363
+  },
+  "selected_rows": [
+    {
+      "N": 16,
+      "maxH": 3,
+      "peak_rung": 2,
+      "peak_share": 0.4838709677419355
+    },
+    {
+      "N": 17,
+      "maxH": 4,
+      "peak_rung": 4,
+      "peak_share": 0.9583333333333334
+    },
+    {
+      "N": 24,
+      "maxH": 4,
+      "peak_rung": 4,
+      "peak_share": 0.9583333333333334
+    },
+    {
+      "N": 32,
+      "maxH": 4,
+      "peak_rung": 4,
+      "peak_share": 0.9583333333333334
+    },
+    {
+      "N": 35,
+      "maxH": 4,
+      "peak_rung": 4,
+      "peak_share": 0.9583333333333334
+    },
+    {
+      "N": 36,
+      "maxH": 4,
+      "peak_rung": 3,
+      "peak_share": 0.9588607594936709
+    },
+    {
+      "N": 40,
+      "maxH": 4,
+      "peak_rung": 3,
+      "peak_share": 0.9603174603174603
+    },
+    {
+      "N": 48,
+      "maxH": 4,
+      "peak_rung": 3,
+      "peak_share": 0.9601593625498008
+    },
+    {
+      "N": 64,
+      "maxH": 4,
+      "peak_rung": 3,
+      "peak_share": 0.9573333333333334
+    },
+    {
+      "N": 256,
+      "maxH": 4,
+      "peak_rung": 3,
+      "peak_share": 0.9312936124530328
+    },
+    {
+      "N": 4096,
+      "maxH": 4,
+      "peak_rung": 3,
+      "peak_share": 0.8542832748316099
+    },
+    {
+      "N": 65536,
+      "maxH": 4,
+      "peak_rung": 3,
+      "peak_share": 0.7418739894797581
+    }
+  ],
+  "share_top_constant": {
+    "from_N": 17,
+    "to_N": 48,
+    "value": 0.9583333333333334
+  },
+  "top": 4,
+  "verdict": {
+    "full_block_peak_at_top_minus_one": true,
+    "max_share_is_not_at_full_block": true,
+    "note": "one block only (h=4): the largest fully enumerable one with enough rungs for the question.",
+    "peak_at_top_rung_just_above_boundary": true,
+    "peak_moves_with_truncation": true
+  }
+}

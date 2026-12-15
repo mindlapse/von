@@ -1,0 +1,115 @@
+{
+  "claims": {
+    "deleting_one_weight_lowers_the_peak_at_most_one_rung": true,
+    "one_weight_increase_moves_the_peak_at_most_one_rung": true,
+    "extremes_respect_the_bound": true
+  },
+  "witnesses": {
+    "p_minus_q_distribution": {
+      "0": 3334,
+      "1": 26734
+    },
+    "deletion_anomalies": [],
+    "increase_configurations": 390884,
+    "largest_observed_move": 1,
+    "increase_anomalies": [],
+    "extremes": {
+      "one_dominant_weight": {
+        "peak": 3,
+        "deleted_peaks": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "p_minus_q": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "dominant_first": {
+        "peak": 3,
+        "deleted_peaks": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "p_minus_q": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "constant": {
+        "peak": 5,
+        "deleted_peaks": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "p_minus_q": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "geometric_ratio_ten": {
+        "peak": 8,
+        "deleted_peaks": [
+          8,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "p_minus_q": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "notes": [
+    "`p - q` is confined to {0,1}: the full family's peak is at the same index as every single-weight deletion's, or exactly one above. The asymmetry is the point -- deleting a weight never raises the peak and never lowers it by more than one.",
+    "This is what the one-rung bound needs. Since q <= p, the deleted family has turned by rung p, so its peak step at every rung >= p is <= 0, so raising w_j cannot lift those rungs above the full family's peak by more than one.",
+    "VON-C-000518 proves the mechanism: the full family's rung difference is the deleted family's rung difference at r plus w_j times its rung difference at r-1, so the full share rises wherever the deleted share rises at two consecutive rungs. That is why q <= p should hold in general rather than being an artefact of short families.",
+    "Randomised with a fixed seed, so the counts reproduce; values up to 10^6 and lengths up to 11 are the widest the budget allows while keeping every artefact under a megabyte."
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "experiment": "von-e-256",
+  "one_family_fit": {
+    "4": {
+      "point": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "D_value": 400,
+      "B1_value": 284,
+      "ratio_D_over_B1": "100/71",
+      "one_family_suffices": false,
+      "residual_terms_at_c_equals_1": 13
+    },
+    "5": {
+      "point": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "D_value": 2850,
+      "B1_value": 1580,
+      "ratio_D_over_B1": "285/158",
+      "one_family_suffices": false,
+      "residual_terms_at_c_equals_1": 35
+    }
+  },
+  "claim": "2(n-2)e2^2 - 3(n-1)e1e3 = B1 + B2  (identity of quartics, all n)",
+  "n_tested": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "table": {
+    "3": {
+      "residual_terms": 0,
+      "residual_zero": true,
+      "left": {
+        "m4": 0,
+        "m31": 0,
+        "m22": 2,
+        "m211": -2,
+        "m1111": 0
+      },
+      "right": {
+        "m4": 0,
+        "m31": 0,
+        "m22": 2,
+        "m211": -2,
+        "m1111": 0
+      }
+    },
+    "4": {
+      "residual_terms": 0,
+      "residual_zero": true,
+      "left": {
+        "m4": 0,
+        "m31": 0,
+        "m22": 4,
+        "m211": -1,
+        "m1111": -12
+      },
+      "right": {
+        "m4": 0,
+        "m31": 0,
+        "m22": 4,
+        "m211": -1,
+        "m1111": -12
+      }
+    },
+    "5": {
+      "residual_terms": 0,
+      "residual_zero": true,
+      "left": {
+        "m4": 0,
+        "m31": 0,
+        "m22": 6,
+        "m211": 0,
+        "m1111": -12
+      },
+      "right": {
+        "m4": 0,
+        "m31": 0,
+        "m22": 6,
+        "m211": 0,
+        "m1111": -12
+      }
+    },
+    "6": {
+      "residual_terms": 0,
+      "residual_zero": true,
+      "left": {
+        "m4": 0,
+        "m31": 0,
+        "m22": 8,
+        "m211": 1,
+        "m1111": -12
+      },
+      "right": {
+        "m4": 0,
+        "m31": 0,
+        "m22": 8,
+        "m211": 1,
+        "m1111": -12
+      }
+    },
+    "7": {
+      "residual_terms": 0,
+      "residual_zero": true,
+      "left": {
+        "m4": 0,
+        "m31": 0,
+        "m22": 10,
+        "m211": 2,
+        "m1111": -12
+      },
+      "right": {
+        "m4": 0,
+        "m31": 0,
+        "m22": 10,
+        "m211": 2,
+        "m1111": -12
+      }
+    }
+  },
+  "closed_forms": {
+    "m4": "0",
+    "m31": "0",
+    "m22": "2n-4",
+    "m211": "n-5",
+    "m1111": "-12"
+  },
+  "closed_forms_hold": true,
+  "coefficients_agree": true,
+  "residual_zero_everywhere": true,
+  "verdict": "the identity holds exactly at every n tested, and every monomial-symmetric coefficient matches a polynomial in n of degree <= 2, so n=4..7 determines it for all n >= 4; n=3 verified directly"
+}

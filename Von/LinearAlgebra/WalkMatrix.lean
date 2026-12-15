@@ -13,6 +13,8 @@ public import Mathlib.Data.Matrix.Diagonal
 public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 public import Mathlib.Algebra.BigOperators.Ring.Finset
 
+set_option autoImplicit false
+
 @[expose] public section
 
 /-!

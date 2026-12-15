@@ -12,7 +12,12 @@ name = "Von"
 
 [[lean_lib]]
 name = "VonResearch"
-globs = ["Research.+"]
+# `Research/ProofAttempts` is deliberately OUT of the build. It is an evidence archive: 202 files, of which 151 are comment-only records of failed
+# attempts and the rest are attempts whose declarations were promoted into `Von/`. Their prose is cited by the conjecture register, so they cannot be
+# deleted without breaking records, and they cannot be maintained against a moving API either — 60 of them stopped compiling as Mathlib moved. A
+# subdirectory outside the glob is how this project excludes something: there is no exemption list and nothing special-cases it (see AGENTS.md §6 on
+# `Research/Experiments/manual/`). Run an attempt file deliberately, by path, if you want it. `VON-C-000439` records the measurement.
+globs = ["Research.Conjectures.+", "Research.Counterexamples.+", "Research.Experiments.+", "Research.Literature.+", "Research.Results.+"]
 
 [[lean_exe]]
 name = "von-enumerate"

@@ -1,0 +1,95 @@
+{
+  "all_hold": true,
+  "by_profile": {
+    "[1, 1, 2, 2, 1]": {
+      "holds": true,
+      "rows": [
+        {
+          "dead": 0,
+          "far": 0,
+          "live": 0,
+          "max": 19,
+          "num_maximisers": 1,
+          "rung": 1
+        },
+        {
+          "dead": 0,
+          "far": 1,
+          "live": 0,
+          "max": 25,
+          "num_maximisers": 2,
+          "rung": 2
+        },
+        {
+          "dead": 0,
+          "far": 32,
+          "live": 0,
+          "max": 16,
+          "num_maximisers": 16,
+          "rung": 3
+        },
+        {
+          "dead": 0,
+          "far": 5120,
+          "live": 0,
+          "max": 4,
+          "num_maximisers": 1024,
+          "rung": 4
+        }
+      ]
+    },
+    "[1, 1, 2]": {
+      "holds": true,
+      "rows": [
+        {
+          "dead": 0,
+          "far": 0,
+          "live": 0,
+          "max": 5,
+          "num_maximisers": 1,
+          "rung": 1
+        },
+        {
+          "dead": 0,
+          "far": 4,
+          "live": 0,
+          "max": 2,
+          "num_maximisers": 4,
+          "rung": 2
+        }
+      ]
+    },
+    "[1, 2, 1, 1]": {
+      "holds": true,
+      "rows": [
+        {
+          "dead": 0,
+          "far": 0,
+          "live": 0,
+          "max": 9,
+          "num_maximisers": 1,
+          "rung": 1
+        },
+        {
+          "dead": 0,
+          "far": 1,
+          "live": 0,
+          "max": 7,
+          "num_maximisers": 2,
+          "rung": 2
+        },
+        {
+          "dead": 0,
+          "far": 32,
+          "live": 0,
+          "max": 2,
+          "num_maximisers": 16,
+          "rung": 3
+        }
+      ]
+    }
+  },
+  "claim": "no maximiser has a small-gap omission at all (neither live nor dead)",
+  "experiment": "von-e-210",
+  "live": []
+}

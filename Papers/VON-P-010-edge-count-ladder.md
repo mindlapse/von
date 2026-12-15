@@ -115,6 +115,16 @@ The rank clause is `Von.chain_rank`, the code clause is `Von.chain_enc` — both
 set singled out by the *graph* invariant is, with the same index `r`, the element of rank `r` and has Ackermann code
 `2↑↑…`. Exactly one extremal set per rank.
 
+**The third representation is now available quantitatively.** `E` is also a function of the Ackermann code alone, and the two
+counts are the same:
+
+    Von.edgeSum_enc : edgeSum (enc x hx) = ZFSet.edgeCount x hx
+
+where `edgeSum t = Σ_{v ∈ closure t} |kids v|` is the edge count of the *interned tree* `t` (`Von/GraphTheory/EdgeCountTransport`).
+So every inequality in this paper has a code-side form, and `E` can be computed by a recursion on the number rather than by a sum
+over a closure of sets. The bridge's two halves are `Von.kids_enc : kids (enc x hx) = codes hx` (`VON-C-000374`) and this transport
+(`VON-C-000375`).
+
 ## 7. The two classical numerals are the two extreme set graphs
 
 `VON-E-032` measures, for `n ≤ 5`:

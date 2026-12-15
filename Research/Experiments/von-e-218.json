@@ -1,0 +1,363 @@
+{
+  "experiment": "von-e-218",
+  "max_height_within_bound": 4,
+  "question": "how far is the code ladder from its level maximum, rung by rung?",
+  "results": [
+    {
+      "n_max": 200,
+      "r": 1,
+      "code_total": 735,
+      "levelfull_total": 3013,
+      "deficit": 2278,
+      "ratio": 0.243943,
+      "empty_rung": false,
+      "maximal": false
+    },
+    {
+      "n_max": 200,
+      "r": 2,
+      "code_total": 1047,
+      "levelfull_total": 9867,
+      "deficit": 8820,
+      "ratio": 0.106111,
+      "empty_rung": false,
+      "maximal": false
+    },
+    {
+      "n_max": 200,
+      "r": 3,
+      "code_total": 681,
+      "levelfull_total": 11494,
+      "deficit": 10813,
+      "ratio": 0.059248,
+      "empty_rung": false,
+      "maximal": false
+    },
+    {
+      "n_max": 200,
+      "r": 4,
+      "code_total": 338,
+      "levelfull_total": 4440,
+      "deficit": 4102,
+      "ratio": 0.076126,
+      "empty_rung": false,
+      "maximal": false
+    },
+    {
+      "n_max": 200,
+      "r": 5,
+      "code_total": 0,
+      "levelfull_total": 0,
+      "deficit": 0,
+      "ratio": null,
+      "empty_rung": true,
+      "maximal": false
+    },
+    {
+      "n_max": 200,
+      "r": 6,
+      "code_total": 0,
+      "levelfull_total": 0,
+      "deficit": 0,
+      "ratio": null,
+      "empty_rung": true,
+      "maximal": false
+    },
+    {
+      "n_max": 500,
+      "r": 1,
+      "code_total": 2222,
+      "levelfull_total": 7813,
+      "deficit": 5591,
+      "ratio": 0.284398,
+      "empty_rung": false,
+      "maximal": false
+    },
+    {
+      "n_max": 500,
+      "r": 2,
+      "code_total": 3200,
+      "levelfull_total": 25767,
+      "deficit": 22567,
+      "ratio": 0.12419,
+      "empty_rung": false,
+      "maximal": false
+    },
+    {
+      "n_max": 500,
+      "r": 3,
+      "code_total": 2457,
+      "levelfull_total": 30094,
+      "deficit": 27637,
+      "ratio": 0.081644,
+      "empty_rung": false,
+      "maximal": false
+    },
+    {
+      "n_max": 500,
+      "r": 4,
+      "code_total": 1225,
+      "levelfull_total": 11640,
+      "deficit": 10415,
+      "ratio": 0.105241,
+      "empty_rung": false,
+      "maximal": false
+    },
+    {
+      "n_max": 500,
+      "r": 5,
+      "code_total": 0,
+      "levelfull_total": 0,
+      "deficit": 0,
+      "ratio": null,
+      "empty_rung": true,
+      "maximal": false
+    },
+    {
+      "n_max": 500,
+      "r": 6,
+      "code_total": 0,
+      "levelfull_total": 0,
+      "deficit": 0,
+      "ratio": null,
+      "empty_rung": true,
+      "maximal": false
+    },
+    {
+      "n_max": 2000,
+      "r": 1,
+      "code_total": 10870,
+      "levelfull_total": 31813,
+      "deficit": 20943,
+      "ratio": 0.341684,
+      "empty_rung": false,
+      "maximal": false
+    },
+    {
+      "n_max": 2000,
+      "r": 2,
+      "code_total": 16747,
+      "levelfull_total": 105267,
+      "deficit": 88520,
+      "ratio": 0.159091,
+      "empty_rung": false,
+      "maximal": false
+    },
+    {
+      "n_max": 2000,
+      "r": 3,
+      "code_total": 14732,
+      "levelfull_total": 123094,
+      "deficit": 108362,
+      "ratio": 0.119681,
+      "empty_rung": false,
+      "maximal": false
+    },
+    {
+      "n_max": 2000,
+      "r": 4,
+      "code_total": 6870,
+      "levelfull_total": 47640,
+      "deficit": 40770,
+      "ratio": 0.144207,
+      "empty_rung": false,
+      "maximal": false
+    },
+    {
+      "n_max": 2000,
+      "r": 5,
+      "code_total": 0,
+      "levelfull_total": 0,
+      "deficit": 0,
+      "ratio": null,
+      "empty_rung": true,
+      "maximal": false
+    },
+    {
+      "n_max": 2000,
+      "r": 6,
+      "code_total": 0,
+      "levelfull_total": 0,
+      "deficit": 0,
+      "ratio": null,
+      "empty_rung": true,
+      "maximal": false
+    }
+  ],
+  "rung1_missing_edges": 20943,
+  "verdict": {
+    "rung1_deficit_equals_missing_edges": true,
+    "maximal_nonempty_rungs_by_n": {},
+    "empty_rungs_by_n": {
+      "200": [
+        5,
+        6
+      ],
+      "500": [
+        5,
+        6
+      ],
+      "2000": [
+        5,
+        6
+      ]
+    },
+    "ratio_falls_with_r": false,
+    "ratios_by_rung_at_largest_n": [
+      0.341684,
+      0.159091,
+      0.119681,
+      0.144207
+    ],
+    "per_top_by_n_and_rung": {
+      "200/1": {
+        "nonempty_tops": 200,
+        "strict_tops": 197,
+        "complete_tops": 3,
+        "strict_at_every_nonempty_top": false
+      },
+      "200/2": {
+        "nonempty_tops": 199,
+        "strict_tops": 197,
+        "complete_tops": 2,
+        "strict_at_every_nonempty_top": false
+      },
+      "200/3": {
+        "nonempty_tops": 197,
+        "strict_tops": 193,
+        "complete_tops": 4,
+        "strict_at_every_nonempty_top": false
+      },
+      "200/4": {
+        "nonempty_tops": 185,
+        "strict_tops": 185,
+        "complete_tops": 0,
+        "strict_at_every_nonempty_top": true
+      },
+      "500/1": {
+        "nonempty_tops": 500,
+        "strict_tops": 497,
+        "complete_tops": 3,
+        "strict_at_every_nonempty_top": false
+      },
+      "500/2": {
+        "nonempty_tops": 499,
+        "strict_tops": 497,
+        "complete_tops": 2,
+        "strict_at_every_nonempty_top": false
+      },
+      "500/3": {
+        "nonempty_tops": 497,
+        "strict_tops": 493,
+        "complete_tops": 4,
+        "strict_at_every_nonempty_top": false
+      },
+      "500/4": {
+        "nonempty_tops": 485,
+        "strict_tops": 485,
+        "complete_tops": 0,
+        "strict_at_every_nonempty_top": true
+      },
+      "2000/1": {
+        "nonempty_tops": 2000,
+        "strict_tops": 1997,
+        "complete_tops": 3,
+        "strict_at_every_nonempty_top": false
+      },
+      "2000/2": {
+        "nonempty_tops": 1999,
+        "strict_tops": 1997,
+        "complete_tops": 2,
+        "strict_at_every_nonempty_top": false
+      },
+      "2000/3": {
+        "nonempty_tops": 1997,
+        "strict_tops": 1993,
+        "complete_tops": 4,
+        "strict_at_every_nonempty_top": false
+      },
+      "2000/4": {
+        "nonempty_tops": 1985,
+        "strict_tops": 1985,
+        "complete_tops": 0,
+        "strict_at_every_nonempty_top": true
+      }
+    },
+    "deficit_bounds_at_power_tops": {
+      "4": {
+        "omitted_children": 3,
+        "deficit_r1": 3,
+        "sum_bound_r1": 3,
+        "card_bound_r1": 3,
+        "deficit_r2": 4,
+        "sum_bound_r2": 3,
+        "card_bound_r2": 2,
+        "deficit_r3": 1,
+        "sum_bound_r3": 1,
+        "card_bound_r3": 1
+      },
+      "8": {
+        "omitted_children": 3,
+        "deficit_r1": 3,
+        "sum_bound_r1": 3,
+        "card_bound_r1": 3,
+        "deficit_r2": 3,
+        "sum_bound_r2": 3,
+        "card_bound_r2": 2,
+        "deficit_r3": 1,
+        "sum_bound_r3": 1,
+        "card_bound_r3": 1
+      },
+      "16": {
+        "omitted_children": 15,
+        "deficit_r1": 15,
+        "sum_bound_r1": 15,
+        "card_bound_r1": 15,
+        "deficit_r2": 52,
+        "sum_bound_r2": 49,
+        "card_bound_r2": 14,
+        "deficit_r3": 61,
+        "sum_bound_r3": 57,
+        "card_bound_r3": 13
+      },
+      "32": {
+        "omitted_children": 15,
+        "deficit_r1": 15,
+        "sum_bound_r1": 15,
+        "card_bound_r1": 15,
+        "deficit_r2": 51,
+        "sum_bound_r2": 49,
+        "card_bound_r2": 14,
+        "deficit_r3": 61,
+        "sum_bound_r3": 57,
+        "card_bound_r3": 13
+      },
+      "64": {
+        "omitted_children": 15,
+        "deficit_r1": 15,
+        "sum_bound_r1": 15,
+        "card_bound_r1": 15,
+        "deficit_r2": 51,
+        "sum_bound_r2": 49,
+        "card_bound_r2": 14,
+        "deficit_r3": 60,
+        "sum_bound_r3": 57,
+        "card_bound_r3": 13
+      },
+      "128": {
+        "omitted_children": 15,
+        "deficit_r1": 15,
+        "sum_bound_r1": 15,
+        "card_bound_r1": 15,
+        "deficit_r2": 50,
+        "sum_bound_r2": 49,
+        "card_bound_r2": 14,
+        "deficit_r3": 60,
+        "sum_bound_r3": 57,
+        "card_bound_r3": 13
+      }
+    },
+    "never_maximal_at_a_nonempty_rung": true
+  },
+  "note": "the deficit is positive from rung 1 and the attained fraction falls with the rung; the rung-1 deficit equals the number of non-edges u < v with H u < H v, which is the level-full family's chains of two nodes that the encoding forbids"
+}

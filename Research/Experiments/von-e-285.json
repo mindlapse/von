@@ -1,0 +1,113 @@
+{
+ "all_proved_identities_hold": true,
+ "experiment": "von-e-285",
+ "faithful": {
+  "capstone": {
+   "failures": 0,
+   "first_failures": [],
+   "tests": 150
+  },
+  "coefficient_simplification_NEGATIVE_CONTROL": {
+   "failures": 150,
+   "first_failures": [
+    {
+     "N": 4,
+     "k": 2,
+     "lhs": 4,
+     "rhs": 5,
+     "vector": "arith"
+    },
+    {
+     "N": 4,
+     "k": 2,
+     "lhs": 4,
+     "rhs": 5,
+     "vector": "ones"
+    },
+    {
+     "N": 4,
+     "k": 2,
+     "lhs": 4,
+     "rhs": 5,
+     "vector": "two_vals"
+    }
+   ],
+   "tests": 150
+  },
+  "pair_mul": {
+   "failures": 0,
+   "first_failures": [],
+   "tests": 150
+  },
+  "pair_sq": {
+   "failures": 0,
+   "first_failures": [],
+   "tests": 150
+  },
+  "x1": {
+   "failures": 0,
+   "first_failures": [],
+   "tests": 150
+  },
+  "x1_reduction": {
+   "failures": 0,
+   "first_failures": [],
+   "tests": 150
+  }
+ },
+ "grid": {
+  "k": [
+   2,
+   6
+  ],
+  "n_max": 10,
+  "n_min_offset": 2,
+  "vectors": 6
+ },
+ "integer": {
+  "capstone": {
+   "failures": 0,
+   "first_failures": [],
+   "tests": 150
+  },
+  "coefficient_simplification_NEGATIVE_CONTROL": {
+   "failures": 0,
+   "first_failures": [],
+   "tests": 150
+  },
+  "pair_mul": {
+   "failures": 0,
+   "first_failures": [],
+   "tests": 150
+  },
+  "pair_sq": {
+   "failures": 0,
+   "first_failures": [],
+   "tests": 150
+  },
+  "x1": {
+   "failures": 0,
+   "first_failures": [],
+   "tests": 150
+  },
+  "x1_reduction": {
+   "failures": 0,
+   "first_failures": [],
+   "tests": 150
+  }
+ },
+ "negative_control_caught": true,
+ "question": "do the programme's identities survive Lean's Nat.sub, and does integer modelling change a verdict",
+ "semantics_disagreement": [
+  "coefficient_simplification_NEGATIVE_CONTROL"
+ ],
+ "verdict": "ok",
+ "verdicts": {
+  "capstone": "ok",
+  "coefficient_simplification_NEGATIVE_CONTROL": "caught",
+  "pair_mul": "ok",
+  "pair_sq": "ok",
+  "x1": "ok",
+  "x1_reduction": "ok"
+ }
+}

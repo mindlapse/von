@@ -1,0 +1,211 @@
+{
+  "experiment": "von-e-267",
+  "question": "does condition (i) reduce to a monomial-basis coefficient identity with no induction?",
+  "counting_identity": "sum_a lam_a^2 * m_{2^i 1^b}(lam minus a) = (i+1) * m_{2^{i+1} 1^b}(lam)",
+  "reduced_form": "sum_{j=1..k} j * Catalan(k-j) * m_{2^j 1^{2(k-j)}} = k e_k^2 - (k+1) e_{k-1} e_{k+1}",
+  "counting_identity_cases": [
+    {
+      "i": 0,
+      "b": 0,
+      "n": 3,
+      "holds": true
+    },
+    {
+      "i": 0,
+      "b": 1,
+      "n": 4,
+      "holds": true
+    },
+    {
+      "i": 0,
+      "b": 2,
+      "n": 5,
+      "holds": true
+    },
+    {
+      "i": 1,
+      "b": 0,
+      "n": 4,
+      "holds": true
+    },
+    {
+      "i": 1,
+      "b": 1,
+      "n": 5,
+      "holds": true
+    },
+    {
+      "i": 1,
+      "b": 2,
+      "n": 6,
+      "holds": true
+    },
+    {
+      "i": 2,
+      "b": 0,
+      "n": 5,
+      "holds": true
+    },
+    {
+      "i": 2,
+      "b": 1,
+      "n": 6,
+      "holds": true
+    }
+  ],
+  "condition_i_cases": [
+    {
+      "k": 2,
+      "holds": true
+    },
+    {
+      "k": 3,
+      "holds": true
+    },
+    {
+      "k": 4,
+      "holds": true
+    },
+    {
+      "k": 5,
+      "holds": true
+    },
+    {
+      "k": 6,
+      "holds": true
+    },
+    {
+      "k": 7,
+      "holds": true
+    },
+    {
+      "k": 8,
+      "holds": true
+    }
+  ],
+  "coefficient_table": {
+    "2": [
+      {
+        "j": 1,
+        "coefficient": 1
+      },
+      {
+        "j": 2,
+        "coefficient": 2
+      }
+    ],
+    "3": [
+      {
+        "j": 1,
+        "coefficient": 2
+      },
+      {
+        "j": 2,
+        "coefficient": 2
+      },
+      {
+        "j": 3,
+        "coefficient": 3
+      }
+    ],
+    "4": [
+      {
+        "j": 1,
+        "coefficient": 5
+      },
+      {
+        "j": 2,
+        "coefficient": 4
+      },
+      {
+        "j": 3,
+        "coefficient": 3
+      },
+      {
+        "j": 4,
+        "coefficient": 4
+      }
+    ],
+    "5": [
+      {
+        "j": 1,
+        "coefficient": 14
+      },
+      {
+        "j": 2,
+        "coefficient": 10
+      },
+      {
+        "j": 3,
+        "coefficient": 6
+      },
+      {
+        "j": 4,
+        "coefficient": 4
+      },
+      {
+        "j": 5,
+        "coefficient": 5
+      }
+    ],
+    "6": [
+      {
+        "j": 1,
+        "coefficient": 42
+      },
+      {
+        "j": 2,
+        "coefficient": 28
+      },
+      {
+        "j": 3,
+        "coefficient": 15
+      },
+      {
+        "j": 4,
+        "coefficient": 8
+      },
+      {
+        "j": 5,
+        "coefficient": 5
+      },
+      {
+        "j": 6,
+        "coefficient": 6
+      }
+    ],
+    "7": [
+      {
+        "j": 1,
+        "coefficient": 132
+      },
+      {
+        "j": 2,
+        "coefficient": 84
+      },
+      {
+        "j": 3,
+        "coefficient": 42
+      },
+      {
+        "j": 4,
+        "coefficient": 20
+      },
+      {
+        "j": 5,
+        "coefficient": 10
+      },
+      {
+        "j": 6,
+        "coefficient": 6
+      },
+      {
+        "j": 7,
+        "coefficient": 7
+      }
+    ]
+  },
+  "why_it_matters": "both sides are supported on partitions with all parts <= 2, so (i') is a finite coefficient comparison; no variable addition, no companion families, replacing -000605 section 4's proposed induction",
+  "determinism": "seed 606, 6 points per case",
+  "verdict": "CONFIRMED: the counting identity holds and condition (i) is a pure monomial-basis coefficient identity, k = 2..8 \u2014 -000605 section 4's induction is unnecessary for (i)"
+}

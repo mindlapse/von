@@ -1,0 +1,83 @@
+{
+ "max_weight": 6,
+ "lengths": [
+  3,
+  4,
+  5
+ ],
+ "families_checked": 9288,
+ "cofactor_form_disagreements": 0,
+ "reciprocal_form_disagreements": 0,
+ "closed_form_disagreements": 0,
+ "ladder": [
+  {
+   "h": 3,
+   "defect_digits": 1,
+   "relative_defect_float": 0.04,
+   "closed_form_float": 0.04,
+   "closed_form_matches": true,
+   "weights": [
+    1,
+    1,
+    2
+   ],
+   "defect": 2,
+   "cofactor_form_matches": true,
+   "reciprocal_form_matches": true,
+   "reciprocal_sum": "5/2"
+  },
+  {
+   "h": 4,
+   "defect_digits": 4,
+   "relative_defect_float": 0.11758584807492195,
+   "closed_form_float": 0.11758584807492195,
+   "closed_form_matches": true,
+   "weights": [
+    1,
+    1,
+    2,
+    12
+   ],
+   "defect": 1356,
+   "cofactor_form_matches": true,
+   "reciprocal_form_matches": true,
+   "reciprocal_sum": "31/12"
+  },
+  {
+   "h": 5,
+   "defect_digits": 14,
+   "relative_defect_float": 0.1727317375413635,
+   "closed_form_float": 0.1727317375413635,
+   "closed_form_matches": true,
+   "weights": [
+    1,
+    1,
+    2,
+    12,
+    65520
+   ],
+   "defect": 11401668797184,
+   "cofactor_form_matches": true,
+   "reciprocal_form_matches": true,
+   "reciprocal_sum": "169261/65520"
+  },
+  {
+   "h": 6,
+   "defect_digits": 39470,
+   "relative_defect_float": 0.20582246803970897,
+   "closed_form_float": 0.20582246803970897,
+   "closed_form_matches": true,
+   "weights_head": [
+    1,
+    1,
+    2,
+    12,
+    65520,
+    "2^65536-65536"
+   ]
+  }
+ ],
+ "ladder_reciprocal_sum": "169261/65520",
+ "predicted_limit_float": 0.3381853900330908,
+ "verdict": "all forms agree everywhere tested"
+}

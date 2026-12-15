@@ -1,0 +1,53 @@
+{
+  "claims": {
+    "peak_is_at_h_minus_1_not_at_the_top": true,
+    "top_rung_never_exceeds_the_one_below": true,
+    "rung_h_minus_1_beats_its_lower_neighbour": true
+  },
+  "witnesses": {
+    "rows": [
+      {
+        "h": 3,
+        "peak_rung": 2,
+        "h_minus_1": 2,
+        "peak_is_h_minus_1": true,
+        "peak_is_top": false,
+        "e_last_gt_e_prev": false,
+        "e_prev_gt_e_prev2": true
+      },
+      {
+        "h": 4,
+        "peak_rung": 3,
+        "h_minus_1": 3,
+        "peak_is_h_minus_1": true,
+        "peak_is_top": false,
+        "e_last_gt_e_prev": false,
+        "e_prev_gt_e_prev2": true
+      },
+      {
+        "h": 5,
+        "peak_rung": 4,
+        "h_minus_1": 4,
+        "peak_is_h_minus_1": true,
+        "peak_is_top": false,
+        "e_last_gt_e_prev": false,
+        "e_prev_gt_e_prev2": true
+      },
+      {
+        "h": 6,
+        "peak_rung": 5,
+        "h_minus_1": 5,
+        "peak_is_h_minus_1": true,
+        "peak_is_top": false,
+        "e_last_gt_e_prev": false,
+        "e_prev_gt_e_prev2": true
+      }
+    ]
+  },
+  "notes": [
+    "`peakStep w n > 0` is a statement about the prefix of length `n+2`: it says rung `n+1` exceeds rung `n` there. For the full length-`h` prefix that is rung `h-1` exceeding rung `h-2`, which bounds the peak from below at `h-1`. It says nothing about rung `h`.",
+    "The other side comes from the drop condition: `\u03a3 1/w_j > 1` gives `e_h \u2264 e_{h-1}`, bounding the peak from above at `h-1`. Together the two give `h-1`, and neither alone does.",
+    "This is a correction, not a new result: `VON-C-000512` is correct and was mis-described. The records are retracted in place rather than reworded, per the repository's invariant that a claim is never silently edited to be true.",
+    "`h = 6` uses `w_5 = 2^65536 - 65536` exactly. The values are compared, never printed -- an earlier version of this family of experiments printed them and produced seventy-nine kilobytes of digits."
+  ]
+}

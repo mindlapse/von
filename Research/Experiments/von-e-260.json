@@ -1,0 +1,73 @@
+{
+  "experiment": "von-e-260",
+  "claim": "Newton at k=3 is a sum of squares in three families with coefficients (1,1,2)",
+  "identity": "3(n-3)e3^2 - 4(n-2)e2e4 = Fb + Fd + 2*Fe",
+  "families": {
+    "Fb": "sum over |S|=2 of (prod_{i in S} lam_i^2) * P_S",
+    "Fd": "sum over |S|=3 and mid in S of lam_mid^2 * prod(others) * P_S",
+    "Fe": "sum over |S|=4 of (prod_{i in S} lam_i) * P_S",
+    "P_S": "sum over pairs outside S of (lam_i - lam_j)^2"
+  },
+  "coefficients": {
+    "Fb": 1,
+    "Fd": 1,
+    "Fe": 2,
+    "lam_i^4": 0,
+    "lam_i^3 lam_j": 0
+  },
+  "pattern_across_k": {
+    "k=2": {
+      "families": 2,
+      "free_index_counts": [
+        1,
+        2
+      ],
+      "weight_degree": 2,
+      "coefficients": [
+        1,
+        1
+      ]
+    },
+    "k=3": {
+      "families": 3,
+      "free_index_counts": [
+        2,
+        3,
+        4
+      ],
+      "weight_degree": 4,
+      "coefficients": [
+        1,
+        1,
+        2
+      ]
+    },
+    "rule": "weight degree 2(k-1); k families; free-index counts k-1 .. 2k-2"
+  },
+  "n_tested": [
+    5,
+    6,
+    7
+  ],
+  "result": {
+    "5": {
+      "lhs_terms": 15,
+      "rhs_terms": 15,
+      "residual_terms": 0,
+      "residual_zero": true
+    },
+    "6": {
+      "lhs_terms": 141,
+      "rhs_terms": 141,
+      "residual_terms": 0,
+      "residual_zero": true
+    },
+    "7": {
+      "lhs_terms": 357,
+      "rhs_terms": 357,
+      "residual_terms": 0,
+      "residual_zero": true
+    }
+  },
+  "verdict": "Newton at k=3 decomposes into three sums of squares with coefficients (1,1,2) at every n tested, so the two-family method of -000580 is not special to k=2 \u2014 it is the k=2 instance of a k-family decomposition"
+}

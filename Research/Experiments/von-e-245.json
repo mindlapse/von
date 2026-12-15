@@ -1,0 +1,78 @@
+{
+  "claims": {
+    "sigma_alone_determines_tau_le_sigma": false,
+    "separation_found": true,
+    "failure_is_common_not_a_freak": false
+  },
+  "per_h": {
+    "3": {
+      "families": 5832,
+      "cap": 18,
+      "failing": 0,
+      "distinct_sigma": 914,
+      "sigma_groups_with_both_outcomes": 0,
+      "smallest_failing_sigma": null
+    },
+    "4": {
+      "families": 104976,
+      "cap": 18,
+      "failing": 75,
+      "distinct_sigma": 3791,
+      "sigma_groups_with_both_outcomes": 0,
+      "smallest_failing_sigma": {
+        "w": [
+          1,
+          1,
+          2,
+          2
+        ],
+        "value": 3.0,
+        "exact": "3"
+      }
+    },
+    "5": {
+      "families": 1889568,
+      "cap": 18,
+      "failing": 5461,
+      "distinct_sigma": 12342,
+      "sigma_groups_with_both_outcomes": 4,
+      "smallest_failing_sigma": {
+        "w": [
+          1,
+          2,
+          2,
+          3,
+          3
+        ],
+        "value": 2.666667,
+        "exact": "8/3"
+      }
+    }
+  },
+  "separating_pairs": [
+    {
+      "h": 5,
+      "sigma": "11/4",
+      "success": [
+        1,
+        1,
+        2,
+        6,
+        12
+      ],
+      "failure": [
+        1,
+        2,
+        2,
+        2,
+        4
+      ]
+    }
+  ],
+  "notes": [
+    "`tau * P = e_{m-2}` and `sigma * P = e_{m-1}` (`esymmComp2_mul_eq`, `esymmComp_rat_eq`), so `tau <= sigma` is EQUIVALENT to the rung comparison `e_{m-2} <= e_{m-1}`, not merely sufficient for it. The criterion `sigma^2 - 2 sigma <= sum a_i^2` is therefore a sufficient condition for the rung comparison, and any 'threshold in sigma' is a threshold for that sufficient condition.",
+    "The `sigma <= 2` bound of `VON-C-000526` is not arbitrary: `2*tau <= sigma^2` means failure requires `sigma^2/2 > sigma`, i.e. `sigma > 2`. So no family with `sigma <= 2` can fail, and the region of interest is exactly `sigma > 2`.",
+    "Failure requires the reciprocal multiset to be BALANCED -- `tau` for fixed `sigma` is largest when the `a_i` are equal -- so `sigma` alone should not decide it. This experiment tests that expectation rather than assuming it.",
+    "Exhaustion at `w_i <= 18`. Finding a separating pair settles that `sigma` is not the invariant; failing to find one would be evidence for, not proof of, the converse."
+  ]
+}

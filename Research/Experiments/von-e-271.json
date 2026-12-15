@@ -1,0 +1,32 @@
+{
+  "experiment": "von-e-271",
+  "question": "is Von.mShape_sq_sum_erase non-vacuous and correctly oriented?",
+  "identity": "sum_{a in s} w a^2 * mShape w (s.erase a) i b = (i+1) * mShape w s (i+1) b",
+  "range": {
+    "n": [
+      3,
+      6
+    ],
+    "i": [
+      0,
+      3
+    ],
+    "b": [
+      0,
+      3
+    ]
+  },
+  "weights": "w[x] = 3 + 7x + x^2 (deterministic, distinct)",
+  "checks": 54,
+  "failures": [],
+  "nonzero_cases": 44,
+  "zero_cases": 10,
+  "nonzero_sample": {
+    "n": 3,
+    "i": 0,
+    "b": 0,
+    "value": 571
+  },
+  "verdict": "PASS",
+  "note": "nonzero_cases > 0 means the identity is not an instance of 0 = 0; zero_cases are the boundary cases i+1+b > n, where mShape vanishes on both sides by construction."
+}

@@ -1,0 +1,62 @@
+{
+  "experiment": "von-e-219",
+  "question": "is chainCount r v > 0 exactly when r <= H v, in the code and level-full families?",
+  "results": [
+    {
+      "n_max": 200,
+      "family": "code",
+      "checks": 1809,
+      "failures": 0,
+      "first_failures": [],
+      "max_height": 4,
+      "rungs_above_max_height_all_empty": true
+    },
+    {
+      "n_max": 200,
+      "family": "levelfull",
+      "checks": 1809,
+      "failures": 0,
+      "first_failures": [],
+      "max_height": 4,
+      "rungs_above_max_height_all_empty": true
+    },
+    {
+      "n_max": 2000,
+      "family": "code",
+      "checks": 18009,
+      "failures": 0,
+      "first_failures": [],
+      "max_height": 4,
+      "rungs_above_max_height_all_empty": true
+    },
+    {
+      "n_max": 2000,
+      "family": "levelfull",
+      "checks": 18009,
+      "failures": 0,
+      "first_failures": [],
+      "max_height": 4,
+      "rungs_above_max_height_all_empty": true
+    },
+    {
+      "n_max": 20000,
+      "family": "code",
+      "checks": 180009,
+      "failures": 0,
+      "first_failures": [],
+      "max_height": 4,
+      "rungs_above_max_height_all_empty": true
+    },
+    {
+      "n_max": 20000,
+      "family": "levelfull",
+      "checks": 180009,
+      "failures": 0,
+      "first_failures": [],
+      "max_height": 4,
+      "rungs_above_max_height_all_empty": true
+    }
+  ],
+  "verdict_all_failures_zero": true,
+  "note": "the equivalence is proved in the code family (VON-C-000433); the level-full measurement is a check that it holds there too, where the theorem does not assert it"
+}

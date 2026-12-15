@@ -1,0 +1,58 @@
+{
+  "experiment": "von-e-259",
+  "claim": "2*B_2 = (sum over all ordered pairs) - (diagonal), each piece free of Finset.erase",
+  "closed_forms": {
+    "A_all_pairs": "-p1^4 + (n+2) p1^2 p2 - 2 p2^2 - 2(n-1) p1 p3",
+    "B_diagonal": "(n-2) p2^2 - p1^2 p2 + 4 p1 p3 - 2n p4",
+    "A_minus_B_is_2B2": "-p1^4 + (n+3) p1^2 p2 - n p2^2 - 2(n+1) p1 p3 + 2n p4"
+  },
+  "parameters": {
+    "seed": 3,
+    "points_per_n": 300,
+    "n": [
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "result": {
+    "4": {
+      "points": 300,
+      "A_mismatches": 0,
+      "B_mismatches": 0,
+      "A_minus_B_mismatches": 0
+    },
+    "5": {
+      "points": 300,
+      "A_mismatches": 0,
+      "B_mismatches": 0,
+      "A_minus_B_mismatches": 0
+    },
+    "6": {
+      "points": 300,
+      "A_mismatches": 0,
+      "B_mismatches": 0,
+      "A_minus_B_mismatches": 0
+    },
+    "7": {
+      "points": 300,
+      "A_mismatches": 0,
+      "B_mismatches": 0,
+      "A_minus_B_mismatches": 0
+    }
+  },
+  "worked_point": {
+    "n": 4,
+    "lambda": [
+      7,
+      18,
+      17,
+      4
+    ],
+    "A": 133112,
+    "B": 7456,
+    "A_minus_B": 125656
+  },
+  "verdict": "all three closed forms confirmed at every point and every n; the erase is confined to nothing at all \u2014 2*B_2 is (all ordered pairs) minus (diagonal)"
+}

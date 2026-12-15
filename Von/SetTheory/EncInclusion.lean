@@ -4,6 +4,8 @@ public import Von.SetTheory.Ackermann
 public import Mathlib.SetTheory.ZFC.Ordinal
 public import Von.SetTheory.VNumCharacterisation
 
+set_option autoImplicit false
+
 /-!
 # The encoding reflects inclusion exactly on chain closures
 

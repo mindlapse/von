@@ -1,0 +1,163 @@
+{
+  "experiment": "von-e-221",
+  "max_height_within_bound": 4,
+  "n_max": 4000,
+  "per_rung": {
+    "1": {
+      "argmax_chain_factor": 0,
+      "argmax_layer": 0,
+      "argmax_weight_factor": 0,
+      "rows": [
+        {
+          "depth_d": 0,
+          "layer_k": 0,
+          "max_chain_factor_layer": null,
+          "max_weight_factor_layer": null,
+          "mean_chain_factor": 1.0,
+          "mean_layer": 10.02727,
+          "mean_weight_factor": 10.02727
+        }
+      ]
+    },
+    "2": {
+      "argmax_chain_factor": 0,
+      "argmax_layer": 1,
+      "argmax_weight_factor": 1,
+      "rows": [
+        {
+          "depth_d": 1,
+          "layer_k": 0,
+          "max_chain_factor_layer": null,
+          "max_weight_factor_layer": null,
+          "mean_chain_factor": 5.936953,
+          "mean_layer": 8.385039,
+          "mean_weight_factor": 10.02702
+        },
+        {
+          "depth_d": 0,
+          "layer_k": 1,
+          "max_chain_factor_layer": null,
+          "max_weight_factor_layer": null,
+          "mean_chain_factor": 1.0,
+          "mean_layer": 34.608707,
+          "mean_weight_factor": 34.608707
+        }
+      ]
+    },
+    "3": {
+      "argmax_chain_factor": 0,
+      "argmax_layer": 2,
+      "argmax_weight_factor": 2,
+      "rows": [
+        {
+          "depth_d": 2,
+          "layer_k": 0,
+          "max_chain_factor_layer": null,
+          "max_weight_factor_layer": null,
+          "mean_chain_factor": 9.86852,
+          "mean_layer": 1.983972,
+          "mean_weight_factor": 10.036063
+        },
+        {
+          "depth_d": 1,
+          "layer_k": 1,
+          "max_chain_factor_layer": null,
+          "max_weight_factor_layer": null,
+          "mean_chain_factor": 5.939895,
+          "mean_layer": 9.857,
+          "mean_weight_factor": 34.642875
+        },
+        {
+          "depth_d": 0,
+          "layer_k": 2,
+          "max_chain_factor_layer": null,
+          "max_weight_factor_layer": null,
+          "mean_chain_factor": 1.0,
+          "mean_layer": 41.178062,
+          "mean_weight_factor": 41.178062
+        }
+      ]
+    },
+    "4": {
+      "argmax_chain_factor": 1,
+      "argmax_layer": 3,
+      "argmax_weight_factor": 2,
+      "rows": [
+        {
+          "depth_d": 3,
+          "layer_k": 0,
+          "max_chain_factor_layer": null,
+          "max_weight_factor_layer": null,
+          "mean_chain_factor": 8.876537,
+          "mean_layer": 0.0,
+          "mean_weight_factor": 10.052196
+        },
+        {
+          "depth_d": 2,
+          "layer_k": 1,
+          "max_chain_factor_layer": null,
+          "max_weight_factor_layer": null,
+          "mean_chain_factor": 9.884316,
+          "mean_layer": 0.0,
+          "mean_weight_factor": 34.707403
+        },
+        {
+          "depth_d": 1,
+          "layer_k": 2,
+          "max_chain_factor_layer": null,
+          "max_weight_factor_layer": null,
+          "mean_chain_factor": 5.947804,
+          "mean_layer": 3.948306,
+          "mean_weight_factor": 41.25872
+        },
+        {
+          "depth_d": 0,
+          "layer_k": 3,
+          "max_chain_factor_layer": null,
+          "max_weight_factor_layer": null,
+          "mean_chain_factor": 1.0,
+          "mean_layer": 16.103388,
+          "mean_weight_factor": 16.103388
+        }
+      ]
+    },
+    "5": {
+      "argmax_chain_factor": null,
+      "argmax_layer": null,
+      "argmax_weight_factor": null,
+      "rows": [],
+      "unmeasured_within_bound": true
+    }
+  },
+  "question": "is the top layer's dominance a weight effect or a chain-count effect?",
+  "r_max": 5,
+  "top_weight_over_deficit": {
+    "max": 1.0,
+    "mean": 0.842754,
+    "min": 0.0
+  },
+  "top_weight_per_chain_over_deficit": 0.842754,
+  "verdict": {
+    "aggregate_argmax_is_top_at": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "chain_argmax_is_top_at": [
+      1
+    ],
+    "note": "the chain factor never favours the top (depth 0 has exactly one chain), so any top dominance is a weight effect or an artefact of which tops contribute at each layer",
+    "rungs_measured": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "weight_argmax_is_top_at": [
+      1,
+      2,
+      3
+    ]
+  }
+}

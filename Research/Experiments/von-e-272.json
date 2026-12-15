@@ -1,0 +1,33 @@
+{
+  "experiment": "von-e-272",
+  "question": "is Von.mShape_sum_erase non-vacuous and correctly oriented?",
+  "identity": "sum_{a in s} mShape w (s.erase a) i b = (|s| - i - b) * mShape w s i b",
+  "range": {
+    "n": [
+      3,
+      7
+    ],
+    "i": [
+      0,
+      3
+    ],
+    "b": [
+      0,
+      3
+    ]
+  },
+  "weights": "w[x] = 3 + 7x + x^2 (deterministic, distinct)",
+  "checks": 80,
+  "failures": [],
+  "nonzero_cases": 60,
+  "zero_cases": 20,
+  "nonzero_sample": {
+    "n": 3,
+    "i": 0,
+    "b": 0,
+    "factor": 3,
+    "value": 3
+  },
+  "verdict": "PASS",
+  "note": "Truncating subtraction makes i+b>|s| cases zero on the right automatically; nonzero_cases counts the cases that actually test the identity. A check with nonzero_cases=0 would prove nothing."
+}

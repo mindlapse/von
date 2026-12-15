@@ -1,0 +1,716 @@
+{
+  "Q1_counterexamples": [],
+  "Q1_note": "compared only where the profile is a chain profile, since only then does a numeral belong to the fibre",
+  "Q1_numeral_attains_every_rung": true,
+  "Q1_uniqueness_probe_note": "argmax_codes records ONE code per (profile, rung); where it differs from the numeral both attain the max",
+  "Q2_chain_profile_maxima": {
+    "[1, 1, 1, 1, 1]": [
+      5,
+      10,
+      10,
+      5,
+      1
+    ],
+    "[1, 1, 1, 1]": [
+      4,
+      6,
+      4,
+      1,
+      0
+    ],
+    "[1, 1, 1]": [
+      3,
+      3,
+      1,
+      0,
+      0
+    ],
+    "[1, 1]": [
+      2,
+      1,
+      0,
+      0,
+      0
+    ],
+    "[1]": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "Q2_offchain_maxima_first_8": {
+    "[1, 1, 1, 2, 1]": [
+      6,
+      13,
+      15,
+      9,
+      2
+    ],
+    "[1, 1, 1, 3, 1]": [
+      7,
+      16,
+      19,
+      12,
+      3
+    ],
+    "[1, 1, 1, 4, 1]": [
+      8,
+      18,
+      22,
+      15,
+      4
+    ],
+    "[1, 1, 2, 1, 1]": [
+      6,
+      13,
+      14,
+      8,
+      2
+    ],
+    "[1, 1, 2, 1]": [
+      5,
+      8,
+      6,
+      2,
+      0
+    ],
+    "[1, 1, 2, 2, 1]": [
+      7,
+      17,
+      21,
+      14,
+      4
+    ],
+    "[1, 1, 2, 3, 1]": [
+      8,
+      21,
+      27,
+      19,
+      6
+    ],
+    "[1, 1, 2, 4, 1]": [
+      9,
+      25,
+      33,
+      24,
+      8
+    ]
+  },
+  "RMAX": 5,
+  "experiment": "von-e-206",
+  "fibres": 21,
+  "population": 65536,
+  "question": "the chain ladder E_r for r = 1..5 on all codes of height <= 4: who maximises each rung?",
+  "rows": [
+    {
+      "argmax_codes": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "chain_profile": true,
+      "max_E_r": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "numeral_attains_every_rung": true,
+      "numeral_code": 0,
+      "numeral_ladder": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "profile": [
+        1
+      ],
+      "width": 1
+    },
+    {
+      "argmax_codes": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "chain_profile": true,
+      "max_E_r": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "numeral_attains_every_rung": true,
+      "numeral_code": 1,
+      "numeral_ladder": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "profile": [
+        1,
+        1
+      ],
+      "width": 2
+    },
+    {
+      "argmax_codes": [
+        2,
+        3,
+        2,
+        2,
+        2
+      ],
+      "chain_profile": true,
+      "max_E_r": [
+        3,
+        3,
+        1,
+        0,
+        0
+      ],
+      "numeral_attains_every_rung": true,
+      "numeral_code": 3,
+      "numeral_ladder": [
+        3,
+        3,
+        1,
+        0,
+        0
+      ],
+      "profile": [
+        1,
+        1,
+        1
+      ],
+      "width": 3
+    },
+    {
+      "argmax_codes": [
+        4,
+        11,
+        10,
+        4,
+        4
+      ],
+      "chain_profile": true,
+      "max_E_r": [
+        4,
+        6,
+        4,
+        1,
+        0
+      ],
+      "numeral_attains_every_rung": true,
+      "numeral_code": 11,
+      "numeral_ladder": [
+        4,
+        6,
+        4,
+        1,
+        0
+      ],
+      "profile": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "width": 4
+    },
+    {
+      "argmax_codes": [
+        16,
+        2059,
+        2058,
+        1032,
+        16
+      ],
+      "chain_profile": true,
+      "max_E_r": [
+        5,
+        10,
+        10,
+        5,
+        1
+      ],
+      "numeral_attains_every_rung": true,
+      "numeral_code": 2059,
+      "numeral_ladder": [
+        5,
+        10,
+        10,
+        5,
+        1
+      ],
+      "profile": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "width": 5
+    },
+    {
+      "argmax_codes": [
+        48,
+        2571,
+        3082,
+        3080,
+        48
+      ],
+      "chain_profile": false,
+      "max_E_r": [
+        6,
+        13,
+        15,
+        9,
+        2
+      ],
+      "numeral_attains_every_rung": false,
+      "numeral_code": null,
+      "numeral_ladder": null,
+      "profile": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "width": 6
+    },
+    {
+      "argmax_codes": [
+        112,
+        3595,
+        3594,
+        3336,
+        112
+      ],
+      "chain_profile": false,
+      "max_E_r": [
+        7,
+        16,
+        19,
+        12,
+        3
+      ],
+      "numeral_attains_every_rung": false,
+      "numeral_code": null,
+      "numeral_ladder": null,
+      "profile": [
+        1,
+        1,
+        1,
+        3,
+        1
+      ],
+      "width": 7
+    },
+    {
+      "argmax_codes": [
+        240,
+        3851,
+        3850,
+        3848,
+        240
+      ],
+      "chain_profile": false,
+      "max_E_r": [
+        8,
+        18,
+        22,
+        15,
+        4
+      ],
+      "numeral_attains_every_rung": false,
+      "numeral_code": null,
+      "numeral_ladder": null,
+      "profile": [
+        1,
+        1,
+        1,
+        4,
+        1
+      ],
+      "width": 8
+    },
+    {
+      "argmax_codes": [
+        12,
+        15,
+        14,
+        12,
+        12
+      ],
+      "chain_profile": false,
+      "max_E_r": [
+        5,
+        8,
+        6,
+        2,
+        0
+      ],
+      "numeral_attains_every_rung": false,
+      "numeral_code": 2059,
+      "numeral_ladder": null,
+      "profile": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "width": 5
+    },
+    {
+      "argmax_codes": [
+        24,
+        32783,
+        32782,
+        16396,
+        4096
+      ],
+      "chain_profile": false,
+      "max_E_r": [
+        6,
+        13,
+        14,
+        8,
+        2
+      ],
+      "numeral_attains_every_rung": false,
+      "numeral_code": null,
+      "numeral_ladder": null,
+      "profile": [
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "width": 6
+    },
+    {
+      "argmax_codes": [
+        56,
+        32911,
+        49166,
+        49164,
+        12288
+      ],
+      "chain_profile": false,
+      "max_E_r": [
+        7,
+        17,
+        21,
+        14,
+        4
+      ],
+      "numeral_attains_every_rung": false,
+      "numeral_code": null,
+      "numeral_ladder": null,
+      "profile": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "width": 7
+    },
+    {
+      "argmax_codes": [
+        120,
+        34959,
+        51214,
+        53260,
+        28672
+      ],
+      "chain_profile": false,
+      "max_E_r": [
+        8,
+        21,
+        27,
+        19,
+        6
+      ],
+      "numeral_attains_every_rung": false,
+      "numeral_code": null,
+      "numeral_ladder": null,
+      "profile": [
+        1,
+        1,
+        2,
+        3,
+        1
+      ],
+      "width": 8
+    },
+    {
+      "argmax_codes": [
+        248,
+        43151,
+        59406,
+        61452,
+        61440
+      ],
+      "chain_profile": false,
+      "max_E_r": [
+        9,
+        25,
+        33,
+        24,
+        8
+      ],
+      "numeral_attains_every_rung": false,
+      "numeral_code": null,
+      "numeral_ladder": null,
+      "profile": [
+        1,
+        1,
+        2,
+        4,
+        1
+      ],
+      "width": 9
+    },
+    {
+      "argmax_codes": [
+        496,
+        59535,
+        59534,
+        62476,
+        61456
+      ],
+      "chain_profile": false,
+      "max_E_r": [
+        10,
+        29,
+        38,
+        28,
+        9
+      ],
+      "numeral_attains_every_rung": false,
+      "numeral_code": null,
+      "numeral_ladder": null,
+      "profile": [
+        1,
+        1,
+        2,
+        5,
+        1
+      ],
+      "width": 10
+    },
+    {
+      "argmax_codes": [
+        1008,
+        59567,
+        60558,
+        64524,
+        61488
+      ],
+      "chain_profile": false,
+      "max_E_r": [
+        11,
+        32,
+        43,
+        32,
+        10
+      ],
+      "numeral_attains_every_rung": false,
+      "numeral_code": null,
+      "numeral_ladder": null,
+      "profile": [
+        1,
+        1,
+        2,
+        6,
+        1
+      ],
+      "width": 11
+    },
+    {
+      "argmax_codes": [
+        2032,
+        59631,
+        64654,
+        64588,
+        61552
+      ],
+      "chain_profile": false,
+      "max_E_r": [
+        12,
+        35,
+        48,
+        35,
+        11
+      ],
+      "numeral_attains_every_rung": false,
+      "numeral_code": null,
+      "numeral_ladder": null,
+      "profile": [
+        1,
+        1,
+        2,
+        7,
+        1
+      ],
+      "width": 12
+    },
+    {
+      "argmax_codes": [
+        4080,
+        60143,
+        64718,
+        64716,
+        61680
+      ],
+      "chain_profile": false,
+      "max_E_r": [
+        13,
+        38,
+        52,
+        38,
+        12
+      ],
+      "numeral_attains_every_rung": false,
+      "numeral_code": null,
+      "numeral_ladder": null,
+      "profile": [
+        1,
+        1,
+        2,
+        8,
+        1
+      ],
+      "width": 13
+    },
+    {
+      "argmax_codes": [
+        8176,
+        61167,
+        65230,
+        64972,
+        61936
+      ],
+      "chain_profile": false,
+      "max_E_r": [
+        14,
+        41,
+        56,
+        41,
+        13
+      ],
+      "numeral_attains_every_rung": false,
+      "numeral_code": null,
+      "numeral_ladder": null,
+      "profile": [
+        1,
+        1,
+        2,
+        9,
+        1
+      ],
+      "width": 14
+    },
+    {
+      "argmax_codes": [
+        16368,
+        65263,
+        65262,
+        65484,
+        62448
+      ],
+      "chain_profile": false,
+      "max_E_r": [
+        15,
+        44,
+        59,
+        44,
+        14
+      ],
+      "numeral_attains_every_rung": false,
+      "numeral_code": null,
+      "numeral_ladder": null,
+      "profile": [
+        1,
+        1,
+        2,
+        10,
+        1
+      ],
+      "width": 15
+    },
+    {
+      "argmax_codes": [
+        32752,
+        65279,
+        65518,
+        65500,
+        63472
+      ],
+      "chain_profile": false,
+      "max_E_r": [
+        16,
+        46,
+        62,
+        46,
+        15
+      ],
+      "numeral_attains_every_rung": false,
+      "numeral_code": null,
+      "numeral_ladder": null,
+      "profile": [
+        1,
+        1,
+        2,
+        11,
+        1
+      ],
+      "width": 16
+    },
+    {
+      "argmax_codes": [
+        65520,
+        65535,
+        65534,
+        65532,
+        65520
+      ],
+      "chain_profile": false,
+      "max_E_r": [
+        17,
+        48,
+        64,
+        48,
+        16
+      ],
+      "numeral_attains_every_rung": false,
+      "numeral_code": null,
+      "numeral_ladder": null,
+      "profile": [
+        1,
+        1,
+        2,
+        12,
+        1
+      ],
+      "width": 17
+    }
+  ],
+  "verdict": "the numeral attains every rung's maximum on every fibre where it exists"
+}

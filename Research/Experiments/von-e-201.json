@@ -1,0 +1,242 @@
+{
+ "cardinality_law": {
+  "rows": [
+   {
+    "family": 1,
+    "n": 0,
+    "predicted": 1
+   },
+   {
+    "family": 1,
+    "n": 1,
+    "predicted": 1
+   },
+   {
+    "family": 2,
+    "n": 2,
+    "predicted": 2
+   },
+   {
+    "family": 8,
+    "n": 3,
+    "predicted": 8
+   },
+   {
+    "family": 64,
+    "n": 4,
+    "predicted": 64
+   },
+   {
+    "family": 1024,
+    "n": 5,
+    "predicted": 1024
+   }
+  ],
+  "violations": []
+ },
+ "code_layer_numerals": {
+  "all_checks": true,
+  "rows": [
+   {
+    "edgeSum": 0,
+    "in_family": true,
+    "matches_von_neumann": true,
+    "n": 0,
+    "numCode": 0,
+    "target_n_n_plus_1_over_2": 0
+   },
+   {
+    "edgeSum": 1,
+    "in_family": true,
+    "matches_von_neumann": true,
+    "n": 1,
+    "numCode": 1,
+    "target_n_n_plus_1_over_2": 1
+   },
+   {
+    "edgeSum": 3,
+    "in_family": true,
+    "matches_von_neumann": true,
+    "n": 2,
+    "numCode": 3,
+    "target_n_n_plus_1_over_2": 3
+   },
+   {
+    "edgeSum": 6,
+    "in_family": true,
+    "matches_von_neumann": true,
+    "n": 3,
+    "numCode": 11,
+    "target_n_n_plus_1_over_2": 6
+   },
+   {
+    "edgeSum": 10,
+    "in_family": true,
+    "matches_von_neumann": true,
+    "n": 4,
+    "numCode": 2059,
+    "target_n_n_plus_1_over_2": 10
+   },
+   {
+    "edgeSum": 15,
+    "in_family": true,
+    "matches_von_neumann": true,
+    "n": 5,
+    "numCode": 66185228434044942951864067458396061614989522267577311297802947435570493724401440549267868490798926773634494383968047143923956857140205406402740536087446083831052036848232439995904404992798007514718326043410570379830870463780085260619444417205199197123751210704970352727833755425876102776028267313405809429548880554782040765277562828362884238325465448520348307574943345990309941642666926723379729598185834735054732500415409883868361423159913770812218772711901772249553153402287759789517121744336755350465901655205184917370974202405586941211065395540765567663193297173367254230313612244182941999500402388195450053080385547,
+    "target_n_n_plus_1_over_2": 15
+   }
+  ]
+ },
+ "edge_distribution": {
+  "rows": [
+   {
+    "binomial": true,
+    "histogram": {
+     "0": 1
+    },
+    "n": 0,
+    "support_size": 1
+   },
+   {
+    "binomial": true,
+    "histogram": {
+     "0": 1
+    },
+    "n": 1,
+    "support_size": 1
+   },
+   {
+    "binomial": true,
+    "histogram": {
+     "0": 1,
+     "1": 1
+    },
+    "n": 2,
+    "support_size": 2
+   },
+   {
+    "binomial": true,
+    "histogram": {
+     "0": 1,
+     "1": 3,
+     "2": 3,
+     "3": 1
+    },
+    "n": 3,
+    "support_size": 4
+   },
+   {
+    "binomial": true,
+    "histogram": {
+     "0": 1,
+     "1": 6,
+     "2": 15,
+     "3": 20,
+     "4": 15,
+     "5": 6,
+     "6": 1
+    },
+    "n": 4,
+    "support_size": 7
+   },
+   {
+    "binomial": true,
+    "histogram": {
+     "0": 1,
+     "1": 10,
+     "2": 45,
+     "3": 120,
+     "4": 210,
+     "5": 252,
+     "6": 210,
+     "7": 120,
+     "8": 45,
+     "9": 10,
+     "10": 1
+    },
+    "n": 5,
+    "support_size": 11
+   }
+  ],
+  "violations": []
+ },
+ "extremes": [
+  {
+   "E_von_neumann": 0,
+   "E_zermelo": 0,
+   "n": 0,
+   "von_neumann_in_family": true,
+   "zermelo_in_family": true
+  },
+  {
+   "E_von_neumann": 1,
+   "E_zermelo": 1,
+   "n": 1,
+   "von_neumann_in_family": true,
+   "zermelo_in_family": true
+  },
+  {
+   "E_von_neumann": 3,
+   "E_zermelo": 2,
+   "n": 2,
+   "von_neumann_in_family": true,
+   "zermelo_in_family": true
+  },
+  {
+   "E_von_neumann": 6,
+   "E_zermelo": 3,
+   "n": 3,
+   "von_neumann_in_family": true,
+   "zermelo_in_family": true
+  },
+  {
+   "E_von_neumann": 10,
+   "E_zermelo": 4,
+   "n": 4,
+   "von_neumann_in_family": true,
+   "zermelo_in_family": true
+  },
+  {
+   "E_von_neumann": 15,
+   "E_zermelo": 5,
+   "n": 5,
+   "von_neumann_in_family": true,
+   "zermelo_in_family": true
+  }
+ ],
+ "fibre_equality": {
+  "examples": [],
+  "family_not_in_fibre": [],
+  "family_sizes_below_population": [
+   {
+    "family": 1,
+    "family_below_2^16": 1,
+    "n": 0
+   },
+   {
+    "family": 1,
+    "family_below_2^16": 1,
+    "n": 1
+   },
+   {
+    "family": 2,
+    "family_below_2^16": 2,
+    "n": 2
+   },
+   {
+    "family": 8,
+    "family_below_2^16": 8,
+    "n": 3
+   },
+   {
+    "family": 64,
+    "family_below_2^16": 64,
+    "n": 4
+   }
+  ],
+  "population": 65536,
+  "violations_converse": 0
+ },
+ "question": "does the recursion's family equal the chain-profile fibre, and is its edge count binomial?",
+ "verdict": "cardinality law holds and the family is exactly the fibre on the complete height-<=4 population"
+}

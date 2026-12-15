@@ -3,6 +3,8 @@ module
 public import Mathlib.Tactic
 public import Von.SetTheory.FunctionSpace
 
+set_option autoImplicit false
+
 /-!
 # Composition of relations, and the category of hereditary function graphs
 

@@ -1,0 +1,34 @@
+{
+  "experiment": "von-e-276",
+  "question": "is -000609 section 2's pair-lemma formula correct, having been written before its ingredients existed?",
+  "formula": "sum_{a<b}(wa-wb)^2*m_{2^i 1^b}(s\\{a,b}) = (i+1)(n-i-1-b)*m_{2^{i+1}1^b}(s) - 2*C(b+2,2)*m_{2^i 1^{b+2}}(s)",
+  "range": {
+    "n": [
+      3,
+      7
+    ],
+    "i": [
+      0,
+      2
+    ],
+    "b": [
+      0,
+      2
+    ]
+  },
+  "weights": "w[x] = 3 + 7x + x^2 (deterministic, distinct)",
+  "checks": 45,
+  "failures": [],
+  "nonzero_cases": 35,
+  "zero_cases": 10,
+  "unordered_variant_agreements": 10,
+  "wrong_exponent_agreements": 10,
+  "nonzero_sample": {
+    "n": 3,
+    "i": 0,
+    "b": 0,
+    "value": 488
+  },
+  "verdict": "PASS",
+  "note": "unordered_variant_agreements counts cases where the halved unordered sum happens to equal the same right-hand side; these are expected to be the degenerate cases where both sides vanish, and the split is reported so that is visible. wrong_exponent_agreements does the same for the m_{2^i 1^{b+1}} variant."
+}

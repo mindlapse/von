@@ -5,6 +5,8 @@ public import Von.SetTheory.RankTower
 public import Mathlib.Data.Finset.Range
 public import Mathlib.Tactic
 
+set_option autoImplicit false
+
 /-!
 # Realising a finite relation as membership
 

@@ -2,6 +2,8 @@ module
 
 public import Von.GraphTheory.InternedTree
 
+set_option autoImplicit false
+
 /-!
 # Incomparable cross-level pairs on codes
 

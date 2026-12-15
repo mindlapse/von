@@ -6,6 +6,8 @@ public import Von.SetTheory.Ackermann
 public import Von.SetTheory.ClosureOperator
 public import Von.SetTheory.RankTower
 
+set_option autoImplicit false
+
 /-!
 # Composing the code and graph bridges: the edge count is a total popcount
 

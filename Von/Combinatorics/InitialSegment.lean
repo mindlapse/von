@@ -3,6 +3,8 @@ module
 public import Mathlib.Data.Finset.Card
 public import Mathlib.Data.Finset.Range
 
+set_option autoImplicit false
+
 /-!
 # A finite downward-closed subset of `ℕ` is an initial segment
 

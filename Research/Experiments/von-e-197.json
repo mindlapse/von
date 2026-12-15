@@ -2460,6 +2460,5 @@
   "(False, 1)": 336,
   "(True, 1)": 153,
   "(True, 2)": 22
- },
- "rows": "<function <lambda> at 0x733453314b40>"
+ }
 }

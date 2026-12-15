@@ -1,0 +1,330 @@
+{
+  "P1_bound_only_on_chains": true,
+  "P2_gap_not_constant": true,
+  "bounds_attained_off_chain": [],
+  "chain_fibres": 5,
+  "distinct_gaps_off_chain": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15,
+    18,
+    21
+  ],
+  "experiment": "von-e-203",
+  "fibres": 21,
+  "population": 65536,
+  "question": "on a fibre with a repeated level, how far below the profile bound does the edge count reach?",
+  "rows": [
+    {
+      "argmax_code": 0,
+      "bound": 0,
+      "chain": true,
+      "gap": 0,
+      "max_E": 0,
+      "profile": [
+        1
+      ],
+      "size": 1
+    },
+    {
+      "argmax_code": 1,
+      "bound": 1,
+      "chain": true,
+      "gap": 0,
+      "max_E": 1,
+      "profile": [
+        1,
+        1
+      ],
+      "size": 1
+    },
+    {
+      "argmax_code": 3,
+      "bound": 3,
+      "chain": true,
+      "gap": 0,
+      "max_E": 3,
+      "profile": [
+        1,
+        1,
+        1
+      ],
+      "size": 2
+    },
+    {
+      "argmax_code": 11,
+      "bound": 6,
+      "chain": true,
+      "gap": 0,
+      "max_E": 6,
+      "profile": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "size": 8
+    },
+    {
+      "argmax_code": 2059,
+      "bound": 10,
+      "chain": true,
+      "gap": 0,
+      "max_E": 10,
+      "profile": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "size": 64
+    },
+    {
+      "argmax_code": 2571,
+      "bound": 14,
+      "chain": false,
+      "gap": 1,
+      "max_E": 13,
+      "profile": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "size": 96
+    },
+    {
+      "argmax_code": 3595,
+      "bound": 18,
+      "chain": false,
+      "gap": 2,
+      "max_E": 16,
+      "profile": [
+        1,
+        1,
+        1,
+        3,
+        1
+      ],
+      "size": 64
+    },
+    {
+      "argmax_code": 3851,
+      "bound": 22,
+      "chain": false,
+      "gap": 4,
+      "max_E": 18,
+      "profile": [
+        1,
+        1,
+        1,
+        4,
+        1
+      ],
+      "size": 16
+    },
+    {
+      "argmax_code": 15,
+      "bound": 9,
+      "chain": false,
+      "gap": 1,
+      "max_E": 8,
+      "profile": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "size": 4
+    },
+    {
+      "argmax_code": 32783,
+      "bound": 14,
+      "chain": false,
+      "gap": 1,
+      "max_E": 13,
+      "profile": [
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "size": 128
+    },
+    {
+      "argmax_code": 32911,
+      "bound": 19,
+      "chain": false,
+      "gap": 2,
+      "max_E": 17,
+      "profile": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "size": 960
+    },
+    {
+      "argmax_code": 34959,
+      "bound": 24,
+      "chain": false,
+      "gap": 3,
+      "max_E": 21,
+      "profile": [
+        1,
+        1,
+        2,
+        3,
+        1
+      ],
+      "size": 3456
+    },
+    {
+      "argmax_code": 43151,
+      "bound": 29,
+      "chain": false,
+      "gap": 4,
+      "max_E": 25,
+      "profile": [
+        1,
+        1,
+        2,
+        4,
+        1
+      ],
+      "size": 7904
+    },
+    {
+      "argmax_code": 59535,
+      "bound": 34,
+      "chain": false,
+      "gap": 5,
+      "max_E": 29,
+      "profile": [
+        1,
+        1,
+        2,
+        5,
+        1
+      ],
+      "size": 12672
+    },
+    {
+      "argmax_code": 59567,
+      "bound": 39,
+      "chain": false,
+      "gap": 7,
+      "max_E": 32,
+      "profile": [
+        1,
+        1,
+        2,
+        6,
+        1
+      ],
+      "size": 14784
+    },
+    {
+      "argmax_code": 59631,
+      "bound": 44,
+      "chain": false,
+      "gap": 9,
+      "max_E": 35,
+      "profile": [
+        1,
+        1,
+        2,
+        7,
+        1
+      ],
+      "size": 12672
+    },
+    {
+      "argmax_code": 60143,
+      "bound": 49,
+      "chain": false,
+      "gap": 11,
+      "max_E": 38,
+      "profile": [
+        1,
+        1,
+        2,
+        8,
+        1
+      ],
+      "size": 7920
+    },
+    {
+      "argmax_code": 61167,
+      "bound": 54,
+      "chain": false,
+      "gap": 13,
+      "max_E": 41,
+      "profile": [
+        1,
+        1,
+        2,
+        9,
+        1
+      ],
+      "size": 3520
+    },
+    {
+      "argmax_code": 65263,
+      "bound": 59,
+      "chain": false,
+      "gap": 15,
+      "max_E": 44,
+      "profile": [
+        1,
+        1,
+        2,
+        10,
+        1
+      ],
+      "size": 1056
+    },
+    {
+      "argmax_code": 65279,
+      "bound": 64,
+      "chain": false,
+      "gap": 18,
+      "max_E": 46,
+      "profile": [
+        1,
+        1,
+        2,
+        11,
+        1
+      ],
+      "size": 192
+    },
+    {
+      "argmax_code": 65535,
+      "bound": 69,
+      "chain": false,
+      "gap": 21,
+      "max_E": 48,
+      "profile": [
+        1,
+        1,
+        2,
+        12,
+        1
+      ],
+      "size": 16
+    }
+  ]
+}

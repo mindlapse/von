@@ -1,0 +1,70 @@
+{
+  "experiment": "von-e-269",
+  "question": "what is the pair analogue of the singleton lemma, as needed by condition (iii)?",
+  "lam_lam_lemma": "sum_{a<b} lam_a lam_b m_{2^i1^b}(lam-a-b) = C(b+2,2) m_{2^i 1^{b+2}}",
+  "combined_lemma": "sum_{a<b} (lam_a-lam_b)^2 m_{2^i1^b}(lam-a-b) = (i+1)(n-i-1-b) m_{2^{i+1}1^b} - 2 C(b+2,2) m_{2^i 1^{b+2}}",
+  "asymmetric_warning": "the lam_a^2 statement over UNORDERED pairs is false -- only one end of each pair carries the square; its correct form is over ordered pairs a != b, and symmetry is restored only by the -2 lam_a lam_b term",
+  "cases": [
+    {
+      "i": 0,
+      "b": 0,
+      "n": 4,
+      "lam_lam": true,
+      "lam2_unordered": false,
+      "combined": true
+    },
+    {
+      "i": 0,
+      "b": 1,
+      "n": 5,
+      "lam_lam": true,
+      "lam2_unordered": false,
+      "combined": true
+    },
+    {
+      "i": 1,
+      "b": 0,
+      "n": 5,
+      "lam_lam": true,
+      "lam2_unordered": false,
+      "combined": true
+    },
+    {
+      "i": 1,
+      "b": 1,
+      "n": 6,
+      "lam_lam": true,
+      "lam2_unordered": false,
+      "combined": true
+    },
+    {
+      "i": 2,
+      "b": 0,
+      "n": 6,
+      "lam_lam": true,
+      "lam2_unordered": false,
+      "combined": true
+    },
+    {
+      "i": 0,
+      "b": 2,
+      "n": 6,
+      "lam_lam": true,
+      "lam2_unordered": false,
+      "combined": true
+    },
+    {
+      "i": 2,
+      "b": 1,
+      "n": 7,
+      "lam_lam": true,
+      "lam2_unordered": false,
+      "combined": true
+    }
+  ],
+  "lam_lam_holds": true,
+  "lam2_unordered_fails_as_expected": true,
+  "combined_holds": true,
+  "determinism": "seed 269, 6 points per case",
+  "verdict": "CONFIRMED: the combined pair lemma holds and the asymmetric intermediate is correctly recorded as false"
+}

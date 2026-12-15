@@ -1,0 +1,38 @@
+{
+  "claims": {
+    "flat_tail_survives_to_200": true,
+    "flat_tail_all_positive_to_60": true,
+    "flat_tail_is_turning_over_while_positive": true,
+    "no_growth_ratio_fails_by_60_at_x65520": true,
+    "w5_ge_9_is_much_weaker_than_monotonicity": true
+  },
+  "witnesses": {
+    "flat_tail_first_failure_by_maxn": {
+      "60": null,
+      "100": null,
+      "150": null,
+      "200": null
+    },
+    "flat_tail_running_maxima_count": 54,
+    "flat_tail_length_measured": 55,
+    "geometric_tail_first_failure_at_60": {
+      "1/1": null,
+      "11/10": null,
+      "6/5": null,
+      "3/2": null,
+      "2/1": null,
+      "3/1": null,
+      "10/1": null
+    },
+    "note_w5_ge_9_model": {
+      "description": "w = 1,1,2,12,65520,9,9,... breaks monotonicity at w_4 > w_5 and fails at length 8",
+      "first_failure": 24
+    }
+  },
+  "notes": [
+    "A flat tail is eventually constant, so the elementary symmetric functions must eventually peak in the middle and the peak step must turn negative. The models therefore cannot prove the ladder's case; they rank hypotheses. This is stated as a limit of the experiment, not a caveat added afterwards.",
+    "X < 65520 with a flat tail is NOT a model of the ladder: it breaks monotonicity at w_4 = 65520. An earlier version of this measurement used X = 50 and reported a failure at length 24, which was a property of the non-monotone model and not of the flat tail.",
+    "The ladder's own tail grows by towers (w_6 / w_5 ~ 2^(2^65536) / 2^65536), which no bounded-ratio model represents. So the models bound what monotonicity can do, not what the ladder does.",
+    "Every quantity is an exact integer; the largest intermediate here is about 65520^200, well within Python's integers, so no floating point enters the arithmetic."
+  ]
+}

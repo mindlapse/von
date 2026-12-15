@@ -3,6 +3,8 @@ module
 public import Mathlib.Tactic
 public import Von.LinearAlgebra.MembershipMatrix
 
+set_option autoImplicit false
+
 /-!
 # Functoriality of the membership invariants
 

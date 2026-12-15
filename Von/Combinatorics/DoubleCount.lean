@@ -3,6 +3,8 @@ module
 public import Mathlib.Data.Finset.Prod
 public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 
+set_option autoImplicit false
+
 /-!
 # Double counting: a sum of filtered cardinalities is a filtered product
 

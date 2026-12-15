@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en" data-theme="graphs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Along a path, adjacency becomes membership · Von</title>
+<meta name="description" content="Theorem · a published construction, formalised">
+<link rel="stylesheet" href="../assets/style.css?v=1">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body class="theorem-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <button class="navtoggle" aria-expanded="false" aria-controls="sidebar">☰ <span>Menu</span></button>
+  <a class="brand" href="../index.html"><span class="brandmark">V</span> Von</a>
+  <div class="search">
+    <input id="q" type="search" placeholder="Search concepts and theorems…" aria-label="Search" autocomplete="off">
+    <div id="qres" class="qres" hidden></div>
+  </div>
+  <a class="repo" href="https://github.com/examesh/von" title="Source repository">repo ↗</a>
+</header>
+<div class="shell">
+  <aside id="sidebar" class="sidebar">
+    <nav><div class='navgroup'><div class='navtitle'>Start</div><ul>
+<li><a class='navlink' href='../index.html'>Overview</a></li>
+<li><a class='navlink' href='../start.html'>Guided tour</a></li>
+<li><a class='navlink' href='../map.html'>Concept map</a></li>
+<li><a class='navlink' href='../glossary.html'>Glossary</a></li>
+</ul></div>
+<div class='navgroup'><div class='navtitle'>Concepts</div><ul>
+<li><a class='navlink' href='../concepts/set.html'>Set</a></li>
+<li><a class='navlink' href='../concepts/membership.html'>Membership</a></li>
+<li><a class='navlink' href='../concepts/subset.html'>Subset</a></li>
+<li><a class='navlink' href='../concepts/union-intersection.html'>∪, ∩, ∖</a></li>
+<li><a class='navlink' href='../concepts/finite.html'>Finite</a></li>
+<li><a class='navlink' href='../concepts/hereditarily-finite.html'>Hereditarily finite</a></li>
+<li><a class='navlink' href='../concepts/function.html'>Functions</a></li>
+<li><a class='navlink' href='../concepts/well-founded.html'>Well-founded</a></li>
+<li><a class='navlink' href='../concepts/rank.html'>Rank</a></li>
+<li><a class='navlink' href='../concepts/ordinal.html'>Ordinal</a></li>
+<li><a class='navlink' href='../concepts/transitive-set.html'>Transitive set</a></li>
+<li><a class='navlink' href='../concepts/transitive-closure.html'>Transitive closure</a></li>
+<li><a class='navlink' href='../concepts/cardinality.html'>Cardinality</a></li>
+<li><a class='navlink' href='../concepts/binary.html'>Binary and bits</a></li>
+<li><a class='navlink' href='../concepts/ackermann-code.html'>Ackermann code</a></li>
+<li><a class='navlink' href='../concepts/tower.html'>Tower and log*</a></li>
+<li><a class='navlink' href='../concepts/numeral-von-neumann.html'>von Neumann numerals</a></li>
+<li><a class='navlink' href='../concepts/numeral-zermelo.html'>Zermelo numerals</a></li>
+<li><a class='navlink' href='../concepts/chain.html'>Chain</a></li>
+<li><a class='navlink' href='../concepts/graph.html'>Graph</a></li>
+<li><a class='navlink' href='../concepts/digraph.html'>Digraph and height</a></li>
+<li><a class='navlink' href='../concepts/membership-graph.html'>Membership graph</a></li>
+<li><a class='navlink' href='../concepts/path.html'>Path</a></li>
+<li><a class='navlink' href='../concepts/tree.html'>Tree</a></li>
+<li><a class='navlink' href='../concepts/clique.html'>Clique</a></li>
+<li><a class='navlink' href='../concepts/bipartite-graph.html'>Bipartite graph</a></li>
+<li><a class='navlink' href='../concepts/width.html'>Width</a></li>
+<li><a class='navlink' href='../concepts/level-profile.html'>Level profile</a></li>
+<li><a class='navlink' href='../concepts/walk.html'>Walk</a></li>
+<li><a class='navlink' href='../concepts/mostowski.html'>Mostowski collapse</a></li>
+<li><a class='navlink' href='../concepts/matrix.html'>Matrix</a></li>
+<li><a class='navlink' href='../concepts/nilpotent.html'>Nilpotent</a></li>
+<li><a class='navlink' href='../concepts/charpoly.html'>Characteristic polynomial</a></li>
+<li><a class='navlink' href='../concepts/matrix-rank.html'>Matrix rank</a></li>
+<li><a class='navlink' href='../concepts/minor.html'>Minors and cost</a></li>
+<li><a class='navlink' href='../concepts/double-counting.html'>Double counting</a></li>
+</ul></div>
+<div class='navgroup'><div class='navtitle'>Theorems</div>
+<div class='navsub'>Sets</div><ul>
+<li><a class='navlink' href='../theorems/relComp_invertible_iff_bijective.html'>Isomorphism ⟺ bijection</a></li>
+<li><a class='navlink' href='../theorems/memChain_iff.html'>Rank = longest chain</a></li>
+</ul>
+<div class='navsub'>Codes</div><ul>
+<li><a class='navlink' href='../theorems/enc_injective.html'>Code is injective</a></li>
+<li><a class='navlink' href='../theorems/subset_iff_land_eq.html'>⊆ is a bit test</a></li>
+<li><a class='navlink' href='../theorems/enc_union.html'>∪ is +</a></li>
+<li><a class='navlink' href='../theorems/EncTower_rank_tight.html'>Rank = log*</a></li>
+<li><a class='navlink' href='../theorems/enc_reflects_iff_isOrdinal.html'>Order reflection</a></li>
+</ul>
+<div class='navsub'>Graphs</div><ul>
+<li><a class='navlink' href='../theorems/edgeCount_squeeze.html'>The squeeze</a></li>
+<li><a class='navlink' href='../theorems/edgeCount_eq_iff_exists_chain.html'>Floor ⟺ Zermelo</a></li>
+<li><a class='navlink' href='../theorems/edgeCount_eq_choose_iff.html'>Ceiling ⟺ numerals</a></li>
+<li><a class='navlink' href='../theorems/edgeCount_mono.html'>E is monotone</a></li>
+<li><a class='navlink active' href='../theorems/build_mem_iff_of_path.html'>Hamiltonian ⟹ set graph</a></li>
+<li><a class='navlink' href='../theorems/height_eq_rank.html'>height = rank</a></li>
+<li><a class='navlink' href='../theorems/mem_collapse.html'>Collapse ⟹ membership</a></li>
+</ul>
+<div class='navsub'>Matrices</div><ul>
+<li><a class='navlink' href='../theorems/code_kids.html'>Tree from a number</a></li>
+<li><a class='navlink' href='../theorems/exists_minor_realisation.html'>Every pattern realisable</a></li>
+<li><a class='navlink' href='../theorems/det_eq_zero_of_acyclic.html'>Acyclic ⟹ det 0</a></li>
+<li><a class='navlink' href='../theorems/pow_adjMatrix_eq_walkCount.html'>Powers count walks</a></li>
+<li><a class='navlink' href='../theorems/memMatrixTC_nilpotency_index.html'>Nilpotency = rank + 1</a></li>
+<li><a class='navlink' href='../theorems/charpoly_eq_of_iso.html'>charpoly is functorial</a></li>
+<li><a class='navlink' href='../theorems/rank_memMatrixTC_le.html'>rank ≤ width − 1</a></li>
+<li><a class='navlink' href='../theorems/chain_le_rank.html'>Chain ⟹ rank</a></li>
+<li><a class='navlink' href='../theorems/card_level_le_finrank_ker.html'>Nullity ≥ |level|</a></li>
+<li><a class='navlink' href='../theorems/exists_minor_realisation_cost.html'>Cost of a pattern</a></li>
+</ul>
+<div class='navsub'>Ordinals</div><ul>
+<li><a class='navlink' href='../theorems/transitive_vertices_iff_vNum.html'>Every vertex transitive</a></li>
+<li><a class='navlink' href='../theorems/vNum_union.html'>∪ on numerals</a></li>
+<li><a class='navlink' href='../theorems/chain_union_not_chain.html'>No operation on chain</a></li>
+</ul>
+<div class='navsub'>Counting</div><ul>
+<li><a class='navlink' href='../theorems/card_hfRankLt.html'>Counting a level</a></li>
+<li><a class='navlink' href='../theorems/card_incomparable_eq.html'>Gap = incomparable</a></li>
+<li><a class='navlink' href='../theorems/even_card_crossNonEdges.html'>Defect is even</a></li>
+<li><a class='navlink' href='../theorems/sum_leftDeg_eq_sum_rightDeg.html'>Degrees balance</a></li>
+<li><a class='navlink' href='../theorems/card_elems_funs.html'>|T^S| = |T|^|S|</a></li>
+</ul>
+</div>
+<div class='navgroup'><div class='navtitle'>Reference</div><ul>
+<li><a class='navlink' href='../all-theorems.html'>All declarations</a></li>
+</ul></div></nav>
+    <div class="navfoot">Every statement on this site is copied from <code>Documentation/theorem-index.tsv</code>; every proof is in <code>Von/</code>.</div>
+  </aside>
+  <main id="main" class="main">
+    <nav class='crumbs'><a href='../index.html'>Overview</a><span class='sep'>/</span><a href='../map.html?theme=graphs'>Graphs</a><span class='sep'>/</span><span>Along a path, adjacency becomes membership</span></nav>
+    <p class='kicker'>Theorem · a published construction, formalised</p>
+    <div class='dechead'><h1>Along a path, adjacency becomes membership</h1><div class='declname'><code>Von.build_mem_iff_of_path</code> <a class='src' href="../../Von/SetTheory/BuildFromRelation.lean#L110">Von/SetTheory/BuildFromRelation.lean:110</a></div></div>
+<p class='lede'>Given any relation on <code>ℕ</code> that steps along a path, the family <code>build adj i = { build adj k : k &lt; i, adj k i }</code> has membership exactly equal to the adjacency relation.</p>
+<section class='statement'><h2>The statement, as Lean has it</h2>
+<pre class='lean statement'><code>public theorem build_mem_iff_of_path (adj : ℕ → ℕ → Bool) (hpath : ∀ i : ℕ, adj i (i + 1) = true) (i k : ℕ) : build adj k ∈ build adj i ↔ k &lt; i ∧ adj k i = true := by</code></pre>
+<div class='prose read'><p><code>adj : ℕ → ℕ → Bool</code> and <code>hpath : ∀ i, adj i (i+1) = true</code>. The conclusion is an iff between membership in the constructed family and the relation, with <code>k &lt; i</code> on the right — note that the order condition is not an extra hypothesis but part of the definition of <code>build</code>.</p></div>
+</section>
+<figure class='viz' data-viz='proofviz' data-args="{&quot;nodes&quot;: [{&quot;id&quot;: &quot;0&quot;, &quot;label&quot;: &quot;build 0&quot;, &quot;rank&quot;: 0}, {&quot;id&quot;: &quot;1&quot;, &quot;label&quot;: &quot;build 1&quot;, &quot;rank&quot;: 1}, {&quot;id&quot;: &quot;2&quot;, &quot;label&quot;: &quot;build 2&quot;, &quot;rank&quot;: 2}, {&quot;id&quot;: &quot;3&quot;, &quot;label&quot;: &quot;build 3&quot;, &quot;rank&quot;: 3}], &quot;edges&quot;: [[&quot;0&quot;, &quot;1&quot;], [&quot;1&quot;, &quot;2&quot;], [&quot;2&quot;, &quot;3&quot;]], &quot;steps&quot;: [{&quot;hl&quot;: [&quot;0&quot;], &quot;cap&quot;: &quot;build 0 = ∅ — nothing precedes index 0, so it has no members.&quot;}, {&quot;hl&quot;: [&quot;1&quot;, &quot;0&quot;], &quot;cap&quot;: &quot;build 1 = {build 0} — 0 is adjacent to 1 and earlier.&quot;}, {&quot;hl&quot;: [&quot;2&quot;, &quot;1&quot;], &quot;cap&quot;: &quot;build 2 = {build 1} — and so on: each set collects the earlier adjacent indices.&quot;}, {&quot;hl&quot;: [&quot;3&quot;, &quot;2&quot;], &quot;cap&quot;: &quot;The path is exactly the membership chain, which is why the picture is a line.&quot;}], &quot;caption&quot;: &quot;The construction: a set per index, containing the earlier adjacent indices&#x27; sets. Along a path, membership reproduces adjacency.&quot;}"><div class='viz-canvas' aria-live='polite'></div><figcaption class='viz-cap'>The construction: a set per index, containing the earlier adjacent indices' sets. Along a path, membership reproduces adjacency.</figcaption></figure>
+<div class='prose '><p>This is the library's first <em>import</em> rather than a rediscovery: a theorem from the sets-and-graphs literature (Omodeo–Policriti–Tomescu, <em>On Sets and Graphs</em>, chapter 4: <em>every graph with a Hamiltonian path is a set graph</em>), formalised in Lean.</p><p>The construction is one line, and it is worth reading as a definition rather than a formula:</p><div class='formula'>build adj i = { build adj k : k &lt; i and adj k i }</div><p>“The set at index <code>i</code> is the set of sets at earlier indices adjacent to <code>i</code>.” The theorem says that along a path, adjacency in the original relation is exactly membership in the constructed family:</p><div class='formula'>Von.build_mem_iff_of_path :  (∀ i, adj i (i+1)) → (build k ∈ build i ↔ k &lt; i ∧ adj k i)</div><p>The path hypothesis is used for <strong>injectivity</strong> (<code>Von.build_injective</code>), not for the membership characterisation: consecutive adjacency puts <code>build i</code> inside <code>build (i+1)</code>, which separates the values. Without it the construction still realises the relation, but different indices may collapse to the same set.</p></div>
+<section class='walkthrough'><h2>Visual walkthrough of the proof</h2>
+<ol class='stepper' data-stepper>
+<li class='step'><div class='stepnum'>1</div><div class='stepbody'><h3>Membership unfolds to the definition</h3><div class='prose '><p><code>build adj i</code> is a material set built from a finset of earlier sets, so <code>build k ∈ build i</code> unfolds to: there is <code>j</code> with <code>j &lt; i</code> and <code>adj j i</code> and <code>build j = build k</code>. The characterisation <code>Von.build_mem_iff</code> handles this without injectivity, allowing for the possibility that two indices give the same set.</p></div></div></li>
+<li class='step'><div class='stepnum'>2</div><div class='stepbody'><h3>Injectivity is what removes the collapse</h3><div class='prose '><p>Along a path the values are distinct: <code>build i ∈ build (i+1)</code>, so <code>build i</code> is a member of the next one and cannot equal a strictly earlier value — that would put <code>build (i−1)</code> inside itself at a smaller index, contradicting the strong induction hypothesis at <code>i−1</code>.</p><p>With injectivity, <code>build j = build k</code> forces <code>j = k</code>, and the characterisation becomes the clean iff.</p></div></div></li>
+<li class='step'><div class='stepnum'>3</div><div class='stepbody'><h3>The undirected graph is the symmetric closure</h3><div class='prose '><p>For the published statement one needs the <em>undirected</em> membership graph, which the library names <code>Von.memAdj</code> (<code>u ~ v ↔ u ∈ v ∨ v ∈ u</code>). The theorem is then</p><div class='formula'>Von.build_memAdj :  memAdj (build i) (build k) ↔ (k&lt;i ∧ adj k i) ∨ (i&lt;k ∧ adj i k)</div><p>i.e. the undirected picture of the constructed family is exactly the symmetric closure of the original relation. That is the content of the quoted theorem.</p></div></div></li>
+<li class='step'><div class='stepnum'>4</div><div class='stepbody'><h3>Two instantiations: both numerals at once</h3><div class='prose '><p>Feed the construction the two canonical relations on <code>ℕ</code> and it returns the two classical encodings:</p><div class='formula'>Von.build_lt     :  build (fun k i =&gt; decide (k &lt; i)) i = vNum i</div><div class='formula'>Von.build_pred   :  build (fun k i =&gt; decide (k + 1 = i)) i = chain i</div><p>So the <strong>complete relation gives the nested numerals</strong> (a clique: every earlier index is a member) and the <strong>successor relation gives the Zermelo numerals</strong> (a path). The two extremes of the edge count are two images of one construction — which is the sharpest coherence statement the library has, and a statement about the library rather than about mathematics.</p></div><figure class='viz' data-viz='proofviz' data-args="{&quot;nodes&quot;: [{&quot;id&quot;: &quot;n&quot;, &quot;label&quot;: &quot;complete relation&quot;, &quot;rank&quot;: 1}, {&quot;id&quot;: &quot;p&quot;, &quot;label&quot;: &quot;successor relation&quot;, &quot;rank&quot;: 0}, {&quot;id&quot;: &quot;v&quot;, &quot;label&quot;: &quot;vNum&quot;, &quot;rank&quot;: 2}, {&quot;id&quot;: &quot;c&quot;, &quot;label&quot;: &quot;chain&quot;, &quot;rank&quot;: 2}], &quot;edges&quot;: [[&quot;n&quot;, &quot;v&quot;], [&quot;p&quot;, &quot;c&quot;]], &quot;steps&quot;: [{&quot;hl&quot;: [&quot;n&quot;, &quot;v&quot;], &quot;cap&quot;: &quot;Every earlier index is a member ⟹ the nested numeral, a clique.&quot;}, {&quot;hl&quot;: [&quot;p&quot;, &quot;c&quot;], &quot;cap&quot;: &quot;Only the predecessor is a member ⟹ the Zermelo numeral, a path.&quot;}, {&quot;hl&quot;: [&quot;n&quot;, &quot;p&quot;, &quot;v&quot;, &quot;c&quot;], &quot;cap&quot;: &quot;One construction, two extremes. The edge-count squeeze&#x27;s endpoints are its two images.&quot;}], &quot;caption&quot;: &quot;The completeness of the relation decides the density of the picture.&quot;}"><div class='viz-canvas' aria-live='polite'></div><figcaption class='viz-cap'>The completeness of the relation decides the density of the picture.</figcaption></figure></div></li>
+</ol>
+<div class='prose idea'><p><strong>What is not claimed.</strong> The <code>SimpleGraph</code> + Hamiltonicity instantiation is not done: transporting an arbitrary graph's adjacency to a path order is bookkeeping, not mathematics, and the frontier records it as deliberately unclaimed (<code>VON-C-000124</code>). What <em>is</em> proved is the construction and its two numeral instantiations.</p><aside class='note'>This page is the library's clearest example of the intended shape of a formalisation-first contribution: take a published statement, find that its objects are already in the library, and close it in Lean without adding new mathematics.</aside></div>
+</section>
+<section class='related'><h2>The proof uses</h2><ul class='linklist'><li><code>build</code> <a class='src' href='../../Von/SetTheory/BuildFromRelation.lean#L36'>Von/SetTheory/BuildFromRelation.lean:36</a></li><li><code>build_mem_iff</code> <a class='src' href='../../Von/SetTheory/BuildFromRelation.lean#L59'>Von/SetTheory/BuildFromRelation.lean:59</a></li><li><code>build_hf</code> <a class='src' href='../../Von/SetTheory/BuildFromRelation.lean#L71'>Von/SetTheory/BuildFromRelation.lean:71</a></li><li><code>build_injective</code> <a class='src' href='../../Von/SetTheory/BuildFromRelation.lean#L85'>Von/SetTheory/BuildFromRelation.lean:85</a></li><li><code>build_memAdj</code> <a class='src' href='../../Von/SetTheory/BuildFromRelation.lean#L138'>Von/SetTheory/BuildFromRelation.lean:138</a></li><li><code>build_lt</code> <a class='src' href='../../Von/SetTheory/BuildFromRelation.lean#L155'>Von/SetTheory/BuildFromRelation.lean:155</a></li><li><code>build_pred</code> <a class='src' href='../../Von/SetTheory/BuildFromRelation.lean#L179'>Von/SetTheory/BuildFromRelation.lean:179</a></li></ul></section>
+<section class='related'><h2>Concepts in play</h2><ul class='linklist row'><li><a class='xref' href='../concepts/path.html'>Path and Hamiltonian path</a></li><li><a class='xref' href='../concepts/membership-graph.html'>The membership graph</a></li><li><a class='xref' href='../concepts/numeral-von-neumann.html'>The von Neumann numerals</a></li><li><a class='xref' href='../concepts/numeral-zermelo.html'>The Zermelo numerals</a></li></ul></section>
+<p class='paperref'>Reported in <code>VON-P-017</code> — see <a href='../../Papers/Index.md'>Papers/Index.md</a>.</p>
+    <nav class='pagerbar'><a class='pager prev' href='edgeCount_mono.html'><span>Previous</span>Adding members never removes arrows</a><a class='pager next' href='height_eq_rank.html'><span>Next</span>The picture&#x27;s height is the set&#x27;s rank</a></nav>
+  </main>
+</div>
+<script type="application/json" id="search-index">[{"t": "Binary and bitwise operations", "u": "../concepts/binary.html", "k": "concept"}, {"t": "The Ackermann code", "u": "../concepts/ackermann-code.html", "k": "concept"}, {"t": "The tower of twos, and log*", "u": "../concepts/tower.html", "k": "concept"}, {"t": "The von Neumann numerals", "u": "../concepts/numeral-von-neumann.html", "k": "concept"}, {"t": "The Zermelo numerals", "u": "../concepts/numeral-zermelo.html", "k": "concept"}, {"t": "Chain (total order)", "u": "../concepts/chain.html", "k": "concept"}, {"t": "Tree", "u": "../concepts/tree.html", "k": "concept"}, {"t": "Bipartite graph", "u": "../concepts/bipartite-graph.html", "k": "concept"}, {"t": "Graph", "u": "../concepts/graph.html", "k": "concept"}, {"t": "Directed graph, extensionality, height", "u": "../concepts/digraph.html", "k": "concept"}, {"t": "The membership graph", "u": "../concepts/membership-graph.html", "k": "concept"}, {"t": "Path and Hamiltonian path", "u": "../concepts/path.html", "k": "concept"}, {"t": "Clique and comparability", "u": "../concepts/clique.html", "k": "concept"}, {"t": "Width", "u": "../concepts/width.html", "k": "concept"}, {"t": "Level profile", "u": "../concepts/level-profile.html", "k": "concept"}, {"t": "Walk", "u": "../concepts/walk.html", "k": "concept"}, {"t": "Matrix", "u": "../concepts/matrix.html", "k": "concept"}, {"t": "Nilpotent matrix", "u": "../concepts/nilpotent.html", "k": "concept"}, {"t": "Characteristic polynomial", "u": "../concepts/charpoly.html", "k": "concept"}, {"t": "Matrix rank (and why it is not the set's rank)", "u": "../concepts/matrix-rank.html", "k": "concept"}, {"t": "Minor, determinant, and representation cost", "u": "../concepts/minor.html", "k": "concept"}, {"t": "Double counting", "u": "../concepts/double-counting.html", "k": "concept"}, {"t": "Function, injective, bijective", "u": "../concepts/function.html", "k": "concept"}, {"t": "Well-founded relation", "u": "../concepts/well-founded.html", "k": "concept"}, {"t": "Rank", "u": "../concepts/rank.html", "k": "concept"}, {"t": "Ordinal", "u": "../concepts/ordinal.html", "k": "concept"}, {"t": "Transitive set", "u": "../concepts/transitive-set.html", "k": "concept"}, {"t": "Transitive closure", "u": "../concepts/transitive-closure.html", "k": "concept"}, {"t": "Cardinality", "u": "../concepts/cardinality.html", "k": "concept"}, {"t": "Mostowski collapse", "u": "../concepts/mostowski.html", "k": "concept"}, {"t": "Set", "u": "../concepts/set.html", "k": "concept"}, {"t": "Membership and extensionality", "u": "../concepts/membership.html", "k": "concept"}, {"t": "Subset and inclusion", "u": "../concepts/subset.html", "k": "concept"}, {"t": "Union, intersection, difference", "u": "../concepts/union-intersection.html", "k": "concept"}, {"t": "Finite", "u": "../concepts/finite.html", "k": "concept"}, {"t": "Hereditarily finite set", "u": "../concepts/hereditarily-finite.html", "k": "concept"}, {"t": "No two sets share a code", "u": "../theorems/enc_injective.html", "k": "theorem"}, {"t": "Inclusion is bitwise containment", "u": "../theorems/subset_iff_land_eq.html", "k": "theorem"}, {"t": "Disjoint union is addition", "u": "../theorems/enc_union.html", "k": "theorem"}, {"t": "Rank is the iterated logarithm of the code, sharply", "u": "../theorems/EncTower_rank_tight.html", "k": "theorem"}, {"t": "Exactly T r sets below rank r", "u": "../theorems/card_hfRankLt.html", "k": "theorem"}, {"t": "Every set's picture is squeezed between two formulas", "u": "../theorems/edgeCount_squeeze.html", "k": "theorem"}, {"t": "The floor is exactly the Zermelo numerals", "u": "../theorems/edgeCount_eq_iff_exists_chain.html", "k": "theorem"}, {"t": "The ceiling is exactly the von Neumann numerals", "u": "../theorems/edgeCount_eq_choose_iff.html", "k": "theorem"}, {"t": "The gap is half the incomparable pairs", "u": "../theorems/card_incomparable_eq.html", "k": "theorem"}, {"t": "Cross-level incomparability comes in pairs", "u": "../theorems/even_card_crossNonEdges.html", "k": "theorem"}, {"t": "Adding members never removes arrows", "u": "../theorems/edgeCount_mono.html", "k": "theorem"}, {"t": "A tree is recoverable from one number", "u": "../theorems/code_kids.html", "k": "theorem"}, {"t": "Every 0/1 pattern is a membership pattern", "u": "../theorems/exists_minor_realisation.html", "k": "theorem"}, {"t": "An acyclic matrix has zero determinant", "u": "../theorems/det_eq_zero_of_acyclic.html", "k": "theorem"}, {"t": "Degrees balance: one edge, counted twice", "u": "../theorems/sum_leftDeg_eq_sum_rightDeg.html", "k": "theorem"}, {"t": "The exponential row: |T^S| = |T|^|S|", "u": "../theorems/card_elems_funs.html", "k": "theorem"}, {"t": "Invertible under composition ⟺ bijective", "u": "../theorems/relComp_invertible_iff_bijective.html", "k": "theorem"}, {"t": "Matrix powers count walks", "u": "../theorems/pow_adjMatrix_eq_walkCount.html", "k": "theorem"}, {"t": "The nilpotency index is the set's rank plus one", "u": "../theorems/memMatrixTC_nilpotency_index.html", "k": "theorem"}, {"t": "Isomorphic pictures have the same characteristic polynomial", "u": "../theorems/charpoly_eq_of_iso.html", "k": "theorem"}, {"t": "The matrix rank is at most width − 1", "u": "../theorems/rank_memMatrixTC_le.html", "k": "theorem"}, {"t": "A chain is a certificate of matrix rank", "u": "../theorems/chain_le_rank.html", "k": "theorem"}, {"t": "A repeated level forces kernel dimension", "u": "../theorems/card_level_le_finrank_ker.html", "k": "theorem"}, {"t": "Along a path, adjacency becomes membership", "u": "../theorems/build_mem_iff_of_path.html", "k": "theorem"}, {"t": "Every pattern is hosted cheaply: k ≤ cost ≤ 2k+1", "u": "../theorems/exists_minor_realisation_cost.html", "k": "theorem"}, {"t": "Rank is the length of the longest membership chain", "u": "../theorems/memChain_iff.html", "k": "theorem"}, {"t": "The picture's height is the set's rank", "u": "../theorems/height_eq_rank.html", "k": "theorem"}, {"t": "Membership in a collapse is the edge relation", "u": "../theorems/mem_collapse.html", "k": "theorem"}, {"t": "When the numeric order means inclusion", "u": "../theorems/enc_reflects_iff_isOrdinal.html", "k": "theorem"}, {"t": "Three faces of the von Neumann numerals", "u": "../theorems/transitive_vertices_iff_vNum.html", "k": "theorem"}, {"t": "Union of numerals is the larger one", "u": "../theorems/vNum_union.html", "k": "theorem"}, {"t": "The Zermelo numerals support no binary operation", "u": "../theorems/chain_union_not_chain.html", "k": "theorem"}]</script>
+<script src="../assets/diagrams.js?v=1"></script>
+<script src="../assets/site.js?v=1"></script>
+</body>
+</html>

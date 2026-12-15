@@ -1,0 +1,50 @@
+{
+  "claim (G')": "no maximiser has a LIVE small-gap omission",
+  "experiment": "von-e-209",
+  "families": 768,
+  "holds": true,
+  "live_witnesses": [],
+  "num_live": 0,
+  "profile": [
+    1,
+    1,
+    2,
+    1,
+    1
+  ],
+  "question": "is every omission of a rung-r maximiser FAR or DEAD?",
+  "rows": [
+    {
+      "LIVE": 0,
+      "dead": 0,
+      "far": 0,
+      "max": 14,
+      "num_maximisers": 1,
+      "rung": 1
+    },
+    {
+      "LIVE": 0,
+      "dead": 0,
+      "far": 1,
+      "max": 16,
+      "num_maximisers": 2,
+      "rung": 2
+    },
+    {
+      "LIVE": 0,
+      "dead": 0,
+      "far": 12,
+      "max": 9,
+      "num_maximisers": 8,
+      "rung": 3
+    },
+    {
+      "LIVE": 0,
+      "dead": 0,
+      "far": 1024,
+      "max": 2,
+      "num_maximisers": 256,
+      "rung": 4
+    }
+  ]
+}

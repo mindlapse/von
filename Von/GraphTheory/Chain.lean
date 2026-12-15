@@ -9,6 +9,8 @@ public import Von.GraphTheory.Digraph
 public import Mathlib.Data.Fintype.Card
 public import Mathlib.Order.Defs.Unbundled
 
+set_option autoImplicit false
+
 @[expose] public section
 
 /-!

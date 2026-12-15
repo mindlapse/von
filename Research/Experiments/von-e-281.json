@@ -1,0 +1,39 @@
+{
+  "experiment": "von-e-281",
+  "question": "is -000611's capstone true in esymmSub/mShape vocabulary?",
+  "claim": "k(n-k)e_k^2 - (k+1)(n-k+1)e_{k-1}e_{k+1} = sum_{a<b} (l_a-l_b)^2 * w_k(l minus {a,b})",
+  "wk_definition": "w_k(S) = sum_{i=0}^{k-1} Catalan(k-1-i) * mshape(S, i, 2(k-1-i))",
+  "weights": "lambda(x) = 2 + 3x",
+  "range": {
+    "k": [
+      2,
+      5
+    ],
+    "n": [
+      "k",
+      "k+4"
+    ]
+  },
+  "checks": 20,
+  "nonzero": 16,
+  "failures": 0,
+  "zero_rule": "e_{k+1} = 0 at n = k, so both sides vanish only there; a zero at n > k is counted as a failure",
+  "failure_samples": [],
+  "boundary_n_eq_k_plus_2": {
+    "checks": 4,
+    "nonzero": 4,
+    "surviving_wk_terms": {
+      "k=2": 2,
+      "k=3": 2,
+      "k=4": 2,
+      "k=5": 2
+    },
+    "note": "at n = k+2 the complement has k elements, so only the i with 2(k-1-i) <= k survive"
+  },
+  "extremal_witness": {
+    "k": 5,
+    "n": 9,
+    "lhs": 2508484539851640
+  },
+  "verdict": "PASS"
+}

@@ -4,6 +4,8 @@ public import Mathlib.Tactic
 public import Von.SetTheory.RankTower
 public import Von.SetTheory.ZFFinite
 
+set_option autoImplicit false
+
 /-!
 # The root-free transitive closure is a closure operator without exceptions
 

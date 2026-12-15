@@ -2,6 +2,10 @@ module
 
 public import Mathlib
 
+
+universe u
+set_option autoImplicit false
+
 /-!
 # Rebuilding a pre-set tree: replacing a subterm by one insertion
 

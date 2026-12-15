@@ -1,0 +1,2056 @@
+{
+  "script": "attempt-manifest",
+  "files": 207,
+  "fully_promoted_deletable": 46,
+  "with_unpromoted_declarations": 10,
+  "no_declarations": 151,
+  "with_sorry": 4,
+  "with_auto_implicit_off": 0,
+  "deletable_bytes": 110210,
+  "pending_files": [
+    {
+      "file": "Research/Counterexamples/Examples.lean",
+      "unpromoted": [
+        "cyc",
+        "cyc_irrefl",
+        "cyc_not_isTrans",
+        "cyc_pow_three_ne_zero",
+        "top2",
+        "top2_isTrans",
+        "top2_not_irrefl",
+        "top2_pow_two_ne_zero"
+      ],
+      "has_sorry": false
+    },
+    {
+      "file": "Research/Experiments/Ackermann.lean",
+      "unpromoted": [
+        "dec",
+        "dec_eq_equiv_bitIndices",
+        "dec_image_range_eight",
+        "dec_injOn_range",
+        "dec_vn_card",
+        "dec_vn_chain",
+        "enc_bitIndices",
+        "mem_dec"
+      ],
+      "has_sorry": false
+    },
+    {
+      "file": "Research/Experiments/EnumerateMain.lean",
+      "unpromoted": [
+        "disagreements",
+        "main",
+        "memCode",
+        "renderCode",
+        "subsetCode",
+        "transitiveCode",
+        "vonE002",
+        "vonE003"
+      ],
+      "has_sorry": false
+    },
+    {
+      "file": "Research/ProofAttempts/CharpolyX.lean",
+      "unpromoted": [
+        "charpoly_memMatrixTC_eq_X_pow"
+      ],
+      "has_sorry": false
+    },
+    {
+      "file": "Research/ProofAttempts/Dag.lean",
+      "unpromoted": [
+        "Dag",
+        "reach",
+        "reach_mono",
+        "reach_subset_range",
+        "reach_succ",
+        "self_mem_reach"
+      ],
+      "has_sorry": false
+    },
+    {
+      "file": "Research/ProofAttempts/DagInterval.lean",
+      "unpromoted": [
+        "Dag",
+        "Dag.reach_refl",
+        "Dag.reach_step",
+        "Dag.step",
+        "dag_height_attained",
+        "dag_heights_ordConnected"
+      ],
+      "has_sorry": false
+    },
+    {
+      "file": "Research/ProofAttempts/InvolutionGap.lean",
+      "unpromoted": [
+        "card_symm_of_neg"
+      ],
+      "has_sorry": false
+    },
+    {
+      "file": "Research/ProofAttempts/NotExtensional.lean",
+      "unpromoted": [
+        "bTwin",
+        "bTwin_equiv_uTwin",
+        "uTwin",
+        "uTwin_ne_bTwin"
+      ],
+      "has_sorry": false
+    },
+    {
+      "file": "Research/ProofAttempts/NotExtensional2.lean",
+      "unpromoted": [
+        "bTwin",
+        "bTwin_equiv_uTwin",
+        "bTwin_not_equiv_e0",
+        "e0",
+        "e0_ne_bTwin",
+        "rebuild_e0",
+        "rebuild_not_extensional",
+        "uTwin"
+      ],
+      "has_sorry": false
+    },
+    {
+      "file": "Research/ProofAttempts/TowerMemberBound.lean",
+      "unpromoted": [
+        "card_mem_le_EncTower"
+      ],
+      "has_sorry": false
+    }
+  ],
+  "rows": [
+    {
+      "file": "Research/Counterexamples/Examples.lean",
+      "declarations": 8,
+      "promoted": 0,
+      "unpromoted": [
+        "cyc",
+        "cyc_irrefl",
+        "cyc_not_isTrans",
+        "cyc_pow_three_ne_zero",
+        "top2",
+        "top2_isTrans",
+        "top2_not_irrefl",
+        "top2_pow_two_ne_zero"
+      ],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/Experiments/Ackermann.lean",
+      "declarations": 15,
+      "promoted": 1,
+      "unpromoted": [
+        "dec",
+        "dec_eq_equiv_bitIndices",
+        "dec_image_range_eight",
+        "dec_injOn_range",
+        "dec_vn_card",
+        "dec_vn_chain",
+        "enc_bitIndices",
+        "mem_dec",
+        "vn",
+        "vn_pos",
+        "vn_strictMono",
+        "vn_succ",
+        "vn_values",
+        "vn_zero"
+      ],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/Experiments/EnumerateMain.lean",
+      "declarations": 8,
+      "promoted": 0,
+      "unpromoted": [
+        "disagreements",
+        "main",
+        "memCode",
+        "renderCode",
+        "subsetCode",
+        "transitiveCode",
+        "vonE002",
+        "vonE003"
+      ],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ApplyGen.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/Aut.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/BuildNumerals.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/BuildProbe.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/Cancel.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/CardSplit.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/Chain.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": true,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/Chain2.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/Chain3.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/Chain4.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/ChainBroken.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ChainClosedForm.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ChainCondition.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ChainConverse.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ChainCost.lean",
+      "declarations": 5,
+      "promoted": 5,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/ChainFinal.lean",
+      "declarations": 4,
+      "promoted": 4,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/ChainHeight.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": true,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ChainHeight2.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ChainHelpers.lean",
+      "declarations": 4,
+      "promoted": 4,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/ChainOrdinals.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ChainSpectrum.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/ChainTransitive.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ChainVNum.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/CharpolyX.lean",
+      "declarations": 1,
+      "promoted": 0,
+      "unpromoted": [
+        "charpoly_memMatrixTC_eq_X_pow"
+      ],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/Checks.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ChooseBound.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ChooseForm.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ClosureOp.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/CodeGraph.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/Comparable.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ComparablePairs.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/Converse.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/Converse2.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/Corollaries370.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/CostCeiling.lean",
+      "declarations": 9,
+      "promoted": 9,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/CountingAssembly.lean",
+      "declarations": 3,
+      "promoted": 3,
+      "unpromoted": [],
+      "has_sorry": true,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/CountingFinal.lean",
+      "declarations": 2,
+      "promoted": 2,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/CrossEdge.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/CrossNonEdges.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/Dag.lean",
+      "declarations": 6,
+      "promoted": 0,
+      "unpromoted": [
+        "Dag",
+        "reach",
+        "reach_mono",
+        "reach_subset_range",
+        "reach_succ",
+        "self_mem_reach"
+      ],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/DagInterval.lean",
+      "declarations": 7,
+      "promoted": 1,
+      "unpromoted": [
+        "Dag",
+        "Dag.reach_refl",
+        "Dag.reach_step",
+        "Dag.step",
+        "dag_height_attained",
+        "dag_heights_ordConnected"
+      ],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/DecidableProbe.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/DetAcyclic.lean",
+      "declarations": 2,
+      "promoted": 2,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/DetThreeZeroDiag.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/DivisorLemma.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/Domination.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/EdgeCount.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/EdgeCountMono.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/EdgeCountUpper.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/EdgeCountZero.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/EdgeIff.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/EdgeLower.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/EdgeSharp.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/EncReflects.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/EvenCard.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/EvenCross.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ExistsMemberRank.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ExpRow.lean",
+      "declarations": 10,
+      "promoted": 10,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/FixedPoints.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/Functorial.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/GaloisClosure.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/HereditaryExtremal.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/IdGraph.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/InclusionArrow.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/InitialSegment.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/IntKernelWitness.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/IntRatKernel.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/IntRatKernel2.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/IntRatKernel3.lean",
+      "declarations": 3,
+      "promoted": 3,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/InvolutionGap.lean",
+      "declarations": 1,
+      "promoted": 0,
+      "unpromoted": [
+        "card_symm_of_neg"
+      ],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/Iso.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/KernelNontrivial.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/KernelOneDim.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/KernelTruncation.lean",
+      "declarations": 2,
+      "promoted": 2,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/KernelWeights.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/LevelBound.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/LevelEq.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/LevelLeOne.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/LevelReduction.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/LevelSizes.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ListsBridge.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/MapMulVec.lean",
+      "declarations": 2,
+      "promoted": 2,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/MatrixEdgeCount.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/MatrixRankBound.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/MatrixReindex.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/MemAdj.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/MinorRealisation.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/MinpolyMembership.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/MinpolyNilpotent.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/NotExtensional.lean",
+      "declarations": 4,
+      "promoted": 0,
+      "unpromoted": [
+        "bTwin",
+        "bTwin_equiv_uTwin",
+        "uTwin",
+        "uTwin_ne_bTwin"
+      ],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/NotExtensional2.lean",
+      "declarations": 12,
+      "promoted": 3,
+      "unpromoted": [
+        "bTwin",
+        "bTwin_equiv_uTwin",
+        "bTwin_not_equiv_e0",
+        "e0",
+        "e0_ne_bTwin",
+        "rebuild_e0",
+        "rebuild_not_extensional",
+        "uTwin",
+        "uTwin_ne_bTwin"
+      ],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/NullityTrunc.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/NumeralLattice.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/OrdinalChar.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/OrdinalSegment.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/PairCount.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/PeakLaw.lean",
+      "declarations": 3,
+      "promoted": 3,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/Probe3.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/Probe5.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/Probe6.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/Probe7.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ProfileEnds.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ProjectionLemma.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/PureBridge.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/RankAttained.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/RankAttainment.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/RankCard.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/RankChain.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/RankHeight.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/RankLeOne.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/RankNonVacuous.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/RankOrdinal.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/RankSandwich.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/RankSharpness.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/RankThree.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/RankTwo.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/RankUnique.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/RebuildPSet.lean",
+      "declarations": 3,
+      "promoted": 3,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/ReflectChain.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/RelComp.lean",
+      "declarations": 5,
+      "promoted": 5,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/RootFree.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/RootWeight.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/SharpBound2.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/SharpInclusion.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/SharpWidth.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/SingletonLevel.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/SpanningBound.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/Spectral.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/StrictSpanning.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/SupportLevel.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/SupportRankZero.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/TcSingleton.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ThreePow.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/TowerConverse.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/TowerExtremal.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/TowerMemberBound.lean",
+      "declarations": 1,
+      "promoted": 0,
+      "unpromoted": [
+        "card_mem_le_EncTower"
+      ],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/TowerRank.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/TowerUpper.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/Transfer.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/TransitiveSpectrum.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/TransitiveVertices.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/TransitiveWidth.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/TransitiveWidth2.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/TransposeIdentity.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/TruncationFinrank.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/TruncationIdentity.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/TwoIntervals.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/TwoRow.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/Unimodal.lean",
+      "declarations": 6,
+      "promoted": 6,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/UpperCharacterisation.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/VNumEdge.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/VNumInj.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/VNumMem.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/VNumOrdinal.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/VNumRank.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/VacuousRows.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/VanishAbove.lean",
+      "declarations": 5,
+      "promoted": 5,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/VertexTransitive.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/VonNeumann.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/VonNeumann2.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/WalkIVT.lean",
+      "declarations": 1,
+      "promoted": 1,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": true
+    },
+    {
+      "file": "Research/ProofAttempts/WidthBound.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/WidthCriterion.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/WidthFloor.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/WidthForcesRank.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/ZermeloContrast.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probe.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": true,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probe10.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probe2.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probe3.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probe4.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probe5.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probe6.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probe7.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probe8.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probe9.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeAtt.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeBits.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeCode.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeEquiv.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeFib.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeFinset.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeIVT.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeIVT2.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeLevel.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeLfh.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeLfh2.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeNames.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeOC.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probePSet.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probePerm.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probePerm2.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeRank.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeRank2.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeRebuild.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeRebuild2.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeRebuild3.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeRec.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeSum.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeSup.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeSupMax.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeWB.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeWB2.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    },
+    {
+      "file": "Research/ProofAttempts/probeWB3.lean",
+      "declarations": 0,
+      "promoted": 0,
+      "unpromoted": [],
+      "has_sorry": false,
+      "auto_implicit_off": false,
+      "deletable": false
+    }
+  ]
+}

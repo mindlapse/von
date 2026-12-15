@@ -2,6 +2,8 @@ module
 
 public import Von.SetTheory.EncInclusion
 
+set_option autoImplicit false
+
 /-!
 # The numerals carry a lattice copy of `ℕ`
 

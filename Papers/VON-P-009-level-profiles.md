@@ -57,6 +57,18 @@ The three together give `a_0 = a_1 = a_r = 1` for every set. The third is the lo
 `tc S` is reachable through a member, hence has strictly smaller rank — it is three lines from
 `Von.rank_lt_of_mem_tc_of_ne` (`VON-C-000073`).
 
+**The profile is computed in the code layer, and that is now a theorem, not a convention.** `VON-P-017`/`VON-P-018` work with an
+interned *code* `enc x hx : ℕ` whose children are the codes of the members, and count levels by the code's height `H`. The two counts
+agree:
+
+    Von.profile_enc : profile (enc x hx) h = #{v ∈ tc x : rank v = (h : Ordinal)}
+
+(`VON-C-000383`), which rests on the level↔rank connector `Von.height_enc_of_rank : rank x = (r : Ordinal) → H (enc x) = r`
+(`VON-C-000381`). So the object of this paper is computable from a single number, and the fibre theorems of `VON-P-018` — `|chainLevel n|`,
+the binomial edge count, the profile bound and its floor — are theorems about *this* profile, indexed by `a_0, …, a_r`. Nothing in §3–§6
+needed the bridge, because those results are stated set-theoretically already; the bridge matters for computing them, and for the
+quantitative continuation in `VON-P-018` §8–§9, which states its results in the code layer first.
+
 **Mathlib has neither `rank_eq_zero` nor `rank_eq_one`**; both are new here. `rank_eq_one_iff` cost a probe: the natural
 lemma `lt_one_iff` is not exported for ordinals and the `Order.lt_succ_iff` route does not unify (its instance needs
 `NoMaxOrder`), while `simp` reduces `a < 1` to `a = 0` unaided. Two guessed lemma names before the tactic that was

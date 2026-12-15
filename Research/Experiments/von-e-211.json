@@ -1,0 +1,96 @@
+{
+ "experiment": "von-e-211",
+ "question": "is the rung-r deficit of a graded family linear in its omissions?",
+ "claim tested": "the deficit is linear: D = P, i.e. omissions contribute independently",
+ "profile": [
+  1,
+  1,
+  2,
+  1,
+  1
+ ],
+ "families": 768,
+ "model_check_failures": 0,
+ "maximisers_with_live_chain": 0,
+ "L_iff_Q_zero": {
+  "agreements": 3072,
+  "cases": 3072
+ },
+ "rows": [
+  {
+   "rung": 1,
+   "families": 768,
+   "deficit_zero": 1,
+   "deficit_sum": 3584,
+   "deficit_max": 9,
+   "linear_holds": 768,
+   "linear_fails": 0
+  },
+  {
+   "rung": 2,
+   "families": 768,
+   "deficit_zero": 2,
+   "deficit_sum": 5504,
+   "deficit_max": 12,
+   "linear_holds": 336,
+   "linear_fails": 432
+  },
+  {
+   "rung": 3,
+   "families": 768,
+   "deficit_zero": 8,
+   "deficit_sum": 3200,
+   "deficit_max": 7,
+   "linear_holds": 512,
+   "linear_fails": 256
+  },
+  {
+   "rung": 4,
+   "families": 768,
+   "deficit_zero": 256,
+   "deficit_sum": 512,
+   "deficit_max": 1,
+   "linear_holds": 768,
+   "linear_fails": 0
+  }
+ ],
+ "first_counterexample_to_linearity": {
+  "rung": 2,
+  "D": 12,
+  "P": 15,
+  "Q": 3,
+  "family": {
+   "(0, 0)": [],
+   "(1, 0)": [
+    [
+     0,
+     0
+    ]
+   ],
+   "(2, 0)": [
+    [
+     1,
+     0
+    ]
+   ],
+   "(2, 1)": [
+    [
+     1,
+     0
+    ]
+   ],
+   "(3, 0)": [
+    [
+     2,
+     0
+    ]
+   ],
+   "(4, 0)": [
+    [
+     3,
+     0
+    ]
+   ]
+  }
+ }
+}

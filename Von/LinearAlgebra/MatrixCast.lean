@@ -3,6 +3,8 @@ module
 public import Mathlib.Data.Matrix.Basic
 public import Mathlib.Algebra.Field.Rat
 
+set_option autoImplicit false
+
 /-!
 # Casting commutes with matrix-vector multiplication
 

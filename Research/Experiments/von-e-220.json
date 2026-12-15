@@ -1,0 +1,45 @@
+{
+  "bottom_layer_share": {
+    "max": 1.0,
+    "mean": 0.299608,
+    "min": 0.0
+  },
+  "dominant_layer_by_rung": {
+    "1": {
+      "0": 997
+    },
+    "2": {
+      "0": 4,
+      "1": 993
+    },
+    "3": {
+      "2": 993
+    },
+    "4": {
+      "3": 985
+    }
+  },
+  "experiment": "von-e-220",
+  "identity_checks": 3972,
+  "identity_failures_sample": [],
+  "identity_failures_total": 0,
+  "lower_over_upper_scale": {
+    "max": 0.9375,
+    "mean": 0.179177,
+    "min": 0.0
+  },
+  "max_height_within_bound": 4,
+  "n_max": 1000,
+  "question": "which layer of deficit n v = sum_{k<n} chainSum (omittedWeight k) (n-1-k) v carries the deficit?",
+  "r_max": 6,
+  "top_layer_share": {
+    "max": 1.0,
+    "mean": 0.87965,
+    "min": 0.0
+  },
+  "verdict": {
+    "bottom_layer_dominates": false,
+    "identity_holds": true,
+    "note": "the identity is a theorem (VON-C-000451); Q1 only checks this implementation. Q2-Q4 are the empirical content."
+  }
+}

@@ -1,0 +1,535 @@
+{
+  "families": [
+    {
+      "family": "ladder",
+      "weights_head": [
+        1,
+        1,
+        2,
+        12,
+        65520
+      ],
+      "usable_length": 4,
+      "xstar": [
+        [
+          "3",
+          "1"
+        ],
+        [
+          "38",
+          "9"
+        ]
+      ],
+      "xstar_float": [
+        3.0,
+        4.222222
+      ],
+      "xstar_nondecreasing": true,
+      "sigma_sign": [
+        1,
+        1
+      ],
+      "criterion_holds": [
+        true,
+        true
+      ],
+      "criterion_holds_all": true,
+      "recurrence_agrees_with_definition": true,
+      "xstar_last_float": 4.222222
+    },
+    {
+      "family": "geometric",
+      "weights_head": [
+        1,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "usable_length": 12,
+      "xstar": [
+        [
+          "3",
+          "1"
+        ],
+        [
+          "14",
+          "1"
+        ],
+        [
+          "-20",
+          "1"
+        ],
+        [
+          "-248",
+          "27"
+        ],
+        [
+          "-1008",
+          "139"
+        ],
+        [
+          "-4064",
+          "619"
+        ],
+        [
+          "-16320",
+          "2603"
+        ],
+        [
+          "-65408",
+          "10667"
+        ],
+        [
+          "-87296",
+          "14393"
+        ],
+        [
+          "-1048064",
+          "173739"
+        ]
+      ],
+      "xstar_float": [
+        3.0,
+        14.0,
+        -20.0,
+        -9.185185,
+        -7.251799,
+        -6.565428,
+        -6.269689,
+        -6.131808,
+        -6.065171,
+        -6.032405
+      ],
+      "xstar_nondecreasing": false,
+      "sigma_sign": [
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "criterion_holds": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "criterion_holds_all": false,
+      "recurrence_agrees_with_definition": true,
+      "xstar_last_float": -6.032405
+    },
+    {
+      "family": "gap_t_0.01",
+      "weights_head": [
+        1,
+        1,
+        3,
+        6,
+        12,
+        24,
+        48,
+        96
+      ],
+      "usable_length": 12,
+      "xstar": [
+        [
+          "2",
+          "1"
+        ],
+        [
+          "27",
+          "8"
+        ],
+        [
+          "114",
+          "23"
+        ],
+        [
+          "468",
+          "73"
+        ],
+        [
+          "1896",
+          "253"
+        ],
+        [
+          "2544",
+          "311"
+        ],
+        [
+          "492528",
+          "57479"
+        ],
+        [
+          "47849328",
+          "5452331"
+        ],
+        [
+          "3112602608",
+          "350414071"
+        ],
+        [
+          "305151874624",
+          "34146041295"
+        ]
+      ],
+      "xstar_float": [
+        2.0,
+        3.375,
+        4.956522,
+        6.410959,
+        7.494071,
+        8.180064,
+        8.568834,
+        8.77594,
+        8.882642,
+        8.936669
+      ],
+      "xstar_nondecreasing": true,
+      "sigma_sign": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "criterion_holds": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "criterion_holds_all": true,
+      "recurrence_agrees_with_definition": true,
+      "xstar_last_float": 8.936669
+    },
+    {
+      "family": "gap_t_0.05",
+      "weights_head": [
+        1,
+        1,
+        3,
+        6,
+        12,
+        25,
+        51,
+        104
+      ],
+      "usable_length": 12,
+      "xstar": [
+        [
+          "2",
+          "1"
+        ],
+        [
+          "27",
+          "8"
+        ],
+        [
+          "114",
+          "23"
+        ],
+        [
+          "2922",
+          "461"
+        ],
+        [
+          "50274",
+          "6863"
+        ],
+        [
+          "2629548",
+          "331739"
+        ],
+        [
+          "282157236",
+          "34181299"
+        ],
+        [
+          "20625854628",
+          "2448208621"
+        ],
+        [
+          "9267223159572",
+          "1088932743515"
+        ],
+        [
+          "17066538396348852",
+          "1995457957651543"
+        ]
+      ],
+      "xstar_float": [
+        2.0,
+        3.375,
+        4.956522,
+        6.338395,
+        7.325368,
+        7.926557,
+        8.254725,
+        8.424876,
+        8.510372,
+        8.552693
+      ],
+      "xstar_nondecreasing": true,
+      "sigma_sign": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "criterion_holds": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "criterion_holds_all": true,
+      "recurrence_agrees_with_definition": true,
+      "xstar_last_float": 8.552693
+    },
+    {
+      "family": "gap_t_0.2",
+      "weights_head": [
+        1,
+        1,
+        3,
+        6,
+        14,
+        30,
+        66,
+        146
+      ],
+      "usable_length": 12,
+      "xstar": [
+        [
+          "2",
+          "1"
+        ],
+        [
+          "27",
+          "8"
+        ],
+        [
+          "396",
+          "85"
+        ],
+        [
+          "2022",
+          "359"
+        ],
+        [
+          "1871",
+          "301"
+        ],
+        [
+          "274321",
+          "42075"
+        ],
+        [
+          "88225671",
+          "13231754"
+        ],
+        [
+          "62341453956",
+          "9253392653"
+        ],
+        [
+          "96854493936048",
+          "14308177336153"
+        ],
+        [
+          "12259672412518228",
+          "1807192128285139"
+        ]
+      ],
+      "xstar_float": [
+        2.0,
+        3.375,
+        4.658824,
+        5.632312,
+        6.215947,
+        6.51981,
+        6.667723,
+        6.737146,
+        6.769171,
+        6.783823
+      ],
+      "xstar_nondecreasing": true,
+      "sigma_sign": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "criterion_holds": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "criterion_holds_all": true,
+      "recurrence_agrees_with_definition": true,
+      "xstar_last_float": 6.783823
+    },
+    {
+      "family": "gap_t_1.0",
+      "weights_head": [
+        1,
+        1,
+        4,
+        12,
+        36,
+        108,
+        324,
+        972
+      ],
+      "usable_length": 12,
+      "xstar": [
+        [
+          "5",
+          "3"
+        ],
+        [
+          "64",
+          "31"
+        ],
+        [
+          "588",
+          "263"
+        ],
+        [
+          "2664",
+          "1159"
+        ],
+        [
+          "24030",
+          "10357"
+        ],
+        [
+          "432864",
+          "185981"
+        ],
+        [
+          "3896748",
+          "1672493"
+        ],
+        [
+          "8768412",
+          "3762107"
+        ],
+        [
+          "78917895",
+          "33855956"
+        ],
+        [
+          "167121792",
+          "71692843"
+        ]
+      ],
+      "xstar_float": [
+        1.666667,
+        2.064516,
+        2.235741,
+        2.298533,
+        2.32017,
+        2.327464,
+        2.329904,
+        2.330718,
+        2.33099,
+        2.331081
+      ],
+      "xstar_nondecreasing": true,
+      "sigma_sign": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "criterion_holds": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "criterion_holds_all": true,
+      "recurrence_agrees_with_definition": true,
+      "xstar_last_float": 2.331081
+    }
+  ],
+  "claims": {
+    "recurrence_agrees_everywhere": true,
+    "xstar_nondecreasing_for_gap_families": true,
+    "geometric_sigma_turns_negative": true,
+    "ladder_criterion_holds_at_every_length": true,
+    "ladder_xstar_below_five": true,
+    "gap_families_criterion_holds": true
+  },
+  "notes": [
+    "x*_m is computed twice: from its definition as -Delta/Sigma, and from the one-step recurrence x*_{m+1} = (P_m + w_m x*_m)/(w_m - x*_m). They must agree at every step; the recurrence is the form in which a proof by induction would be stated, so a disagreement would mean the induction has the wrong shape.",
+    "A negative Sigma_m is absorbing: Sigma_{m+1} = Delta_m + w_m Sigma_m with Delta_m < 0 and w_m >= 0 is negative whenever Sigma_m is. That is why the geometric sequence fails at every length from five on, not just at length five.",
+    "The geometric sequence 1,1,2,4,8,16 is the least super-increasing sequence, so it is the sharpest test of the bare hypothesis; its failure is therefore the strongest available statement about that hypothesis.",
+    "Fraction(x).limit_denominator would hide a wrong denominator, so the exact numerator and denominator are recorded and the float is only a convenience."
+  ]
+}

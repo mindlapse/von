@@ -24,7 +24,7 @@ ALLOW: dict[str, str] = {
     "Von.LinearAlgebra.WalkMatrix": "a module path, not a declaration",
 }
 
-DECL = re.compile(r"^(?:public\s+|private\s+|protected\s+|noncomputable\s+|protected\s+)*"
+DECL = re.compile(r"^(?:@\[[^\]]*\]\s*)*(?:public\s+|private\s+|protected\s+|noncomputable\s+|protected\s+)*"
                   r"(?:theorem|lemma|def|abbrev|structure|inductive|instance)\s+([A-Za-z_\u03b1-\u03c9][\w.'\u03b1-\u03c9]*)")
 NS = re.compile(r"^namespace\s+(\S+)")
 # Strong claims of absence only. "attempt"/"obstacle" alone are excluded: prose legitimately reports a *proof attempt*

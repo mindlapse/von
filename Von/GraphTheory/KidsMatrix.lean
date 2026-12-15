@@ -3,6 +3,8 @@ module
 public import Von.GraphTheory.InternedTree
 public import Von.LinearAlgebra.MatrixEdgeCount
 
+set_option autoImplicit false
+
 /-!
 # The children matrix of a node family is singular
 

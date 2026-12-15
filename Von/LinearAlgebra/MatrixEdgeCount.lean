@@ -9,6 +9,8 @@ public import Von.LinearAlgebra.ZeroOneLemma
 public import Mathlib.LinearAlgebra.Matrix.Permanent
 public import Von.LinearAlgebra.MatrixCast
 
+set_option autoImplicit false
+
 /-!
 # The entry sum of the membership matrix is the edge count
 
@@ -25,6 +27,8 @@ and `Von.mem_vertexMembers` (membership in `vertexMembers`, since that definitio
 open ZFSet Classical
 open scoped BigOperators
 universe u
+
+variable {x : ZFSet.{u}}
 
 namespace Von
 
@@ -1269,6 +1273,8 @@ public theorem finrank_ker_truncMulVec_eq
 
 
 end
+
+variable (h : ZFSet.HF x) (r : ℕ)
 
 /-- **The truncation identity, in finrank form.** Under "no repeated level above `r`", the nullity of `A` plus the rank of the
 truncated multiplication map on the low part equals the dimension of that low part:

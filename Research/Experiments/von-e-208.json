@@ -1,0 +1,181 @@
+{
+  "all_hold": true,
+  "claim (G)": "yes -- if it fails, the gap law of VON-C-000399 is a chain-profile phenomenon",
+  "experiment": "von-e-208",
+  "question": "on a fibre with a repeated level, does every rung-r maximiser omit only pairs with level gap >= n-r+2?",
+  "rows": [
+    {
+      "counterexamples": 0,
+      "families": 768,
+      "holds": true,
+      "max": 14,
+      "n": 4,
+      "num_maximisers": 1,
+      "profile": [
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "rung": 1
+    },
+    {
+      "counterexamples": 0,
+      "families": 768,
+      "holds": true,
+      "max": 16,
+      "n": 4,
+      "num_maximisers": 2,
+      "profile": [
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "rung": 2
+    },
+    {
+      "counterexamples": 0,
+      "families": 768,
+      "holds": true,
+      "max": 9,
+      "n": 4,
+      "num_maximisers": 8,
+      "profile": [
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "rung": 3
+    },
+    {
+      "counterexamples": 0,
+      "families": 768,
+      "holds": true,
+      "max": 2,
+      "n": 4,
+      "num_maximisers": 256,
+      "profile": [
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      "rung": 4
+    },
+    {
+      "counterexamples": 0,
+      "families": 27648,
+      "holds": true,
+      "max": 19,
+      "n": 4,
+      "num_maximisers": 1,
+      "profile": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "rung": 1
+    },
+    {
+      "counterexamples": 0,
+      "families": 27648,
+      "holds": true,
+      "max": 25,
+      "n": 4,
+      "num_maximisers": 2,
+      "profile": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "rung": 2
+    },
+    {
+      "counterexamples": 0,
+      "families": 27648,
+      "holds": true,
+      "max": 16,
+      "n": 4,
+      "num_maximisers": 16,
+      "profile": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "rung": 3
+    },
+    {
+      "counterexamples": 0,
+      "families": 27648,
+      "holds": true,
+      "max": 4,
+      "n": 4,
+      "num_maximisers": 1024,
+      "profile": [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "rung": 4
+    },
+    {
+      "counterexamples": 0,
+      "families": 48,
+      "holds": true,
+      "max": 9,
+      "n": 3,
+      "num_maximisers": 1,
+      "profile": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "rung": 1
+    },
+    {
+      "counterexamples": 0,
+      "families": 48,
+      "holds": true,
+      "max": 7,
+      "n": 3,
+      "num_maximisers": 2,
+      "profile": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "rung": 2
+    },
+    {
+      "counterexamples": 0,
+      "families": 48,
+      "holds": true,
+      "max": 2,
+      "n": 3,
+      "num_maximisers": 16,
+      "profile": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "rung": 3
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en" data-theme="matrices">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Isomorphic pictures have the same characteristic polynomial · Von</title>
+<meta name="description" content="Theorem · invariance under relabelling">
+<link rel="stylesheet" href="../assets/style.css?v=1">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body class="theorem-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <button class="navtoggle" aria-expanded="false" aria-controls="sidebar">☰ <span>Menu</span></button>
+  <a class="brand" href="../index.html"><span class="brandmark">V</span> Von</a>
+  <div class="search">
+    <input id="q" type="search" placeholder="Search concepts and theorems…" aria-label="Search" autocomplete="off">
+    <div id="qres" class="qres" hidden></div>
+  </div>
+  <a class="repo" href="https://github.com/examesh/von" title="Source repository">repo ↗</a>
+</header>
+<div class="shell">
+  <aside id="sidebar" class="sidebar">
+    <nav><div class='navgroup'><div class='navtitle'>Start</div><ul>
+<li><a class='navlink' href='../index.html'>Overview</a></li>
+<li><a class='navlink' href='../start.html'>Guided tour</a></li>
+<li><a class='navlink' href='../map.html'>Concept map</a></li>
+<li><a class='navlink' href='../glossary.html'>Glossary</a></li>
+</ul></div>
+<div class='navgroup'><div class='navtitle'>Concepts</div><ul>
+<li><a class='navlink' href='../concepts/set.html'>Set</a></li>
+<li><a class='navlink' href='../concepts/membership.html'>Membership</a></li>
+<li><a class='navlink' href='../concepts/subset.html'>Subset</a></li>
+<li><a class='navlink' href='../concepts/union-intersection.html'>∪, ∩, ∖</a></li>
+<li><a class='navlink' href='../concepts/finite.html'>Finite</a></li>
+<li><a class='navlink' href='../concepts/hereditarily-finite.html'>Hereditarily finite</a></li>
+<li><a class='navlink' href='../concepts/function.html'>Functions</a></li>
+<li><a class='navlink' href='../concepts/well-founded.html'>Well-founded</a></li>
+<li><a class='navlink' href='../concepts/rank.html'>Rank</a></li>
+<li><a class='navlink' href='../concepts/ordinal.html'>Ordinal</a></li>
+<li><a class='navlink' href='../concepts/transitive-set.html'>Transitive set</a></li>
+<li><a class='navlink' href='../concepts/transitive-closure.html'>Transitive closure</a></li>
+<li><a class='navlink' href='../concepts/cardinality.html'>Cardinality</a></li>
+<li><a class='navlink' href='../concepts/binary.html'>Binary and bits</a></li>
+<li><a class='navlink' href='../concepts/ackermann-code.html'>Ackermann code</a></li>
+<li><a class='navlink' href='../concepts/tower.html'>Tower and log*</a></li>
+<li><a class='navlink' href='../concepts/numeral-von-neumann.html'>von Neumann numerals</a></li>
+<li><a class='navlink' href='../concepts/numeral-zermelo.html'>Zermelo numerals</a></li>
+<li><a class='navlink' href='../concepts/chain.html'>Chain</a></li>
+<li><a class='navlink' href='../concepts/graph.html'>Graph</a></li>
+<li><a class='navlink' href='../concepts/digraph.html'>Digraph and height</a></li>
+<li><a class='navlink' href='../concepts/membership-graph.html'>Membership graph</a></li>
+<li><a class='navlink' href='../concepts/path.html'>Path</a></li>
+<li><a class='navlink' href='../concepts/tree.html'>Tree</a></li>
+<li><a class='navlink' href='../concepts/clique.html'>Clique</a></li>
+<li><a class='navlink' href='../concepts/bipartite-graph.html'>Bipartite graph</a></li>
+<li><a class='navlink' href='../concepts/width.html'>Width</a></li>
+<li><a class='navlink' href='../concepts/level-profile.html'>Level profile</a></li>
+<li><a class='navlink' href='../concepts/walk.html'>Walk</a></li>
+<li><a class='navlink' href='../concepts/mostowski.html'>Mostowski collapse</a></li>
+<li><a class='navlink' href='../concepts/matrix.html'>Matrix</a></li>
+<li><a class='navlink' href='../concepts/nilpotent.html'>Nilpotent</a></li>
+<li><a class='navlink' href='../concepts/charpoly.html'>Characteristic polynomial</a></li>
+<li><a class='navlink' href='../concepts/matrix-rank.html'>Matrix rank</a></li>
+<li><a class='navlink' href='../concepts/minor.html'>Minors and cost</a></li>
+<li><a class='navlink' href='../concepts/double-counting.html'>Double counting</a></li>
+</ul></div>
+<div class='navgroup'><div class='navtitle'>Theorems</div>
+<div class='navsub'>Sets</div><ul>
+<li><a class='navlink' href='../theorems/relComp_invertible_iff_bijective.html'>Isomorphism ⟺ bijection</a></li>
+<li><a class='navlink' href='../theorems/memChain_iff.html'>Rank = longest chain</a></li>
+</ul>
+<div class='navsub'>Codes</div><ul>
+<li><a class='navlink' href='../theorems/enc_injective.html'>Code is injective</a></li>
+<li><a class='navlink' href='../theorems/subset_iff_land_eq.html'>⊆ is a bit test</a></li>
+<li><a class='navlink' href='../theorems/enc_union.html'>∪ is +</a></li>
+<li><a class='navlink' href='../theorems/EncTower_rank_tight.html'>Rank = log*</a></li>
+<li><a class='navlink' href='../theorems/enc_reflects_iff_isOrdinal.html'>Order reflection</a></li>
+</ul>
+<div class='navsub'>Graphs</div><ul>
+<li><a class='navlink' href='../theorems/edgeCount_squeeze.html'>The squeeze</a></li>
+<li><a class='navlink' href='../theorems/edgeCount_eq_iff_exists_chain.html'>Floor ⟺ Zermelo</a></li>
+<li><a class='navlink' href='../theorems/edgeCount_eq_choose_iff.html'>Ceiling ⟺ numerals</a></li>
+<li><a class='navlink' href='../theorems/edgeCount_mono.html'>E is monotone</a></li>
+<li><a class='navlink' href='../theorems/build_mem_iff_of_path.html'>Hamiltonian ⟹ set graph</a></li>
+<li><a class='navlink' href='../theorems/height_eq_rank.html'>height = rank</a></li>
+<li><a class='navlink' href='../theorems/mem_collapse.html'>Collapse ⟹ membership</a></li>
+</ul>
+<div class='navsub'>Matrices</div><ul>
+<li><a class='navlink' href='../theorems/code_kids.html'>Tree from a number</a></li>
+<li><a class='navlink' href='../theorems/exists_minor_realisation.html'>Every pattern realisable</a></li>
+<li><a class='navlink' href='../theorems/det_eq_zero_of_acyclic.html'>Acyclic ⟹ det 0</a></li>
+<li><a class='navlink' href='../theorems/pow_adjMatrix_eq_walkCount.html'>Powers count walks</a></li>
+<li><a class='navlink' href='../theorems/memMatrixTC_nilpotency_index.html'>Nilpotency = rank + 1</a></li>
+<li><a class='navlink active' href='../theorems/charpoly_eq_of_iso.html'>charpoly is functorial</a></li>
+<li><a class='navlink' href='../theorems/rank_memMatrixTC_le.html'>rank ≤ width − 1</a></li>
+<li><a class='navlink' href='../theorems/chain_le_rank.html'>Chain ⟹ rank</a></li>
+<li><a class='navlink' href='../theorems/card_level_le_finrank_ker.html'>Nullity ≥ |level|</a></li>
+<li><a class='navlink' href='../theorems/exists_minor_realisation_cost.html'>Cost of a pattern</a></li>
+</ul>
+<div class='navsub'>Ordinals</div><ul>
+<li><a class='navlink' href='../theorems/transitive_vertices_iff_vNum.html'>Every vertex transitive</a></li>
+<li><a class='navlink' href='../theorems/vNum_union.html'>∪ on numerals</a></li>
+<li><a class='navlink' href='../theorems/chain_union_not_chain.html'>No operation on chain</a></li>
+</ul>
+<div class='navsub'>Counting</div><ul>
+<li><a class='navlink' href='../theorems/card_hfRankLt.html'>Counting a level</a></li>
+<li><a class='navlink' href='../theorems/card_incomparable_eq.html'>Gap = incomparable</a></li>
+<li><a class='navlink' href='../theorems/even_card_crossNonEdges.html'>Defect is even</a></li>
+<li><a class='navlink' href='../theorems/sum_leftDeg_eq_sum_rightDeg.html'>Degrees balance</a></li>
+<li><a class='navlink' href='../theorems/card_elems_funs.html'>|T^S| = |T|^|S|</a></li>
+</ul>
+</div>
+<div class='navgroup'><div class='navtitle'>Reference</div><ul>
+<li><a class='navlink' href='../all-theorems.html'>All declarations</a></li>
+</ul></div></nav>
+    <div class="navfoot">Every statement on this site is copied from <code>Documentation/theorem-index.tsv</code>; every proof is in <code>Von/</code>.</div>
+  </aside>
+  <main id="main" class="main">
+    <nav class='crumbs'><a href='../index.html'>Overview</a><span class='sep'>/</span><a href='../map.html?theme=matrices'>Matrices</a><span class='sep'>/</span><span>Isomorphic pictures have the same characteristic polynomial</span></nav>
+    <p class='kicker'>Theorem · invariance under relabelling</p>
+    <div class='dechead'><h1>Isomorphic pictures have the same characteristic polynomial</h1><div class='declname'><code>Von.charpoly_eq_of_iso</code> <a class='src' href="../../Von/LinearAlgebra/Functorial.lean#L38">Von/LinearAlgebra/Functorial.lean:38</a></div></div>
+<p class='lede'>A bijection between two closures that preserves membership gives the same characteristic polynomial — and the same vertex count. A representation invariant cannot depend on how vertices are named.</p>
+<section class='statement'><h2>The statement, as Lean has it</h2>
+<pre class='lean statement'><code>public theorem charpoly_eq_of_iso {x y : ZFSet.{u}} (hx : ZFSet.HF x) (hy : ZFSet.HF y) (K : Type u) [Field K] (e : tcVerts x hx ≃ tcVerts y hy) (he : ∀ u v : tcVerts x hx, tcGraph x hx u v ↔ tcGraph y hy (e u) (e v)) : Matrix.charpoly (memMatrixTC y hy K) = Matrix.charpoly (memMatrixTC x hx K) := by</code></pre>
+<div class='prose read'><p>The hypotheses are two hereditarily finite sets, a bijection <code>e</code> between their closures, and a preservation condition <code>∀ u v, tcGraph x hx u v ↔ tcGraph y hy (e u) (e v)</code>. The conclusion is an equality of <code>Matrix.charpoly</code> over an arbitrary field <code>K</code>.</p></div>
+</section>
+<div class='prose '><p>Every measurement in this library is supposed to be an invariant of the <em>set</em>, not of a chosen vertex ordering or a chosen finiteness witness. The characteristic polynomial is the case where that has to be proved rather than assumed, because <code>Matrix.charpoly</code> is defined on a matrix whose index type carries an order.</p><p>The theorem says the polynomial is invariant under any membership-preserving bijection of closures. Its companion <code>Von.card_tc_eq_of_iso</code> records the trivial part (equal vertex counts) so that the functoriality block is complete.</p><p>With <code>Von.memMatrixTC_reindex</code>, the proof has a clean shape: a bijection transports the matrix to a reindexed copy, and reindexing does not change the characteristic polynomial.</p></div>
+<section class='walkthrough'><h2>Visual walkthrough of the proof</h2>
+<figure class='viz' data-viz='proofviz' data-args="{&quot;nodes&quot;: [{&quot;id&quot;: &quot;u&quot;, &quot;label&quot;: &quot;u&quot;, &quot;rank&quot;: 2}, {&quot;id&quot;: &quot;v&quot;, &quot;label&quot;: &quot;v&quot;, &quot;rank&quot;: 2}, {&quot;id&quot;: &quot;eu&quot;, &quot;label&quot;: &quot;e u&quot;, &quot;rank&quot;: 1}, {&quot;id&quot;: &quot;ev&quot;, &quot;label&quot;: &quot;e v&quot;, &quot;rank&quot;: 1}], &quot;edges&quot;: [[&quot;u&quot;, &quot;v&quot;], [&quot;eu&quot;, &quot;ev&quot;]], &quot;steps&quot;: [{&quot;hl&quot;: [&quot;u&quot;, &quot;v&quot;, &quot;eu&quot;, &quot;ev&quot;], &quot;cap&quot;: &quot;A bijection e of closures, preserving membership.&quot;}, {&quot;hl&quot;: [&quot;eu&quot;, &quot;ev&quot;], &quot;cap&quot;: &quot;The membership matrix of y is the reindexed matrix of x — entry by entry.&quot;}, {&quot;hl&quot;: [&quot;u&quot;, &quot;v&quot;], &quot;cap&quot;: &quot;Reindexing does not change charpoly: the determinant is permutation-invariant.&quot;}], &quot;layout&quot;: {}, &quot;caption&quot;: &quot;Click a numbered step to move the diagram to it.&quot;}"><div class='viz-canvas' aria-live='polite'></div><figcaption class='viz-cap'>Click a numbered step to move the diagram to it.</figcaption></figure>
+<ol class='stepper' data-stepper>
+<li class='step'><div class='stepnum'>1</div><div class='stepbody'><h3>Transport the matrix along the bijection</h3><div class='prose '><p><code>Von.memMatrixTC_reindex</code> says the membership matrix of <code>y</code> is the reindexing of that of <code>x</code> along <code>e</code> — entry by entry, the preservation hypothesis is exactly the statement that the two matrices agree after relabelling.</p><div class='formula'>memMatrixTC y hy = (memMatrixTC x hx).reindex e e</div></div></div></li>
+<li class='step'><div class='stepnum'>2</div><div class='stepbody'><h3>Reindexing does not change charpoly</h3><div class='prose '><p><code>Matrix.charpoly_reindex</code> (Mathlib) says the characteristic polynomial is invariant under permuting indices — the determinant of <code>XI − M</code> is unchanged by simultaneously permuting rows and columns. Substituting gives the result.</p><p>The library also has <code>Von.charpoly_eq_X_pow_succ_card_of_transitive</code>: for a transitive set the polynomial is <code>X^(|x|+1)</code>, so in that case the invariance is visible as an equality of exponents. For a general set the exponent is the width, which the bijection preserves because it preserves the vertex set.</p></div></div></li>
+<li class='step'><div class='stepnum'>3</div><div class='stepbody'><h3>Why this is worth a theorem</h3><div class='prose '><p>Because it closes a gap that a reader would otherwise assume. The library's <code>memMatrix</code> is indexed by a <em>finiteness witness</em>, and different witnesses give different matrices; <code>memMatrixTC</code> is indexed by the canonical closure. The reindexing theorem is what shows the canonical choice loses nothing: any two witnesses are related by a bijection of their vertex sets, so every invariant computed from the matrix agrees.</p><aside class='note'>There is a limit worth stating: the <em>isomorphism</em> arrow between sets is vacuous, because extensionality makes any membership-preserving bijection of closures the identity in disguise. <code>VON-P-008</code> records that as the honest weakness of the functoriality section — the theorems are true but the hypothesis almost never fires for two distinct sets.</aside></div></div></li>
+</ol>
+<div class='prose idea'><p><strong>What the spectrum can see.</strong> For the membership matrix, <code>charpoly = X^width</code>, so the spectrum carries exactly one number: the vertex count. That negative result (recorded in <code>VON-P-013</code> §6) is what redirected the linear-algebra front from the spectrum to the matrix's <em>weight</em>, which does carry the edge count (<code>Von.entrySum_memMatrixTC</code>).</p></div>
+</section>
+<section class='related'><h2>The proof uses</h2><ul class='linklist'><li><code>memMatrixTC_reindex</code> <a class='src' href='../../Von/LinearAlgebra/MembershipMatrix.lean#L164'>Von/LinearAlgebra/MembershipMatrix.lean:164</a></li><li><code>card_tc_eq_of_iso</code> <a class='src' href='../../Von/LinearAlgebra/Functorial.lean#L31'>Von/LinearAlgebra/Functorial.lean:31</a></li></ul></section>
+<section class='related'><h2>Concepts in play</h2><ul class='linklist row'><li><a class='xref' href='../concepts/charpoly.html'>Characteristic polynomial</a></li><li><a class='xref' href='../concepts/matrix.html'>Matrix</a></li><li><a class='xref' href='../concepts/membership-graph.html'>The membership graph</a></li><li><a class='xref' href='../concepts/function.html'>Function, injective, bijective</a></li></ul></section>
+<p class='paperref'>Reported in <code>VON-P-003, VON-P-008</code> — see <a href='../../Papers/Index.md'>Papers/Index.md</a>.</p>
+    <nav class='pagerbar'><a class='pager prev' href='memMatrixTC_nilpotency_index.html'><span>Previous</span>The nilpotency index is the set&#x27;s rank plus one</a><a class='pager next' href='rank_memMatrixTC_le.html'><span>Next</span>The matrix rank is at most width − 1</a></nav>
+  </main>
+</div>
+<script type="application/json" id="search-index">[{"t": "Binary and bitwise operations", "u": "../concepts/binary.html", "k": "concept"}, {"t": "The Ackermann code", "u": "../concepts/ackermann-code.html", "k": "concept"}, {"t": "The tower of twos, and log*", "u": "../concepts/tower.html", "k": "concept"}, {"t": "The von Neumann numerals", "u": "../concepts/numeral-von-neumann.html", "k": "concept"}, {"t": "The Zermelo numerals", "u": "../concepts/numeral-zermelo.html", "k": "concept"}, {"t": "Chain (total order)", "u": "../concepts/chain.html", "k": "concept"}, {"t": "Tree", "u": "../concepts/tree.html", "k": "concept"}, {"t": "Bipartite graph", "u": "../concepts/bipartite-graph.html", "k": "concept"}, {"t": "Graph", "u": "../concepts/graph.html", "k": "concept"}, {"t": "Directed graph, extensionality, height", "u": "../concepts/digraph.html", "k": "concept"}, {"t": "The membership graph", "u": "../concepts/membership-graph.html", "k": "concept"}, {"t": "Path and Hamiltonian path", "u": "../concepts/path.html", "k": "concept"}, {"t": "Clique and comparability", "u": "../concepts/clique.html", "k": "concept"}, {"t": "Width", "u": "../concepts/width.html", "k": "concept"}, {"t": "Level profile", "u": "../concepts/level-profile.html", "k": "concept"}, {"t": "Walk", "u": "../concepts/walk.html", "k": "concept"}, {"t": "Matrix", "u": "../concepts/matrix.html", "k": "concept"}, {"t": "Nilpotent matrix", "u": "../concepts/nilpotent.html", "k": "concept"}, {"t": "Characteristic polynomial", "u": "../concepts/charpoly.html", "k": "concept"}, {"t": "Matrix rank (and why it is not the set's rank)", "u": "../concepts/matrix-rank.html", "k": "concept"}, {"t": "Minor, determinant, and representation cost", "u": "../concepts/minor.html", "k": "concept"}, {"t": "Double counting", "u": "../concepts/double-counting.html", "k": "concept"}, {"t": "Function, injective, bijective", "u": "../concepts/function.html", "k": "concept"}, {"t": "Well-founded relation", "u": "../concepts/well-founded.html", "k": "concept"}, {"t": "Rank", "u": "../concepts/rank.html", "k": "concept"}, {"t": "Ordinal", "u": "../concepts/ordinal.html", "k": "concept"}, {"t": "Transitive set", "u": "../concepts/transitive-set.html", "k": "concept"}, {"t": "Transitive closure", "u": "../concepts/transitive-closure.html", "k": "concept"}, {"t": "Cardinality", "u": "../concepts/cardinality.html", "k": "concept"}, {"t": "Mostowski collapse", "u": "../concepts/mostowski.html", "k": "concept"}, {"t": "Set", "u": "../concepts/set.html", "k": "concept"}, {"t": "Membership and extensionality", "u": "../concepts/membership.html", "k": "concept"}, {"t": "Subset and inclusion", "u": "../concepts/subset.html", "k": "concept"}, {"t": "Union, intersection, difference", "u": "../concepts/union-intersection.html", "k": "concept"}, {"t": "Finite", "u": "../concepts/finite.html", "k": "concept"}, {"t": "Hereditarily finite set", "u": "../concepts/hereditarily-finite.html", "k": "concept"}, {"t": "No two sets share a code", "u": "../theorems/enc_injective.html", "k": "theorem"}, {"t": "Inclusion is bitwise containment", "u": "../theorems/subset_iff_land_eq.html", "k": "theorem"}, {"t": "Disjoint union is addition", "u": "../theorems/enc_union.html", "k": "theorem"}, {"t": "Rank is the iterated logarithm of the code, sharply", "u": "../theorems/EncTower_rank_tight.html", "k": "theorem"}, {"t": "Exactly T r sets below rank r", "u": "../theorems/card_hfRankLt.html", "k": "theorem"}, {"t": "Every set's picture is squeezed between two formulas", "u": "../theorems/edgeCount_squeeze.html", "k": "theorem"}, {"t": "The floor is exactly the Zermelo numerals", "u": "../theorems/edgeCount_eq_iff_exists_chain.html", "k": "theorem"}, {"t": "The ceiling is exactly the von Neumann numerals", "u": "../theorems/edgeCount_eq_choose_iff.html", "k": "theorem"}, {"t": "The gap is half the incomparable pairs", "u": "../theorems/card_incomparable_eq.html", "k": "theorem"}, {"t": "Cross-level incomparability comes in pairs", "u": "../theorems/even_card_crossNonEdges.html", "k": "theorem"}, {"t": "Adding members never removes arrows", "u": "../theorems/edgeCount_mono.html", "k": "theorem"}, {"t": "A tree is recoverable from one number", "u": "../theorems/code_kids.html", "k": "theorem"}, {"t": "Every 0/1 pattern is a membership pattern", "u": "../theorems/exists_minor_realisation.html", "k": "theorem"}, {"t": "An acyclic matrix has zero determinant", "u": "../theorems/det_eq_zero_of_acyclic.html", "k": "theorem"}, {"t": "Degrees balance: one edge, counted twice", "u": "../theorems/sum_leftDeg_eq_sum_rightDeg.html", "k": "theorem"}, {"t": "The exponential row: |T^S| = |T|^|S|", "u": "../theorems/card_elems_funs.html", "k": "theorem"}, {"t": "Invertible under composition ⟺ bijective", "u": "../theorems/relComp_invertible_iff_bijective.html", "k": "theorem"}, {"t": "Matrix powers count walks", "u": "../theorems/pow_adjMatrix_eq_walkCount.html", "k": "theorem"}, {"t": "The nilpotency index is the set's rank plus one", "u": "../theorems/memMatrixTC_nilpotency_index.html", "k": "theorem"}, {"t": "Isomorphic pictures have the same characteristic polynomial", "u": "../theorems/charpoly_eq_of_iso.html", "k": "theorem"}, {"t": "The matrix rank is at most width − 1", "u": "../theorems/rank_memMatrixTC_le.html", "k": "theorem"}, {"t": "A chain is a certificate of matrix rank", "u": "../theorems/chain_le_rank.html", "k": "theorem"}, {"t": "A repeated level forces kernel dimension", "u": "../theorems/card_level_le_finrank_ker.html", "k": "theorem"}, {"t": "Along a path, adjacency becomes membership", "u": "../theorems/build_mem_iff_of_path.html", "k": "theorem"}, {"t": "Every pattern is hosted cheaply: k ≤ cost ≤ 2k+1", "u": "../theorems/exists_minor_realisation_cost.html", "k": "theorem"}, {"t": "Rank is the length of the longest membership chain", "u": "../theorems/memChain_iff.html", "k": "theorem"}, {"t": "The picture's height is the set's rank", "u": "../theorems/height_eq_rank.html", "k": "theorem"}, {"t": "Membership in a collapse is the edge relation", "u": "../theorems/mem_collapse.html", "k": "theorem"}, {"t": "When the numeric order means inclusion", "u": "../theorems/enc_reflects_iff_isOrdinal.html", "k": "theorem"}, {"t": "Three faces of the von Neumann numerals", "u": "../theorems/transitive_vertices_iff_vNum.html", "k": "theorem"}, {"t": "Union of numerals is the larger one", "u": "../theorems/vNum_union.html", "k": "theorem"}, {"t": "The Zermelo numerals support no binary operation", "u": "../theorems/chain_union_not_chain.html", "k": "theorem"}]</script>
+<script src="../assets/diagrams.js?v=1"></script>
+<script src="../assets/site.js?v=1"></script>
+</body>
+</html>

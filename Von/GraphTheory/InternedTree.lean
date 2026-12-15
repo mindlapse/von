@@ -3,6 +3,8 @@ module
 public import Von.Combinatorics.DoubleCount
 public import Von.GraphTheory.LocallyFiniteHeight
 
+set_option autoImplicit false
+
 /-!
 # Trees interned as natural numbers
 
@@ -35,7 +37,7 @@ strictly smaller than its parent's**, because `2^c ≤ t`.  That gives well-foun
 namespace Von
 
 /-- The bitset code of a finite set of labels. -/
-public def code (s : Finset ℕ) : ℕ := s.sum fun i => 2 ^ i
+@[expose] public def code (s : Finset ℕ) : ℕ := s.sum fun i => 2 ^ i
 
 /-- Coding is injective: a natural number determines the set of its bit positions. -/
 public theorem code_injective : Function.Injective code := by
@@ -49,8 +51,11 @@ public theorem code_surjective : Function.Surjective code := by
   exact ⟨n.bitIndices.toFinset, by
     simp [code, Finset.sum_toFinset_bitIndices_two_pow]⟩
 
-/-- The children of a code: its bit positions. -/
-public def kids (t : ℕ) : Finset ℕ := t.bitIndices.toFinset
+/-- The children of a code: its bit positions.
+
+Exposed (`@[expose]`) so that the bridge to the set layer can see that `kids` *is* the bit-position set — in a `module` file a
+`public def`'s body is invisible to importers, and `kids_enc` needs exactly that identity. -/
+@[expose] public def kids (t : ℕ) : Finset ℕ := t.bitIndices.toFinset
 
 /-- **A child's code is smaller than its parent's.**  This is what replaces both the finiteness predicate and the quotient:
 the tree recursion is well founded on `ℕ`'s own order. -/
@@ -199,8 +204,15 @@ public theorem exists_subtree_height (t : ℕ) : ∀ h, h ≤ H t → ∃ c, Sub
         obtain ⟨d, hdsub, hdeq⟩ := ih c0 (kid_lt hc0) h hc0le
         exact ⟨d, Subtree.kid hc0 hdsub, hdeq⟩
 
-/-- The height profile of a code: how many subtrees sit at each height. -/
-public noncomputable def profile (t : ℕ) (h : ℕ) : ℕ := ((closure t).filter fun c => H c = h).card
+/-- The height profile of a code: how many subtrees sit at each height.
+
+The body is exposed (`@[expose]`) so that `profile_eq` below can be exported: in a `module` file a `public def`'s body is
+otherwise invisible even to a proof written beside it (`VON-C-000327`). -/
+@[expose] public noncomputable def profile (t : ℕ) (h : ℕ) : ℕ := ((closure t).filter fun c => H c = h).card
+
+/-- **The defining equation of `profile`**, exported because a `public def`'s body is not reducible outside this module
+(`VON-C-000327`): every fact about a definition's *value* has to be stated beside it. -/
+public theorem profile_eq (t h : ℕ) : profile t h = ((closure t).filter fun c => H c = h).card := rfl
 
 /-- The profile is non-zero exactly on the occupied range `[0, height t]` — `exists_subtree_height` below, `height_subtree_le`
 above.  Together the two give that the profile's support is an interval. -/
@@ -688,6 +700,9 @@ public theorem card_crossPairs_add_edges (t : ℕ) :
 module file can be used anywhere but reduced only where it is defined, so every fact about its *value* must be stated here. -/
 public theorem code_empty : code ∅ = 0 := by simp [code]
 
+/-- A singleton codes to a power of two: `code {k} = 2 ^ k`. -/
+public theorem code_singleton (k : ℕ) : code {k} = 2 ^ k := by simp [code]
+
 /-- The empty tree has no children. -/
 public theorem kids_zero : kids 0 = ∅ := by simp [kids]
 
@@ -870,8 +885,11 @@ arbitrarily many distinct sets (rows), and each column takes the rows it must co
 distinct and pushes the column's value above its children.
 -/
 
-/-- The von Neumann spine `sp 0 = 0`, `sp (n+1) = 2 ^ sp n`. -/
-public def sp : ℕ → ℕ
+/-- The von Neumann spine `sp 0 = 0`, `sp (n+1) = 2 ^ sp n`.
+
+Exposed (`@[expose]`) so that its two defining equations are usable from other `module` files: a `public def`'s body is
+otherwise invisible to importers, which in a `module` file makes `simp [sp]` an error rather than a no-op (`VON-C-000327`). -/
+@[expose] public def sp : ℕ → ℕ
   | 0 => 0
   | n + 1 => 2 ^ sp n
 

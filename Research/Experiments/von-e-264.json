@@ -1,0 +1,81 @@
+{
+  "experiment": "von-e-264",
+  "question": "does D_k split as sum_{a<b}(lam_a-lam_b)^2 * w_k(complement) with Catalan coefficients on m_{2^i 1^...}?",
+  "grouping": "by the pair {a,b} in (lam_a - lam_b)^2, not by |S|",
+  "identity": "k(n-k)e_k^2 - (k+1)(n-k+1)e_{k-1}e_{k+1} = sum_{a<b} (lam_a-lam_b)^2 * sum_i Catalan(k-1-i) * m_{2^i 1^{2(k-1-i)}}(complement)",
+  "catalan_used": [
+    1,
+    1,
+    2,
+    5,
+    14,
+    42,
+    132,
+    429
+  ],
+  "cases": [
+    {
+      "k": 2,
+      "n": 4,
+      "holds": true
+    },
+    {
+      "k": 2,
+      "n": 7,
+      "holds": true
+    },
+    {
+      "k": 3,
+      "n": 6,
+      "holds": true
+    },
+    {
+      "k": 3,
+      "n": 8,
+      "holds": true
+    },
+    {
+      "k": 4,
+      "n": 8,
+      "holds": true
+    },
+    {
+      "k": 4,
+      "n": 9,
+      "holds": true
+    },
+    {
+      "k": 5,
+      "n": 10,
+      "holds": true
+    },
+    {
+      "k": 5,
+      "n": 11,
+      "holds": true
+    },
+    {
+      "k": 6,
+      "n": 12,
+      "holds": true
+    },
+    {
+      "k": 6,
+      "n": 13,
+      "holds": true
+    },
+    {
+      "k": 7,
+      "n": 14,
+      "holds": true
+    },
+    {
+      "k": 7,
+      "n": 15,
+      "holds": true
+    }
+  ],
+  "all_hold": true,
+  "nonnegativity_argument": "every coefficient Catalan(k-1-i) is positive and every m_{2^i 1^...} is a sum of monomials with coefficient 1, so w_k >= 0 on non-negative weights; (lam_a - lam_b)^2 >= 0; hence D_k >= 0",
+  "verdict": "CONFIRMED at every k and n tested: the pair-grouping has only parts<=2 monomials with Catalan coefficients, which makes Newton's inequality immediate for all k \u2014 the k-family decomposition of VON-C-000592 is superseded"
+}

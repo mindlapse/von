@@ -1,0 +1,20 @@
+{
+  "experiment": "von-e-268",
+  "question": "is condition (i) provable by the three elementary steps, with no induction?",
+  "step1_counting": "sum_a lam_a^2 m_{2^i 1^b}(lam minus a) = (i+1) m_{2^{i+1} 1^b}(lam)",
+  "step2_expansions": [
+    "e_k^2 = sum_m C(2m,m) m_{2^{k-m} 1^{2m}}",
+    "e_{k-1}e_{k+1} = sum_m C(2m,m-1) m_{2^{k-m} 1^{2m}}"
+  ],
+  "step3_binomial": "k C(2m,m) - (k+1) C(2m,m-1) = (k-m) Catalan(m)",
+  "verdicts": {
+    "step1": true,
+    "step2_e_k_sq": true,
+    "step2_e_prod": true,
+    "step3": true,
+    "condition_i_assembled": true
+  },
+  "conclusion": "PROVED: condition (i) follows from three elementary steps, so sum_a lam_a^2 w_k(complement of a) = k e_k^2 - (k+1) e_{k-1} e_{k+1} for all k; the right side is a sum of non-negative terms, giving k e_k^2 >= (k+1) e_{k-1} e_{k+1} for non-negative weights -- WEAKER than Newton, which also carries the (n-k) and (n-k+1) factors",
+  "determinism": "seed 268, 6 points per k",
+  "verdict": "CONDITION (i) PROVED"
+}

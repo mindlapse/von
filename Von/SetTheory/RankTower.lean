@@ -5,6 +5,8 @@ public import Von.SetTheory.Ackermann
 public import Von.SetTheory.ZFFinite
 public import Von.SetTheory.TransitiveClosure
 
+set_option autoImplicit false
+
 /-!
 # The rank of a hereditarily finite set is the iterated logarithm of its Ackermann code
 
@@ -56,6 +58,15 @@ theorem EncTower_mono : Monotone EncTower := by
   intro r
   rw [EncTower_succ]
   exact le_two_pow_self _
+
+/-- The tower is strictly increasing: `EncTower r < EncTower (r+1)` because `EncTower (r+1) = 2 ^ EncTower r`. -/
+theorem EncTower_lt_succ (r : ℕ) : EncTower r < EncTower (r + 1) := by
+  rw [EncTower_succ]
+  exact Nat.lt_two_pow_self
+
+/-- The tower is a strict monotone sequence. -/
+theorem EncTower_strictMono : StrictMono EncTower :=
+  strictMono_nat_of_lt_succ EncTower_lt_succ
 
 
 /-- **The code dominates a tower of twos in the rank.**  If `rank x = r` then `EncTower r ≤ enc x`.
@@ -407,12 +418,6 @@ theorem EncTower_succ_le_succ_tower (r : ℕ) : EncTower (r + 1) ≤ EncTower (1
 theorem enc_lt_EncTower_succ_rank {x : ZFSet.{u}} (hx : ZFSet.HF x) {r : ℕ}
     (hr : ZFSet.rank x = (r : Ordinal.{u})) : enc x hx < EncTower (r + 1) :=
   (rank_lt_iff_enc_lt hx (r + 1)).mp (by rw [hr]; exact_mod_cast Nat.lt_succ_self r)
-
-/-- **The width bound is dominated by the rank bound.**  Both bound `A x`; the rank-derived one is sharper for
-every `x`, because its exponent `r + 1` is at most the width-derived exponent `1 + T r`. -/
-theorem enc_lt_EncTower_succ_tower_via_rank {x : ZFSet.{u}} (hx : ZFSet.HF x) {r : ℕ}
-    (hr : ZFSet.rank x = (r : Ordinal.{u})) : enc x hx < EncTower (1 + EncTower r) :=
-  lt_of_lt_of_le (enc_lt_EncTower_succ_rank hx hr) (EncTower_succ_le_succ_tower r)
 
 /-- **`tc` is extensive** — the root is always a vertex. -/
 theorem tc_extensive {x : ZFSet.{u}} (hx : ZFSet.HF x) : x ∈ ZFSet.tc x hx :=

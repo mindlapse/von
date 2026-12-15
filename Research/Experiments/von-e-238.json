@@ -1,0 +1,20 @@
+{
+  "claims": {
+    "coefficients_unimodal_for_arbitrary_positive_families": true,
+    "newton_inequalities_hold_on_every_triple": true,
+    "normalised_sequence_unimodal": true
+  },
+  "witnesses": {
+    "families_tested": 6000,
+    "unimodality_counterexamples": [],
+    "newton_triples_tested": 30074,
+    "newton_violations": [],
+    "normalised_counterexamples": []
+  },
+  "notes": [
+    "Newton's inequalities (1707) state that the normalised elementary symmetric functions of positive reals are log-concave, which implies unimodality of both the normalised and the unnormalised sequence. Unimodality of `e_r` is therefore CLASSICAL. The proof in VON-C-000516 is a different route -- an elementary recursion in `\u2115` under the hypothesis `1 < \u03a3 1/w_j` -- and must be presented as such, not as new mathematics.",
+    "Mathlib contains Newton's IDENTITIES (Mathlib/RingTheory/MvPolynomial/Symmetric/NewtonIdentities.lean) but not Newton's INEQUALITIES, and no unimodality statement for `esymm`. So the \u2115-valued version with an explicit hypothesis is an upstream-contribution candidate even though the mathematics is three centuries old.",
+    "What unimodality does NOT give is the peak's position, and every result of this arc that is not classical is about position: the ladder's peak at the top at every length, the monotonicity of the position in each weight, and the interior threshold as a shorter sequence's peak step. Newton says the sequence rises and falls; it does not say where the turn is.",
+    "The search is randomised with a fixed seed, so the counts are reproducible but not exhaustive; the point is the absence of counterexamples over a wide population, which is what distinguishes 'probably classical' from 'probably false'."
+  ]
+}

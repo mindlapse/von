@@ -1,0 +1,152 @@
+{
+  "claims": {
+    "peak_at_h_minus_1_above_a_threshold": true,
+    "threshold_independent_of_h": true,
+    "threshold_grows_with_h": false,
+    "refutation_family_is_below_threshold": true
+  },
+  "thresholds": {
+    "3": {
+      "num": 1,
+      "den": 1,
+      "value": 1.0
+    },
+    "4": {
+      "num": 1,
+      "den": 1,
+      "value": 1.0
+    },
+    "5": {
+      "num": 16447,
+      "den": 16384,
+      "value": 1.003845
+    },
+    "6": {
+      "num": 16447,
+      "den": 16384,
+      "value": 1.003845
+    },
+    "7": {
+      "num": 16447,
+      "den": 16384,
+      "value": 1.003845
+    }
+  },
+  "notes": [
+    "`super_increasing_does_not_put_peak_at_top` already falsifies the natural generalisation: `refW = (1,1,2,4,8)` satisfies `w0+w1 <= w2` and `w0+w1+w2+w3 <= w4` and peaks at rung `h-2`. So the ladder's conclusion needs more than `sum of earlier <= next`.",
+    "The threshold is reported as the smallest dyadic `c` whose peak is at `h-1`, refined to 1/256. `c` is swept upwards, per AGENTS.md: increase the parameter rather than adding samples at values already tried.",
+    "A threshold that does not move with `h` is a structural law and would make `ladder_peak_at_top_all` one instance of it. A threshold that grows means the ladder's conclusion genuinely uses the tower's growth rate, and `VON-C-000512`'s propagation argument is not replaceable by a per-length estimate."
+  ],
+  "witnesses": {
+    "h3": {
+      "at_threshold": {
+        "w": [
+          1,
+          1,
+          2
+        ],
+        "peak": 2
+      },
+      "just_below": {
+        "w": [
+          1,
+          1,
+          2
+        ],
+        "peak": 2
+      }
+    },
+    "h4": {
+      "at_threshold": {
+        "w": [
+          1,
+          1,
+          2,
+          4
+        ],
+        "peak": 3
+      },
+      "just_below": {
+        "w": [
+          1,
+          1,
+          2,
+          4
+        ],
+        "peak": 3
+      }
+    },
+    "h5": {
+      "at_threshold": {
+        "w": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "peak": 4
+      },
+      "just_below": {
+        "w": [
+          1,
+          1,
+          2,
+          4,
+          8
+        ],
+        "peak": 3
+      }
+    },
+    "h6": {
+      "at_threshold": {
+        "w": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "peak": 5
+      },
+      "just_below": {
+        "w": [
+          1,
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "peak": 4
+      }
+    },
+    "h7": {
+      "at_threshold": {
+        "w": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "peak": 6
+      },
+      "just_below": {
+        "w": [
+          1,
+          1,
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "peak": 5
+      }
+    }
+  }
+}

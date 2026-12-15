@@ -17,9 +17,51 @@ import os, re, sys, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "Documentation", "theorem-index.tsv")
 
-DECL = re.compile(r"^\s*(?:public\s+|private\s+|protected\s+|noncomputable\s+|@\[[^\]]*\]\s*)*"
+DECL = re.compile(r"^(\s*)((?:public\s+|private\s+|protected\s+|noncomputable\s+|@\[[^\]]*\]\s*)*)"
                   r"(theorem|lemma|def|abbrev|structure|class|inductive|instance)\s+"
                   r"([A-Za-z_][A-Za-z0-9_'.]*)")
+
+# A `private` declaration in a `module` file is file-local by design: no importer can see it, so it is not library
+# content and must not appear in the index. Counting them made the index claim 7 theorems that the axiom audit could
+# never reach (`VON-C-000522`).
+PRIVATE = re.compile(r"\bprivate\b")
+
+
+def strip_comments(src: str) -> str:
+    """Remove Lean comments, preserving line structure.
+
+    Without this, a *docstring line* can be read as a declaration: the phrase
+    "instance the two `Finset.univ`s are not syntactically equal" inside a comment parses as
+    `instance the`, which then swallows the real `public theorem sum_tcVerts` on the next line —
+    so a public theorem was missing from the index entirely (`VON-C-000365` class of failure).
+    """
+    out: list[str] = []
+    i, n, depth = 0, len(src), 0
+    while i < n:
+        if depth == 0 and src.startswith("/-", i):
+            depth = 1
+            i += 2
+            continue
+        if depth > 0:
+            if src.startswith("/-", i):
+                depth += 1
+                i += 2
+                continue
+            if src.startswith("-/", i):
+                depth -= 1
+                i += 2
+                continue
+            if src[i] == "\n":
+                out.append("\n")
+            i += 1
+            continue
+        if src.startswith("--", i):
+            while i < n and src[i] != "\n":
+                i += 1
+            continue
+        out.append(src[i])
+        i += 1
+    return "".join(out)
 
 def declarations():
     for dirpath, _, files in os.walk(os.path.join(ROOT, "Von")):
@@ -29,14 +71,20 @@ def declarations():
             path = os.path.join(dirpath, f)
             rel = os.path.relpath(path, ROOT)
             with open(path, encoding="utf-8") as fh:
-                lines = fh.read().splitlines()
+                source = fh.read()
+            # comments are blanked before any matching: a docstring can otherwise parse as a
+            # declaration and swallow the real one that follows it
+            lines = strip_comments(source).splitlines()
             i = 0
             while i < len(lines):
                 m = DECL.match(lines[i])
                 if not m:
                     i += 1
                     continue
-                kind, name = m.group(1), m.group(2)
+                kind, name = m.group(3), m.group(4)
+                if PRIVATE.search(m.group(2)):
+                    i += 1
+                    continue
                 # join continuation lines until the statement ends (`:=` or a blank line or a new decl)
                 stmt = [lines[i].strip()]
                 j = i + 1

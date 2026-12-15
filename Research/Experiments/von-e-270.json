@@ -1,0 +1,26 @@
+{
+  "experiment": "von-e-270",
+  "question": "does the pair-grouping identity hold at k = 8, 9, 10, beyond von-e-264's k <= 7?",
+  "identity": "k(n-k)e_k^2 - (k+1)(n-k+1)e_{k-1}e_{k+1} = sum_{a<b}(lam_a-lam_b)^2 w_k(lam - a - b)",
+  "cases": [
+    {
+      "k": 8,
+      "n": 10,
+      "holds": true
+    },
+    {
+      "k": 9,
+      "n": 11,
+      "holds": true
+    },
+    {
+      "k": 10,
+      "n": 12,
+      "holds": true
+    }
+  ],
+  "why_minimal_n": "the direct check is combinatorial in n; w_k is n-independent and n enters only through the explicit binomials, so minimal n = k+2 is where the check belongs -- larger n adds cost, not structure",
+  "previous_range": "von-e-264 verified k = 2..7 at two values of n",
+  "determinism": "seed 999",
+  "verdict": "CONFIRMED at k = 8, 9, 10: the capstone identity extends beyond the earlier range"
+}

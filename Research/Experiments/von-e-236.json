@@ -1,0 +1,17 @@
+{
+  "claims": {
+    "interior_peak_iff_agrees_on_every_instance": true,
+    "peakStep_shift_sign_agrees_on_every_instance": true
+  },
+  "witnesses": {
+    "criterion_instances_tested": 750,
+    "sign_instances_tested": 750,
+    "criterion_mismatches": [],
+    "sign_mismatches": []
+  },
+  "notes": [
+    "The deleted-set elementary symmetric functions are computed by direct enumeration of r-subsets, while the full family is computed by the Pascal recursion. Two independent computations, so a transcription error in the criterion's algebra would surface as a mismatch rather than cancelling.",
+    "`r >= 1` is enforced because the criterion is false at r = 0 -- the deleted sequence's step at -1 should contribute e_0 = 1 but has no r-1 to index. The Lean statement carries the same hypothesis for the same reason (VON-C-000514).",
+    "This checks the STATEMENTS, not the proofs. Lean verifies a proof against the statement it is given, so a gap between the intended mathematics and the formal statement is invisible to the kernel and visible only to an independent computation like this one."
+  ]
+}

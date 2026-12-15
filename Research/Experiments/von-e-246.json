@@ -1,0 +1,75 @@
+{
+  "claims": {
+    "proposed_sigma_minus_max_discriminates": true,
+    "criterion_is_necessary_everywhere_measured": true,
+    "criterion_is_strictly_sufficient": false,
+    "criterion_never_wrong_where_it_applies": true
+  },
+  "table": {
+    "3": {
+      "cap": 16,
+      "both": 4096,
+      "criterion_only": 0,
+      "rise_only": 0,
+      "neither": 0,
+      "smallest_rise_without_criterion": null
+    },
+    "4": {
+      "cap": 16,
+      "both": 65469,
+      "criterion_only": 0,
+      "rise_only": 0,
+      "neither": 67,
+      "smallest_rise_without_criterion": null
+    },
+    "5": {
+      "cap": 16,
+      "both": 1043945,
+      "criterion_only": 0,
+      "rise_only": 0,
+      "neither": 4631,
+      "smallest_rise_without_criterion": null
+    }
+  },
+  "separating_pair": {
+    "families": [
+      {
+        "w": [
+          1,
+          1,
+          2,
+          6,
+          12
+        ],
+        "sigma": "396/144",
+        "tau_le_sigma": true,
+        "criterion_holds": true,
+        "sum_a2_exceeds_sigma2_minus_2sigma": true,
+        "Q_over_D2_approx": 2.284722,
+        "sigma2_minus_2sigma_approx": 2.0625
+      },
+      {
+        "w": [
+          1,
+          2,
+          2,
+          2,
+          4
+        ],
+        "sigma": "88/32",
+        "tau_le_sigma": false,
+        "criterion_holds": false,
+        "sum_a2_exceeds_sigma2_minus_2sigma": false,
+        "Q_over_D2_approx": 1.8125,
+        "sigma2_minus_2sigma_approx": 2.0625
+      }
+    ]
+  },
+  "notes": [
+    "Question 1 is settled by the table: `(1,1,2,6,12)` and `(1,2,2,2,4)` share `sigma = 11/4` AND `max a_i = 1`, so `sigma - max a_i` is `7/4` for both and cannot separate them. The candidate is refuted by the pair that motivated it, before any search.",
+    "`sum a_i^2` DOES differ between them -- about 2.285 against 1.812 -- and `sigma^2 - 2 sigma` is about 2.0625, so the criterion `-000527` already proved separates the pair correctly. The discriminator existed; it was just already written down.",
+    "`criterion_only` counts criterion-holds-but-does-not-rise. If that cell is empty the criterion is sound wherever it applies, which is what `-000527` proved. `rise_only` counts the reverse and decides necessity.",
+    "Exhaustion at `w_i <= 16`. A non-empty `rise_only` refutes equivalence; an empty one is evidence only."
+  ],
+  "witnesses": {}
+}

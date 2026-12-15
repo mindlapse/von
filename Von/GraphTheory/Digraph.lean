@@ -10,6 +10,8 @@ public import Mathlib.Data.Finset.Basic
 public import Mathlib.Data.Fintype.Basic
 public import Mathlib.Data.Finset.Lattice.Fold
 
+set_option autoImplicit false
+
 @[expose] public section
 
 /-!

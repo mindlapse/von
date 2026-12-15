@@ -1,0 +1,45 @@
+{
+  "experiment": "von-e-252",
+  "question": "is Newton's inequality's induction step purely algebraic, and is the derivative route circular?",
+  "parameters": {
+    "max_weight": 9,
+    "max_m": 4,
+    "added_weights": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      11
+    ]
+  },
+  "A_derivative_route": {
+    "identity": "(n-k)/C(n-1,k) = n/C(n,k)",
+    "holds_for_n_up_to_29": true,
+    "consequence": "f' normalised coefficients are n times f's, so Newton for f' at k IS Newton for f at k: the derivative induction is circular"
+  },
+  "B_algebraic_induction": {
+    "tested": 44280,
+    "failures": 0,
+    "verdict": "induction step is algebraic \u2014 no analysis needed",
+    "first_failure": null
+  },
+  "per_m": {
+    "1": {
+      "tested": 54,
+      "failures": 0
+    },
+    "2": {
+      "tested": 486,
+      "failures": 0
+    },
+    "3": {
+      "tested": 4374,
+      "failures": 0
+    },
+    "4": {
+      "tested": 39366,
+      "failures": 0
+    }
+  }
+}

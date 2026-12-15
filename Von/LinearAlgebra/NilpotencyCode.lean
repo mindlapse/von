@@ -6,6 +6,8 @@ public import Von.SetTheory.ClosureOperator
 public import Mathlib.Algebra.Polynomial.Monic
 public import Mathlib.Algebra.Polynomial.Div
 
+set_option autoImplicit false
+
 /-!
 # Composing the bridges: nilpotency index meets the iterated logarithm
 

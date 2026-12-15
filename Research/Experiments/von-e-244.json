@@ -1,0 +1,88 @@
+{
+  "claims": {
+    "identity_two_tau_eq_sigma_sq_minus_sq_holds_everywhere": true,
+    "ladder_satisfies_exact_criterion": true,
+    "criterion_agrees_with_tau_le_sigma": true,
+    "sigma_le_two_is_not_the_boundary": true
+  },
+  "ladder": [
+    {
+      "w_len": 2,
+      "h": 2,
+      "sigma_bits": 2,
+      "sigma_over_D": "2-bit / 1-bit",
+      "identity_holds": true,
+      "tau_le_sigma": true,
+      "criterion_holds": true
+    },
+    {
+      "w_len": 3,
+      "h": 3,
+      "sigma_bits": 3,
+      "sigma_over_D": "3-bit / 2-bit",
+      "identity_holds": true,
+      "tau_le_sigma": true,
+      "criterion_holds": true
+    },
+    {
+      "w_len": 4,
+      "h": 4,
+      "sigma_bits": 6,
+      "sigma_over_D": "6-bit / 5-bit",
+      "identity_holds": true,
+      "tau_le_sigma": true,
+      "criterion_holds": true
+    },
+    {
+      "w_len": 5,
+      "h": 5,
+      "sigma_bits": 22,
+      "sigma_over_D": "22-bit / 21-bit",
+      "identity_holds": true,
+      "tau_le_sigma": true,
+      "criterion_holds": true
+    },
+    {
+      "w_len": 6,
+      "h": 6,
+      "sigma_bits": 65558,
+      "sigma_over_D": "65558-bit / 65557-bit",
+      "identity_holds": true,
+      "tau_le_sigma": true,
+      "criterion_holds": true
+    }
+  ],
+  "boundary": {
+    "population": "all w_0..w_3 in 1..40 (h = 4)",
+    "families": 2560000,
+    "largest_sigma_with_tau_le_sigma": {
+      "w": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "S": 17,
+      "D": 6,
+      "approx": 2.833333
+    },
+    "smallest_sigma_with_tau_gt_sigma": {
+      "w": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "S": 12,
+      "D": 4,
+      "approx": 3.0
+    }
+  },
+  "notes": [
+    "`2*tau <= sigma^2` is weak; the identity `2*tau = sigma^2 - sum a_i^2` turns `tau <= sigma` into the exact criterion `sigma^2 - 2*sigma <= sum a_i^2`. The `sigma <= 2` hypothesis of `VON-C-000526` is the special case where `sum a_i^2` is replaced by the value that minimises the right-hand side, discarding exactly the information that makes the ladder work.",
+    "The ladder's `sum a_i^2` includes `1 + 1 + 1/4 = 9/4` because `w_0 = w_1 = 1` and `w_2 = 2`. That is what lets `sigma ~ 2.6459` satisfy the criterion even though it exceeds `1 + sqrt 2 ~ 2.4142`.",
+    "Exact integer arithmetic throughout, with `D = prod w`: `tau <= sigma <=> T <= S*D`. No float decides any comparison, and no decimal string of a 19,729-digit number is ever formed.",
+    "The boundary population is exhaustive at `h = 4` over `w_i <= 40`. The two sigmas bracket the threshold inside that box; `h = 5, 6` may admit larger `sigma` with `tau <= sigma`, so the bracket is a lower bound on the true range, not a characterisation."
+  ],
+  "witnesses": {}
+}

@@ -1,0 +1,51 @@
+{
+  "experiment": "von-e-226",
+  "question": "does chainCount_full depend only on height, and does e_r(w_0..w_{h-1}) reproduce it?",
+  "parameters": {
+    "N": 20000,
+    "R": 4,
+    "HMAX": 4,
+    "note": "N bounded so every height <= 4; larger N makes the counts big integers"
+  },
+  "height_collapse_holds": true,
+  "height_classes_seen": 4,
+  "distinct_values_per_rung": {
+    "0": 4,
+    "1": 4,
+    "2": 4,
+    "3": 4,
+    "4": 4
+  },
+  "closed_form_holds": true,
+  "closed_form_mismatches": [],
+  "weights": [
+    "1",
+    "1",
+    "2",
+    "12",
+    "65520"
+  ],
+  "extremal": {
+    "rung_1": {
+      "v": 16,
+      "height": 4,
+      "value": "16"
+    },
+    "rung_2": {
+      "v": 16,
+      "height": 4,
+      "value": "53"
+    },
+    "rung_3": {
+      "v": 16,
+      "height": 4,
+      "value": "62"
+    },
+    "rung_4": {
+      "v": 16,
+      "height": 4,
+      "value": "24"
+    }
+  },
+  "verdict": "confirmed"
+}

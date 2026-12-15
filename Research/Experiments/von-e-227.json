@@ -1,0 +1,222 @@
+{
+  "max_n": 5,
+  "max_w": 40,
+  "claims": {
+    "bare_super_increasing_puts_peak_at_top": false,
+    "super_increasing_is_necessary": true,
+    "w0_one_is_necessary": false,
+    "a_gap_threshold_exists_for_every_n": true,
+    "ladder_peak_at_top": true,
+    "esymm_monotone_in_each_weight": true
+  },
+  "witnesses": {
+    "a_tested": 14735,
+    "a_failures": 6,
+    "a_smallest_failure": {
+      "w": [
+        1,
+        1,
+        2,
+        4,
+        8
+      ],
+      "e": [
+        1,
+        16,
+        85,
+        190,
+        184,
+        64
+      ],
+      "peak": 3,
+      "n": 5
+    },
+    "a_failures_all": [
+      {
+        "w": [
+          1,
+          1,
+          2,
+          4,
+          8
+        ],
+        "e": [
+          1,
+          16,
+          85,
+          190,
+          184,
+          64
+        ],
+        "peak": 3,
+        "n": 5
+      },
+      {
+        "w": [
+          1,
+          1,
+          2,
+          4,
+          9
+        ],
+        "e": [
+          1,
+          17,
+          93,
+          211,
+          206,
+          72
+        ],
+        "peak": 3,
+        "n": 5
+      },
+      {
+        "w": [
+          1,
+          1,
+          2,
+          4,
+          10
+        ],
+        "e": [
+          1,
+          18,
+          101,
+          232,
+          228,
+          80
+        ],
+        "peak": 3,
+        "n": 5
+      },
+      {
+        "w": [
+          1,
+          1,
+          2,
+          4,
+          11
+        ],
+        "e": [
+          1,
+          19,
+          109,
+          253,
+          250,
+          88
+        ],
+        "peak": 3,
+        "n": 5
+      },
+      {
+        "w": [
+          1,
+          1,
+          2,
+          4,
+          12
+        ],
+        "e": [
+          1,
+          20,
+          117,
+          274,
+          272,
+          96
+        ],
+        "peak": 3,
+        "n": 5
+      },
+      {
+        "w": [
+          1,
+          1,
+          2,
+          4,
+          13
+        ],
+        "e": [
+          1,
+          21,
+          125,
+          295,
+          294,
+          104
+        ],
+        "peak": 3,
+        "n": 5
+      }
+    ],
+    "a_min_last_step_ratio": 0.968421,
+    "a_min_ratio_at": [
+      1,
+      1,
+      2,
+      4,
+      8
+    ],
+    "b_tested": 1623,
+    "b_peak_at_top": 1491,
+    "b_counterexample": {
+      "w": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "e": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "peak": 2
+    },
+    "c_w_2_3": [
+      1,
+      5,
+      6
+    ],
+    "c_w_2_3_peak": 2,
+    "d_min_gap_t_by_n": {
+      "3": 0.0,
+      "4": 0.0,
+      "5": 0.05,
+      "6": 0.05,
+      "7": 0.05,
+      "8": 0.05
+    },
+    "e_ladder_weights": [
+      1,
+      1,
+      2,
+      12,
+      65520
+    ],
+    "e_ladder_gap_ratio": [
+      null,
+      1.0,
+      1.0,
+      3.0,
+      4095.0
+    ],
+    "e_ladder_coefficients": [
+      1,
+      65536,
+      1048373,
+      3472622,
+      4062264,
+      1572480
+    ],
+    "e_ladder_peak": 4,
+    "e_ladder_ties_at_top": false,
+    "monotonicity_violation": null
+  },
+  "notes": [
+    "Every e is computed twice (Pascal recursion and explicit r-subset enumeration) and the two must agree on every sequence; a one-sided computation cannot detect a misindexed table (VON-C-000488).",
+    "The geometric sequence 1,1,2,4,8,... is the equality case of super-increasing (w j = sum_{i<j} w i for j>=2), so it is the least super-increasing sequence at each length; family (a) failing there is the strongest possible negative result for the bare hypothesis, since e_r is monotone in w (family f).",
+    "Family (d) is the repair: a gap factor 1+t. Its threshold is measured only for n <= GAPMAXN and t on a grid of 1/20, so the reported t is an upper bound on the true threshold, not an exact value.",
+    "An earlier version of this script ignored its own w 0 restriction (the generator let w 0 float), so its claim (a) reported a failure count for a different family. The restriction is enforced here and the count in (a) is for w 0 = 1 only."
+  ]
+}

@@ -41,7 +41,8 @@ python3 Scripts/experiments-audit.py --full    # audit everything (slow: ~10 min
 `sorry`/`admit` · axiom audit clean · every paper cites only audited declarations · no stale
 openness claims in prose · frontier cross-references resolve · declaration
 index rebuilt with no duplicate statements · every script documented in
-`Documentation/instruments.md` · experiments audited.
+`Documentation/instruments.md` · experiments audited · the explainer site is up to date,
+link-clean, and cites only indexed declarations.
 
 **Never weaken a check to make it pass.** A failing check has so far always been a real defect:
 a duplicate theorem, a paper citing an unaudited name, an undocumentated script, a 735 MB artefact,

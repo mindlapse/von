@@ -3,6 +3,10 @@ module
 public import Von.LinearAlgebra.MatrixEdgeCount
 public import Von.LinearAlgebra.MatrixCast
 
+
+universe u
+set_option autoImplicit false
+
 /-!
 # Integral and rational dependence of the membership matrix
 

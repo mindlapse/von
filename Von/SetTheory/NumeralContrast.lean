@@ -2,6 +2,8 @@ module
 
 public import Von.SetTheory.NumeralLattice
 
+set_option autoImplicit false
+
 /-!
 # The two numeral systems, compared by their set operations
 

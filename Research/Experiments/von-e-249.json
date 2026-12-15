@@ -1,0 +1,38 @@
+{
+ "max_weight": 6,
+ "lengths": [
+  3,
+  4,
+  5
+ ],
+ "families": 9288,
+ "cells": [
+  {
+   "h": 3,
+   "families": 216,
+   "violations": 0,
+   "identity_failures": 0,
+   "equality": 6
+  },
+  {
+   "h": 4,
+   "families": 1296,
+   "violations": 0,
+   "identity_failures": 0,
+   "equality": 6
+  },
+  {
+   "h": 5,
+   "families": 7776,
+   "violations": 0,
+   "identity_failures": 0,
+   "equality": 6
+  }
+ ],
+ "identity_failures": 0,
+ "newton_violations_at_k_eq_n_minus_1": 0,
+ "equivalence_mismatches": 0,
+ "equality_cases": 18,
+ "equality_nonuniform": 0,
+ "verdict": "cofactor identities hold and k=n-1 Newton holds everywhere; equal to k=1 Newton on cofactors family by family"
+}

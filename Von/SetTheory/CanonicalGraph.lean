@@ -9,6 +9,8 @@ module
 public import Von.SetTheory.TransitiveClosure
 public import Von.GraphTheory.Digraph
 
+set_option autoImplicit false
+
 @[expose] public section
 
 /-!

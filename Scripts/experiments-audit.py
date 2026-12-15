@@ -14,6 +14,7 @@ deliberately *not* part of `Scripts/gate.py`: the gate runs on every change and 
 minutes and belongs to periodic review.
 """
 import hashlib
+import re
 import json
 import pathlib
 import subprocess
@@ -40,6 +41,8 @@ def audit(script):
     problems = []
     if rc1 != 0:
         problems.append(f"exit {rc1}")
+    artefact = script.with_suffix(".json")
+    first = artefact.read_bytes() if artefact.exists() else None
     rc2, out2 = run(script)
     if rc2 != 0:
         problems.append(f"exit {rc2} on rerun")
@@ -48,7 +51,6 @@ def audit(script):
     deterministic = h1 == h2
     if not deterministic:
         problems.append(f"nondeterministic ({h1} vs {h2})")
-    artefact = script.with_suffix(".json")
     if not artefact.exists():
         problems.append("missing .json artefact")
     else:
@@ -61,6 +63,15 @@ def audit(script):
             # An artefact is evidence, not a data dump.  One script serialised a 600,000-element enumeration into a
             # 735 MB .json -- invisible until the tree was measured before a push.
             problems.append(f"oversized artefact ({size/1e6:.1f} MB): summarise instead of dumping")
+        # The artefact is evidence too, so it must be as reproducible as the stdout.  Two failure modes cost real time:
+        # an artefact that embeds a memory address (a serialised function repr, different every run) and one that is
+        # simply regenerated with different content while stdout stays stable.
+        second = artefact.read_bytes()
+        if first is not None and first != second:
+            problems.append("artefact not reproducible: its bytes differ between two runs")
+        text = second.decode("utf-8", "replace")
+        if "<function" in text or "<lambda>" in text or re.search(r"0x[0-9a-fA-F]{6,}", text):
+            problems.append("artefact contains a serialised object (memory address), not data")
     return deterministic, problems
 
 

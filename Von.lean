@@ -8,10 +8,12 @@ module
 public import Von.SetTheory.HF
 public import Von.Combinatorics.SigmaCard
 public import Von.Combinatorics.DoubleCount
+public import Von.Combinatorics.ChooseThree
 public import Von.Combinatorics.TwoRow
 public import Von.Combinatorics.Chain
 public import Von.Combinatorics.InitialSegment
 public import Von.Combinatorics.PowersetSum
+public import Von.Combinatorics.LayerCake
 public import Von.SetTheory.TransitiveClosure
 public import Von.SetTheory.EdgeCountCode
 public import Von.SetTheory.VNumCharacterisation
@@ -31,6 +33,7 @@ public import Von.SetTheory.FunctionSpace
 public import Von.Relations.Composition
 public import Von.Relations.WalkInterval
 public import Von.LinearAlgebra.WalkMatrix
+public import Von.LinearAlgebra.ChainMatrix
 public import Von.LinearAlgebra.MembershipMatrix
 public import Von.LinearAlgebra.Functorial
 public import Von.LinearAlgebra.MatrixEdgeCount
@@ -46,6 +49,29 @@ public import Von.Relations.Bipartite
 public import Von.LinearAlgebra.IntRatKernel
 public import Von.GraphTheory.LocallyFiniteHeight
 public import Von.GraphTheory.InternedTree
+public import Von.GraphTheory.HeightMono
+public import Von.GraphTheory.ChainFibre
+public import Von.GraphTheory.ChainFibreEdge
+public import Von.GraphTheory.NumeralFibre
+public import Von.GraphTheory.CodeSetBridge
+public import Von.GraphTheory.EdgeCountTransport
+public import Von.GraphTheory.SqueezeCode
+public import Von.GraphTheory.ProfileBound
+public import Von.GraphTheory.ChainLadder
+public import Von.GraphTheory.CodeLevel
+public import Von.GraphTheory.ProfileBoundConverse
+public import Von.GraphTheory.ProfileSlack
+public import Von.GraphTheory.ProfileStrict
+public import Von.GraphTheory.HeightRank
+public import Von.GraphTheory.DefectTransport
+public import Von.GraphTheory.SetSideDefect
+public import Von.GraphTheory.LevelFamily
+public import Von.Combinatorics.LevelGap
+public import Von.GraphTheory.LevelChain
+public import Von.GraphTheory.LevelFull
+public import Von.GraphTheory.LevelEdge
+public import Von.GraphTheory.LevelDeficit
+public import Von.GraphTheory.DefectFloor
 public import Von.Combinatorics.CrossPairsOnCodes
 
 /-!

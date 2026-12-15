@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en" data-theme="comb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Degrees balance: one edge, counted twice · Von</title>
+<meta name="description" content="Theorem · double counting, in its purest form">
+<link rel="stylesheet" href="../assets/style.css?v=1">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body class="theorem-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <button class="navtoggle" aria-expanded="false" aria-controls="sidebar">☰ <span>Menu</span></button>
+  <a class="brand" href="../index.html"><span class="brandmark">V</span> Von</a>
+  <div class="search">
+    <input id="q" type="search" placeholder="Search concepts and theorems…" aria-label="Search" autocomplete="off">
+    <div id="qres" class="qres" hidden></div>
+  </div>
+  <a class="repo" href="https://github.com/examesh/von" title="Source repository">repo ↗</a>
+</header>
+<div class="shell">
+  <aside id="sidebar" class="sidebar">
+    <nav><div class='navgroup'><div class='navtitle'>Start</div><ul>
+<li><a class='navlink' href='../index.html'>Overview</a></li>
+<li><a class='navlink' href='../start.html'>Guided tour</a></li>
+<li><a class='navlink' href='../map.html'>Concept map</a></li>
+<li><a class='navlink' href='../glossary.html'>Glossary</a></li>
+</ul></div>
+<div class='navgroup'><div class='navtitle'>Concepts</div><ul>
+<li><a class='navlink' href='../concepts/set.html'>Set</a></li>
+<li><a class='navlink' href='../concepts/membership.html'>Membership</a></li>
+<li><a class='navlink' href='../concepts/subset.html'>Subset</a></li>
+<li><a class='navlink' href='../concepts/union-intersection.html'>∪, ∩, ∖</a></li>
+<li><a class='navlink' href='../concepts/finite.html'>Finite</a></li>
+<li><a class='navlink' href='../concepts/hereditarily-finite.html'>Hereditarily finite</a></li>
+<li><a class='navlink' href='../concepts/function.html'>Functions</a></li>
+<li><a class='navlink' href='../concepts/well-founded.html'>Well-founded</a></li>
+<li><a class='navlink' href='../concepts/rank.html'>Rank</a></li>
+<li><a class='navlink' href='../concepts/ordinal.html'>Ordinal</a></li>
+<li><a class='navlink' href='../concepts/transitive-set.html'>Transitive set</a></li>
+<li><a class='navlink' href='../concepts/transitive-closure.html'>Transitive closure</a></li>
+<li><a class='navlink' href='../concepts/cardinality.html'>Cardinality</a></li>
+<li><a class='navlink' href='../concepts/binary.html'>Binary and bits</a></li>
+<li><a class='navlink' href='../concepts/ackermann-code.html'>Ackermann code</a></li>
+<li><a class='navlink' href='../concepts/tower.html'>Tower and log*</a></li>
+<li><a class='navlink' href='../concepts/numeral-von-neumann.html'>von Neumann numerals</a></li>
+<li><a class='navlink' href='../concepts/numeral-zermelo.html'>Zermelo numerals</a></li>
+<li><a class='navlink' href='../concepts/chain.html'>Chain</a></li>
+<li><a class='navlink' href='../concepts/graph.html'>Graph</a></li>
+<li><a class='navlink' href='../concepts/digraph.html'>Digraph and height</a></li>
+<li><a class='navlink' href='../concepts/membership-graph.html'>Membership graph</a></li>
+<li><a class='navlink' href='../concepts/path.html'>Path</a></li>
+<li><a class='navlink' href='../concepts/tree.html'>Tree</a></li>
+<li><a class='navlink' href='../concepts/clique.html'>Clique</a></li>
+<li><a class='navlink' href='../concepts/bipartite-graph.html'>Bipartite graph</a></li>
+<li><a class='navlink' href='../concepts/width.html'>Width</a></li>
+<li><a class='navlink' href='../concepts/level-profile.html'>Level profile</a></li>
+<li><a class='navlink' href='../concepts/walk.html'>Walk</a></li>
+<li><a class='navlink' href='../concepts/mostowski.html'>Mostowski collapse</a></li>
+<li><a class='navlink' href='../concepts/matrix.html'>Matrix</a></li>
+<li><a class='navlink' href='../concepts/nilpotent.html'>Nilpotent</a></li>
+<li><a class='navlink' href='../concepts/charpoly.html'>Characteristic polynomial</a></li>
+<li><a class='navlink' href='../concepts/matrix-rank.html'>Matrix rank</a></li>
+<li><a class='navlink' href='../concepts/minor.html'>Minors and cost</a></li>
+<li><a class='navlink' href='../concepts/double-counting.html'>Double counting</a></li>
+</ul></div>
+<div class='navgroup'><div class='navtitle'>Theorems</div>
+<div class='navsub'>Sets</div><ul>
+<li><a class='navlink' href='../theorems/relComp_invertible_iff_bijective.html'>Isomorphism ⟺ bijection</a></li>
+<li><a class='navlink' href='../theorems/memChain_iff.html'>Rank = longest chain</a></li>
+</ul>
+<div class='navsub'>Codes</div><ul>
+<li><a class='navlink' href='../theorems/enc_injective.html'>Code is injective</a></li>
+<li><a class='navlink' href='../theorems/subset_iff_land_eq.html'>⊆ is a bit test</a></li>
+<li><a class='navlink' href='../theorems/enc_union.html'>∪ is +</a></li>
+<li><a class='navlink' href='../theorems/EncTower_rank_tight.html'>Rank = log*</a></li>
+<li><a class='navlink' href='../theorems/enc_reflects_iff_isOrdinal.html'>Order reflection</a></li>
+</ul>
+<div class='navsub'>Graphs</div><ul>
+<li><a class='navlink' href='../theorems/edgeCount_squeeze.html'>The squeeze</a></li>
+<li><a class='navlink' href='../theorems/edgeCount_eq_iff_exists_chain.html'>Floor ⟺ Zermelo</a></li>
+<li><a class='navlink' href='../theorems/edgeCount_eq_choose_iff.html'>Ceiling ⟺ numerals</a></li>
+<li><a class='navlink' href='../theorems/edgeCount_mono.html'>E is monotone</a></li>
+<li><a class='navlink' href='../theorems/build_mem_iff_of_path.html'>Hamiltonian ⟹ set graph</a></li>
+<li><a class='navlink' href='../theorems/height_eq_rank.html'>height = rank</a></li>
+<li><a class='navlink' href='../theorems/mem_collapse.html'>Collapse ⟹ membership</a></li>
+</ul>
+<div class='navsub'>Matrices</div><ul>
+<li><a class='navlink' href='../theorems/code_kids.html'>Tree from a number</a></li>
+<li><a class='navlink' href='../theorems/exists_minor_realisation.html'>Every pattern realisable</a></li>
+<li><a class='navlink' href='../theorems/det_eq_zero_of_acyclic.html'>Acyclic ⟹ det 0</a></li>
+<li><a class='navlink' href='../theorems/pow_adjMatrix_eq_walkCount.html'>Powers count walks</a></li>
+<li><a class='navlink' href='../theorems/memMatrixTC_nilpotency_index.html'>Nilpotency = rank + 1</a></li>
+<li><a class='navlink' href='../theorems/charpoly_eq_of_iso.html'>charpoly is functorial</a></li>
+<li><a class='navlink' href='../theorems/rank_memMatrixTC_le.html'>rank ≤ width − 1</a></li>
+<li><a class='navlink' href='../theorems/chain_le_rank.html'>Chain ⟹ rank</a></li>
+<li><a class='navlink' href='../theorems/card_level_le_finrank_ker.html'>Nullity ≥ |level|</a></li>
+<li><a class='navlink' href='../theorems/exists_minor_realisation_cost.html'>Cost of a pattern</a></li>
+</ul>
+<div class='navsub'>Ordinals</div><ul>
+<li><a class='navlink' href='../theorems/transitive_vertices_iff_vNum.html'>Every vertex transitive</a></li>
+<li><a class='navlink' href='../theorems/vNum_union.html'>∪ on numerals</a></li>
+<li><a class='navlink' href='../theorems/chain_union_not_chain.html'>No operation on chain</a></li>
+</ul>
+<div class='navsub'>Counting</div><ul>
+<li><a class='navlink' href='../theorems/card_hfRankLt.html'>Counting a level</a></li>
+<li><a class='navlink' href='../theorems/card_incomparable_eq.html'>Gap = incomparable</a></li>
+<li><a class='navlink' href='../theorems/even_card_crossNonEdges.html'>Defect is even</a></li>
+<li><a class='navlink active' href='../theorems/sum_leftDeg_eq_sum_rightDeg.html'>Degrees balance</a></li>
+<li><a class='navlink' href='../theorems/card_elems_funs.html'>|T^S| = |T|^|S|</a></li>
+</ul>
+</div>
+<div class='navgroup'><div class='navtitle'>Reference</div><ul>
+<li><a class='navlink' href='../all-theorems.html'>All declarations</a></li>
+</ul></div></nav>
+    <div class="navfoot">Every statement on this site is copied from <code>Documentation/theorem-index.tsv</code>; every proof is in <code>Von/</code>.</div>
+  </aside>
+  <main id="main" class="main">
+    <nav class='crumbs'><a href='../index.html'>Overview</a><span class='sep'>/</span><a href='../map.html?theme=comb'>Counting</a><span class='sep'>/</span><span>Degrees balance: one edge, counted twice</span></nav>
+    <p class='kicker'>Theorem · double counting, in its purest form</p>
+    <div class='dechead'><h1>Degrees balance: one edge, counted twice</h1><div class='declname'><code>Von.sum_leftDeg_eq_sum_rightDeg</code> <a class='src' href="../../Von/Relations/Bipartite.lean#L113">Von/Relations/Bipartite.lean:113</a></div></div>
+<p class='lede'>In the bipartite graph of a relation, the sum of the left degrees equals the sum of the right degrees — both count the same set of pairs.</p>
+<section class='statement'><h2>The statement, as Lean has it</h2>
+<pre class='lean statement'><code>theorem sum_leftDeg_eq_sum_rightDeg (R : α → β → Prop) : ∑ a, leftDeg R a = ∑ b, rightDeg R b := by</code></pre>
+<div class='prose read'><p>Stated for an arbitrary <code>R : α → β → Prop</code> on finite types with decidable instances — no structure assumed. <code>leftDeg R a</code> and <code>rightDeg R b</code> are <code>Finset</code> cardinalities of the neighbour sets.</p></div>
+</section>
+<figure class='viz' data-viz='proofviz' data-args="{&quot;nodes&quot;: [{&quot;id&quot;: &quot;a1&quot;, &quot;label&quot;: &quot;a₁&quot;, &quot;rank&quot;: 1}, {&quot;id&quot;: &quot;a2&quot;, &quot;label&quot;: &quot;a₂&quot;, &quot;rank&quot;: 1}, {&quot;id&quot;: &quot;b1&quot;, &quot;label&quot;: &quot;b₁&quot;, &quot;rank&quot;: 0}, {&quot;id&quot;: &quot;b2&quot;, &quot;label&quot;: &quot;b₂&quot;, &quot;rank&quot;: 0}, {&quot;id&quot;: &quot;b3&quot;, &quot;label&quot;: &quot;b₃&quot;, &quot;rank&quot;: 0}], &quot;edges&quot;: [[&quot;a1&quot;, &quot;b1&quot;], [&quot;a1&quot;, &quot;b2&quot;], [&quot;a2&quot;, &quot;b2&quot;]], &quot;steps&quot;: [{&quot;hl&quot;: [&quot;a1&quot;, &quot;a2&quot;], &quot;cap&quot;: &quot;Count by rows: a₁ has 2, a₂ has 1 — total 3.&quot;}, {&quot;hl&quot;: [&quot;b1&quot;, &quot;b2&quot;, &quot;b3&quot;], &quot;cap&quot;: &quot;Count by columns: b₁ has 1, b₂ has 2, b₃ has 0 — total 3.&quot;}, {&quot;hl&quot;: [&quot;a1&quot;, &quot;a2&quot;, &quot;b1&quot;, &quot;b2&quot;, &quot;b3&quot;], &quot;cap&quot;: &quot;Not a coincidence: both sums are the number of arrows. Three arrows, counted two ways.&quot;}], &quot;caption&quot;: &quot;The identity is an equality because it is one set of pairs, summed by row and then by column. Everything about functions, injections and surjections here is a degree condition.&quot;}"><div class='viz-canvas' aria-live='polite'></div><figcaption class='viz-cap'>The identity is an equality because it is one set of pairs, summed by row and then by column. Everything about functions, injections and surjections here is a degree condition.</figcaption></figure>
+<div class='prose '><p>Every counting proof in this library is a version of this identity. The reason it deserves its own page is that it is the <em>only</em> argument: no cleverness, no estimates, just the observation that summing over rows and summing over columns count the same pairs.</p><div class='formula'>Σ_a leftDeg a = Σ_b rightDeg b</div><p>The library's value-add is that the special relation types become <strong>degree conditions</strong>, which turn statements about functions into inequalities about counts:</p><div class='formula'>functional  ⟺ ∀ a, leftDeg a = 1        (Von.functional_iff_leftDeg)</div><div class='formula'>injective   ⟺ ∀ b, rightDeg b ≤ 1       (Von.injective_iff_rightDeg_le_one)</div><div class='formula'>surjective  ⟺ ∀ b, 0 &lt; rightDeg b       (Von.surjective_iff_rightDeg_pos)</div><p>And then cardinality equality follows without ever constructing an inverse: if the relation is functional, injective and surjective, the left sum is <code>#α</code> and the right sum is <code>#β</code>, so they are equal (<code>Von.card_eq_of_bijective</code>).</p></div>
+<section class='walkthrough'><h2>Visual walkthrough of the proof</h2>
+<figure class='viz' data-viz='proofviz' data-args="{&quot;nodes&quot;: [{&quot;id&quot;: &quot;a&quot;, &quot;label&quot;: &quot;a&quot;, &quot;rank&quot;: 1}, {&quot;id&quot;: &quot;b1&quot;, &quot;label&quot;: &quot;b₁&quot;, &quot;rank&quot;: 0}, {&quot;id&quot;: &quot;b2&quot;, &quot;label&quot;: &quot;b₂&quot;, &quot;rank&quot;: 0}], &quot;edges&quot;: [[&quot;a&quot;, &quot;b1&quot;], [&quot;a&quot;, &quot;b2&quot;]], &quot;steps&quot;: [{&quot;hl&quot;: [&quot;a&quot;], &quot;cap&quot;: &quot;Summing out-degrees groups the edge set by its left endpoint.&quot;}, {&quot;hl&quot;: [&quot;b1&quot;, &quot;b2&quot;], &quot;cap&quot;: &quot;Summing in-degrees groups the same set by its right endpoint.&quot;}, {&quot;hl&quot;: [&quot;a&quot;, &quot;b1&quot;, &quot;b2&quot;], &quot;cap&quot;: &quot;Both equal #edges, so the two sums agree.&quot;}], &quot;layout&quot;: {}, &quot;caption&quot;: &quot;Click a numbered step to move the diagram to it.&quot;}"><div class='viz-canvas' aria-live='polite'></div><figcaption class='viz-cap'>Click a numbered step to move the diagram to it.</figcaption></figure>
+<ol class='stepper' data-stepper>
+<li class='step'><div class='stepnum'>1</div><div class='stepbody'><h3>Both sides are the cardinality of one edge set</h3><div class='prose '><p>Let <code>E</code> be the finset of pairs <code>(a, b)</code> with <code>R a b</code> — <code>Von.edgeFinset</code>. Summing <code>leftDeg</code> over <code>a</code> groups <code>E</code> by first coordinate; summing <code>rightDeg</code> over <code>b</code> groups it by second. Both are <code>&lt;#E</code> counted a different way round, so both equal <code>#E</code>.</p><div class='formula'>Σ_a #{b : R a b} = #E = Σ_b #{a : R a b}</div></div></div></li>
+<li class='step'><div class='stepnum'>2</div><div class='stepbody'><h3>The fibre-cardinality lemma does the grouping</h3><div class='prose '><p>The step that is not completely formal is "summing fibre sizes gives the size of the union", and it is <code>Von.sum_card_filter_eq_card_filter_product</code> — the double-counting identity that was written for this library because Mathlib had the pieces but not the assembled statement. With it, both sums collapse to <code>#E</code> and the theorem is a rewrite.</p></div></div></li>
+<li class='step'><div class='stepnum'>3</div><div class='stepbody'><h3>Read the relation dictionary off the identity</h3><div class='prose '><p>Now the degree conditions become arithmetic. A functional relation has every left degree 1, so the left sum is <code>#α</code>. An injective relation has every right degree at most 1; a surjective one has every right degree positive. Bijective = all three = both sums equal the two cardinalities:</p><div class='formula'>Fintype.card α = Fintype.card β</div><p>That is <code>Von.card_eq_of_bijective</code>, and its proof is <em>not</em> a second bijection argument — it is this identity, computed twice. Having two independent routes to a familiar fact is what makes it reusable where the inverse is awkward to write down.</p></div></div></li>
+</ol>
+<div class='prose idea'><p><strong>Where it is used.</strong> The degree dictionary is the finite-relation toolbox: <code>Von.card_eq_of_bijective</code> gives cardinality transport without an inverse, and the same degree identities underpin the category layer's <code>|Aut S| = |S|!</code> (<code>Von.card_aut</code>), where counting invertible graphs is exactly counting bijections.</p></div>
+</section>
+<section class='related'><h2>The proof uses</h2><ul class='linklist'><li><code>leftDeg</code> <a class='src' href='../../Von/Relations/Bipartite.lean#L86'>Von/Relations/Bipartite.lean:86</a></li><li><code>rightDeg</code> <a class='src' href='../../Von/Relations/Bipartite.lean#L89'>Von/Relations/Bipartite.lean:89</a></li><li><code>edgeFinset</code> <a class='src' href='../../Von/Relations/Bipartite.lean#L59'>Von/Relations/Bipartite.lean:59</a></li><li><code>sum_card_filter_eq_card_filter_product</code> <a class='src' href='../../Von/Combinatorics/DoubleCount.lean#L30'>Von/Combinatorics/DoubleCount.lean:30</a></li><li><code>functional_iff_leftDeg</code> <a class='src' href='../../Von/Relations/Bipartite.lean#L121'>Von/Relations/Bipartite.lean:121</a></li><li><code>injective_iff_rightDeg_le_one</code> <a class='src' href='../../Von/Relations/Bipartite.lean#L147'>Von/Relations/Bipartite.lean:147</a></li><li><code>surjective_iff_rightDeg_pos</code> <a class='src' href='../../Von/Relations/Bipartite.lean#L161'>Von/Relations/Bipartite.lean:161</a></li><li><code>card_eq_of_bijective</code> <a class='src' href='../../Von/Relations/Bipartite.lean#L176'>Von/Relations/Bipartite.lean:176</a></li></ul></section>
+<section class='related'><h2>Concepts in play</h2><ul class='linklist row'><li><a class='xref' href='../concepts/bipartite-graph.html'>Bipartite graph</a></li><li><a class='xref' href='../concepts/double-counting.html'>Double counting</a></li><li><a class='xref' href='../concepts/cardinality.html'>Cardinality</a></li><li><a class='xref' href='../concepts/function.html'>Function, injective, bijective</a></li></ul></section>
+<p class='paperref'>Reported in <code>VON-P-004</code> — see <a href='../../Papers/Index.md'>Papers/Index.md</a>.</p>
+    <nav class='pagerbar'><a class='pager prev' href='even_card_crossNonEdges.html'><span>Previous</span>Cross-level incomparability comes in pairs</a><a class='pager next' href='card_elems_funs.html'><span>Next</span>The exponential row: |T^S| = |T|^|S|</a></nav>
+  </main>
+</div>
+<script type="application/json" id="search-index">[{"t": "Binary and bitwise operations", "u": "../concepts/binary.html", "k": "concept"}, {"t": "The Ackermann code", "u": "../concepts/ackermann-code.html", "k": "concept"}, {"t": "The tower of twos, and log*", "u": "../concepts/tower.html", "k": "concept"}, {"t": "The von Neumann numerals", "u": "../concepts/numeral-von-neumann.html", "k": "concept"}, {"t": "The Zermelo numerals", "u": "../concepts/numeral-zermelo.html", "k": "concept"}, {"t": "Chain (total order)", "u": "../concepts/chain.html", "k": "concept"}, {"t": "Tree", "u": "../concepts/tree.html", "k": "concept"}, {"t": "Bipartite graph", "u": "../concepts/bipartite-graph.html", "k": "concept"}, {"t": "Graph", "u": "../concepts/graph.html", "k": "concept"}, {"t": "Directed graph, extensionality, height", "u": "../concepts/digraph.html", "k": "concept"}, {"t": "The membership graph", "u": "../concepts/membership-graph.html", "k": "concept"}, {"t": "Path and Hamiltonian path", "u": "../concepts/path.html", "k": "concept"}, {"t": "Clique and comparability", "u": "../concepts/clique.html", "k": "concept"}, {"t": "Width", "u": "../concepts/width.html", "k": "concept"}, {"t": "Level profile", "u": "../concepts/level-profile.html", "k": "concept"}, {"t": "Walk", "u": "../concepts/walk.html", "k": "concept"}, {"t": "Matrix", "u": "../concepts/matrix.html", "k": "concept"}, {"t": "Nilpotent matrix", "u": "../concepts/nilpotent.html", "k": "concept"}, {"t": "Characteristic polynomial", "u": "../concepts/charpoly.html", "k": "concept"}, {"t": "Matrix rank (and why it is not the set's rank)", "u": "../concepts/matrix-rank.html", "k": "concept"}, {"t": "Minor, determinant, and representation cost", "u": "../concepts/minor.html", "k": "concept"}, {"t": "Double counting", "u": "../concepts/double-counting.html", "k": "concept"}, {"t": "Function, injective, bijective", "u": "../concepts/function.html", "k": "concept"}, {"t": "Well-founded relation", "u": "../concepts/well-founded.html", "k": "concept"}, {"t": "Rank", "u": "../concepts/rank.html", "k": "concept"}, {"t": "Ordinal", "u": "../concepts/ordinal.html", "k": "concept"}, {"t": "Transitive set", "u": "../concepts/transitive-set.html", "k": "concept"}, {"t": "Transitive closure", "u": "../concepts/transitive-closure.html", "k": "concept"}, {"t": "Cardinality", "u": "../concepts/cardinality.html", "k": "concept"}, {"t": "Mostowski collapse", "u": "../concepts/mostowski.html", "k": "concept"}, {"t": "Set", "u": "../concepts/set.html", "k": "concept"}, {"t": "Membership and extensionality", "u": "../concepts/membership.html", "k": "concept"}, {"t": "Subset and inclusion", "u": "../concepts/subset.html", "k": "concept"}, {"t": "Union, intersection, difference", "u": "../concepts/union-intersection.html", "k": "concept"}, {"t": "Finite", "u": "../concepts/finite.html", "k": "concept"}, {"t": "Hereditarily finite set", "u": "../concepts/hereditarily-finite.html", "k": "concept"}, {"t": "No two sets share a code", "u": "../theorems/enc_injective.html", "k": "theorem"}, {"t": "Inclusion is bitwise containment", "u": "../theorems/subset_iff_land_eq.html", "k": "theorem"}, {"t": "Disjoint union is addition", "u": "../theorems/enc_union.html", "k": "theorem"}, {"t": "Rank is the iterated logarithm of the code, sharply", "u": "../theorems/EncTower_rank_tight.html", "k": "theorem"}, {"t": "Exactly T r sets below rank r", "u": "../theorems/card_hfRankLt.html", "k": "theorem"}, {"t": "Every set's picture is squeezed between two formulas", "u": "../theorems/edgeCount_squeeze.html", "k": "theorem"}, {"t": "The floor is exactly the Zermelo numerals", "u": "../theorems/edgeCount_eq_iff_exists_chain.html", "k": "theorem"}, {"t": "The ceiling is exactly the von Neumann numerals", "u": "../theorems/edgeCount_eq_choose_iff.html", "k": "theorem"}, {"t": "The gap is half the incomparable pairs", "u": "../theorems/card_incomparable_eq.html", "k": "theorem"}, {"t": "Cross-level incomparability comes in pairs", "u": "../theorems/even_card_crossNonEdges.html", "k": "theorem"}, {"t": "Adding members never removes arrows", "u": "../theorems/edgeCount_mono.html", "k": "theorem"}, {"t": "A tree is recoverable from one number", "u": "../theorems/code_kids.html", "k": "theorem"}, {"t": "Every 0/1 pattern is a membership pattern", "u": "../theorems/exists_minor_realisation.html", "k": "theorem"}, {"t": "An acyclic matrix has zero determinant", "u": "../theorems/det_eq_zero_of_acyclic.html", "k": "theorem"}, {"t": "Degrees balance: one edge, counted twice", "u": "../theorems/sum_leftDeg_eq_sum_rightDeg.html", "k": "theorem"}, {"t": "The exponential row: |T^S| = |T|^|S|", "u": "../theorems/card_elems_funs.html", "k": "theorem"}, {"t": "Invertible under composition ⟺ bijective", "u": "../theorems/relComp_invertible_iff_bijective.html", "k": "theorem"}, {"t": "Matrix powers count walks", "u": "../theorems/pow_adjMatrix_eq_walkCount.html", "k": "theorem"}, {"t": "The nilpotency index is the set's rank plus one", "u": "../theorems/memMatrixTC_nilpotency_index.html", "k": "theorem"}, {"t": "Isomorphic pictures have the same characteristic polynomial", "u": "../theorems/charpoly_eq_of_iso.html", "k": "theorem"}, {"t": "The matrix rank is at most width − 1", "u": "../theorems/rank_memMatrixTC_le.html", "k": "theorem"}, {"t": "A chain is a certificate of matrix rank", "u": "../theorems/chain_le_rank.html", "k": "theorem"}, {"t": "A repeated level forces kernel dimension", "u": "../theorems/card_level_le_finrank_ker.html", "k": "theorem"}, {"t": "Along a path, adjacency becomes membership", "u": "../theorems/build_mem_iff_of_path.html", "k": "theorem"}, {"t": "Every pattern is hosted cheaply: k ≤ cost ≤ 2k+1", "u": "../theorems/exists_minor_realisation_cost.html", "k": "theorem"}, {"t": "Rank is the length of the longest membership chain", "u": "../theorems/memChain_iff.html", "k": "theorem"}, {"t": "The picture's height is the set's rank", "u": "../theorems/height_eq_rank.html", "k": "theorem"}, {"t": "Membership in a collapse is the edge relation", "u": "../theorems/mem_collapse.html", "k": "theorem"}, {"t": "When the numeric order means inclusion", "u": "../theorems/enc_reflects_iff_isOrdinal.html", "k": "theorem"}, {"t": "Three faces of the von Neumann numerals", "u": "../theorems/transitive_vertices_iff_vNum.html", "k": "theorem"}, {"t": "Union of numerals is the larger one", "u": "../theorems/vNum_union.html", "k": "theorem"}, {"t": "The Zermelo numerals support no binary operation", "u": "../theorems/chain_union_not_chain.html", "k": "theorem"}]</script>
+<script src="../assets/diagrams.js?v=1"></script>
+<script src="../assets/site.js?v=1"></script>
+</body>
+</html>

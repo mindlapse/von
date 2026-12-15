@@ -1,0 +1,92 @@
+{
+ "experiment": "von-e-283",
+ "question": "what are the k=3 uniqueness equations, and what do they force?",
+ "k": 3,
+ "n": 6,
+ "identity": "D_3 = 2*Q_0 + Q_1 + Q_2  (leading coefficient catalan(2) = 2)",
+ "identity_checks": 3,
+ "identity_holds": 3,
+ "identity_all_hold": true,
+ "table": [
+  {
+   "weight": "x+1",
+   "D3": 314825,
+   "Q0": 11124,
+   "Q1": 177328,
+   "Q2": 115249,
+   "2Q0_plus_Q1_plus_Q2": 314825,
+   "identity_holds": true
+  },
+  {
+   "weight": "2x+1",
+   "D3": 10910480,
+   "Q0": 328644,
+   "Q1": 5963248,
+   "Q2": 4289944,
+   "2Q0_plus_Q1_plus_Q2": 10910480,
+   "identity_holds": true
+  },
+  {
+   "weight": "3x+1",
+   "D3": 99082305,
+   "Q0": 2751624,
+   "Q1": 53344008,
+   "Q2": 40235049,
+   "2Q0_plus_Q1_plus_Q2": 99082305,
+   "identity_holds": true
+  }
+ ],
+ "determinant_candidates": [
+  {
+   "weights": "x+1, 2x+1, x^2+1",
+   "det": "311697726254197920",
+   "nonzero": true
+  },
+  {
+   "weights": "x+1, x^2+1, x^3+1",
+   "det": "153375795897665929585920",
+   "nonzero": true
+  },
+  {
+   "weights": "x+1, 2x+1, 3x+1",
+   "det": "1152471623940000",
+   "nonzero": true
+  },
+  {
+   "weights": "x+1, x^2+1, 2^x+1",
+   "det": "-11881267063301867400",
+   "nonzero": true
+  }
+ ],
+ "chosen_weights": "x+1, 2x+1, 3x+1",
+ "det": "1152471623940000",
+ "det_nonzero": true,
+ "solution": [
+  "2",
+  "1",
+  "1"
+ ],
+ "solution_expected": [
+  "2",
+  "1",
+  "1"
+ ],
+ "solution_matches_catalan": true,
+ "linear_combination_multipliers": [
+  [
+   11088768423600,
+   -986957191080,
+   73468820880
+  ],
+  [
+   -1418694574500,
+   130452770700,
+   -9845444700
+  ],
+  [
+   1122571850400,
+   -105458764320,
+   8057387520
+  ]
+ ]
+}

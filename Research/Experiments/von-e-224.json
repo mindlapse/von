@@ -1,0 +1,188 @@
+{
+  "exact_blocks": {
+    "1": {
+      "block": "EncTower 2",
+      "block_digits": 1,
+      "kind": "exact",
+      "peak_at_h_minus_one": false,
+      "peak_rung": 1,
+      "peak_share": 0.0,
+      "rows": [
+        {
+          "census_digits": 1,
+          "rung": 1,
+          "share": 0.0
+        }
+      ],
+      "rung1_share": 0.0
+    },
+    "2": {
+      "block": "EncTower 3",
+      "block_digits": 1,
+      "kind": "exact",
+      "peak_at_h_minus_one": true,
+      "peak_rung": 1,
+      "peak_share": 0.2,
+      "rows": [
+        {
+          "census_digits": 1,
+          "rung": 1,
+          "share": 0.2
+        },
+        {
+          "census_digits": 1,
+          "rung": 2,
+          "share": 0.0
+        }
+      ],
+      "rung1_share": 0.2
+    },
+    "3": {
+      "block": "EncTower 4",
+      "block_digits": 2,
+      "kind": "exact",
+      "peak_at_h_minus_one": true,
+      "peak_rung": 2,
+      "peak_share": 0.4838709677419355,
+      "rows": [
+        {
+          "census_digits": 2,
+          "rung": 1,
+          "share": 0.39622641509433965
+        },
+        {
+          "census_digits": 2,
+          "rung": 2,
+          "share": 0.4838709677419355
+        },
+        {
+          "census_digits": 2,
+          "rung": 3,
+          "share": 0.3333333333333333
+        }
+      ],
+      "rung1_share": 0.39622641509433965
+    },
+    "4": {
+      "block": "EncTower 5",
+      "block_digits": 5,
+      "kind": "exact",
+      "peak_at_h_minus_one": true,
+      "peak_rung": 3,
+      "peak_share": 0.7418739894797581,
+      "rows": [
+        {
+          "census_digits": 7,
+          "rung": 1,
+          "share": 0.49990318331357253
+        },
+        {
+          "census_digits": 7,
+          "rung": 2,
+          "share": 0.6980448779049375
+        },
+        {
+          "census_digits": 7,
+          "rung": 3,
+          "share": 0.7418739894797581
+        },
+        {
+          "census_digits": 7,
+          "rung": 4,
+          "share": 0.6665852665852666
+        }
+      ],
+      "rung1_share": 0.49990318331357253
+    },
+    "5": {
+      "block": "EncTower 6",
+      "block_digits": 19729,
+      "kind": "exact",
+      "peak_at_h_minus_one": true,
+      "peak_rung": 4,
+      "peak_share": 0.8709369947398791,
+      "rows": [
+        {
+          "census_digits": 19734,
+          "rung": 1,
+          "share": 0.5
+        },
+        {
+          "census_digits": 19735,
+          "rung": 2,
+          "share": 0.7499515916567863
+        },
+        {
+          "census_digits": 19735,
+          "rung": 3,
+          "share": 0.8490224389524688
+        },
+        {
+          "census_digits": 19735,
+          "rung": 4,
+          "share": 0.8709369947398791
+        },
+        {
+          "census_digits": 19735,
+          "rung": 5,
+          "share": 0.8332926332926333
+        }
+      ],
+      "rung1_share": 0.5
+    }
+  },
+  "h6_limit": {
+    "block": "EncTower 7 = 2^(2^65536), not representable",
+    "kind": "dominant-block limit (exact; finite corrections < 1e-19000)",
+    "peak_at_h_minus_one": true,
+    "peak_rung": 5,
+    "peak_share": 0.9354684973699395,
+    "rows": [
+      {
+        "lc": null,
+        "rung": 1,
+        "share": 0.5
+      },
+      {
+        "lc": null,
+        "rung": 2,
+        "share": 0.75
+      },
+      {
+        "lc": null,
+        "rung": 3,
+        "share": 0.8749757958283931
+      },
+      {
+        "lc": null,
+        "rung": 4,
+        "share": 0.9245112194762344
+      },
+      {
+        "lc": null,
+        "rung": 5,
+        "share": 0.9354684973699395
+      },
+      {
+        "lc": null,
+        "rung": 6,
+        "share": 0.9166463166463167
+      }
+    ],
+    "rung1_share": 0.5
+  },
+  "peak_series": [
+    0.2,
+    0.4838709677419355,
+    0.7418739894797581,
+    0.8709369947398791,
+    0.9354684973699395
+  ],
+  "verdict": {
+    "h6_is_a_limit_not_exact": true,
+    "note": "h<=5 exact; h=6 is the dominant-block limit because EncTower 7 is unrepresentable.",
+    "peak_at_h_minus_one_every_h": true,
+    "peak_strictly_increasing": true,
+    "rung1_share_reaches_half": true
+  }
+}

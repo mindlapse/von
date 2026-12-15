@@ -3,6 +3,8 @@ module
 public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 public import Mathlib.LinearAlgebra.Dimension.Finrank
 
+set_option autoImplicit false
+
 /-!
 # Zero-one vectors in a subspace: at most `2^r`
 
@@ -26,9 +28,9 @@ namespace Von
 variable {ι : Type*} [Fintype ι] [DecidableEq ι]
 
 /-- The coordinate functional as a linear map on `Fin n → ℚ`. -/
-noncomputable def coord (j : ι) : (ι → ℚ) →ₗ[ℚ] ℚ := LinearMap.proj j
+@[expose] public noncomputable def coord (j : ι) : (ι → ℚ) →ₗ[ℚ] ℚ := LinearMap.proj j
 
-@[simp] theorem coord_apply (j : ι) (v : ι → ℚ) : coord j v = v j := rfl
+@[simp] public theorem coord_apply (j : ι) (v : ι → ℚ) : coord j v = v j := rfl
 
 /-- **Projection lemma.** A subspace of `ℚ^ι`, `ι` finite, with `finrank ≤ r`, is injectively projected onto at most `r` coordinates. -/
 public theorem exists_coord_inj :

@@ -1,0 +1,54 @@
+{
+  "experiment": "von-e-251",
+  "question": "does the reciprocal-sum drop criterion characterise anything but the top rung?",
+  "parameters": {
+    "max_weight": 6,
+    "max_height": 5,
+    "families": 9324
+  },
+  "top_rung": {
+    "checked": 44784,
+    "violations": 0,
+    "verdict": "holds",
+    "reason": "e_m * recipSum = e_{m-1} (VON-C-000555), so the two sides are one inequality scaled"
+  },
+  "interior_rungs": {
+    "checked": 35460,
+    "violations": 15711,
+    "verdict": "criterion is top-rung-only",
+    "violation_rate": 0.443063
+  },
+  "per_height": {
+    "2": {
+      "interior_checked": 36,
+      "interior_violations": 6,
+      "violation_rate": 0.166667
+    },
+    "3": {
+      "interior_checked": 432,
+      "interior_violations": 107,
+      "violation_rate": 0.247685
+    },
+    "4": {
+      "interior_checked": 3888,
+      "interior_violations": 1383,
+      "violation_rate": 0.35571
+    },
+    "5": {
+      "interior_checked": 31104,
+      "interior_violations": 14215,
+      "violation_rate": 0.457015
+    }
+  },
+  "smallest_interior_witness": {
+    "height": 2,
+    "weights": [
+      1,
+      1
+    ],
+    "k": 0,
+    "e_k": 1,
+    "e_k_plus_1": 2,
+    "recip_sum_to_k": "1"
+  }
+}

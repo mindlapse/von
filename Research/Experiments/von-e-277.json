@@ -1,0 +1,31 @@
+{
+  "experiment": "von-e-277",
+  "question": "is -000609 lemma 5 expressible as a finite sum of mShape terms (overlap as index, not parameter)?",
+  "identity": "e_p * e_q = sum_{s=0}^{min p q} C(p+q-2s, p-s) * m_{2^s 1^{p+q-2s}}",
+  "reindexing_claim": "pairs (A,B) with given (A\u2229B, A\u25b3B) number exactly C(|A\u25b3B|, p-|A\u2229B|)",
+  "range": {
+    "n": [
+      3,
+      6
+    ],
+    "p,q": [
+      0,
+      3
+    ]
+  },
+  "weights": "w[x] = 3 + 7x + x^2 (deterministic, distinct)",
+  "identity_checks": 64,
+  "identity_failures": [],
+  "nonzero_cases": 64,
+  "reindex_checks": 1437,
+  "reindex_failures": [],
+  "nonzero_sample": {
+    "n": 3,
+    "p": 0,
+    "q": 0,
+    "value": 1
+  },
+  "range_extension_disagreements": 0,
+  "verdict": "PASS",
+  "note": "reindex_checks counts (tally cell) comparisons, not (p,q,n) triples, so it is larger than identity_checks; every cell is a separate test of the (A,B) -> (A\u2229B, A\u25b3B, A\u2216B) reindexing. A PASS on both means the overlap is carried by the summation index and mShape needs no new parameter."
+}

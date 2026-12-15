@@ -1,0 +1,44 @@
+{
+  "claims": {
+    "sigma_at_least_one_from_m2": true,
+    "sigma_bounded_by_three": true,
+    "jump_condition_holds_with_tower_slack": true
+  },
+  "witnesses": {
+    "sigma_m": {
+      "0": "0",
+      "1": "1",
+      "2": "2",
+      "3": "5/2",
+      "4": "31/12",
+      "5": "169261/65520"
+    },
+    "sigma_5_float": 2.5833485958485958,
+    "least_integer_C_for_reachable_m": 3,
+    "note_C3_forces_tail_below": "3 - sigma_5 = 27299/65520",
+    "jump_condition": [
+      {
+        "k": 2,
+        "P": 24,
+        "lhs": 5208,
+        "rhs_bit_length": 65536,
+        "holds": true,
+        "rhs_over_lhs_bits": 65523
+      },
+      {
+        "k": 3,
+        "P": 1572480,
+        "lhs_digits": 14,
+        "rhs": "w_6 - w_5 = 2^(2^65536) - 2^65536",
+        "holds": true,
+        "note": "rhs has 2^65536 bits, lhs has about 20 digits"
+      }
+    ]
+  },
+  "notes": [
+    "sigma_5 = 169261/65520 = 2.5833485958..., so C = 3 leaves a margin of 0.4166 for the entire tail. Since 1/w_5 < 2^-65535, the tail is far below that margin; what is missing is a Lean proof, not a quantity.",
+    "The (H2) comparison is not a close call: at k=3 the left side has roughly 20 decimal digits while the right side is 2^(2^65536). This is why the tower's growth, not any delicate estimate, is what makes the arc work.",
+    "w_5 = 2^65536 - 65536 is representable exactly in Python (about 20k decimal digits) and is used directly for k=2. w_6 is not, so k=3 is compared symbolically.",
+    "Bit lengths are stored rather than the integers themselves: `w_5 - w_4` has 65536 bits and about 19729 decimal digits, past the 4300-digit limit `json` places on integer rendering. The first version of this experiment stored the integer and the artefact could not be written at all."
+  ]
+}

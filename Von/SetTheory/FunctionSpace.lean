@@ -3,6 +3,8 @@ module
 public import Mathlib.Tactic
 public import Von.SetTheory.Ackermann
 
+set_option autoImplicit false
+
 /-!
 # The exponential row: `|T ^ S| = |T| ^ |S|`
 

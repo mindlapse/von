@@ -1,0 +1,52 @@
+{
+  "experiment": "von-e-275",
+  "question": "does the pair reindexing hold in the psc-2 (unordered-pair) form?",
+  "identity": "sum_{P in psc 2 s} sum_{T in psc i (s\\P)} f P T = sum_{U in psc (i+2) s} sum_{P in psc 2 U} f P (U\\P)",
+  "range": {
+    "n": [
+      3,
+      7
+    ],
+    "i": [
+      0,
+      3
+    ]
+  },
+  "checks": 20,
+  "failures": [],
+  "nonzero_cases": 17,
+  "zero_cases": 3,
+  "nonzero_sample": {
+    "n": 3,
+    "i": 0,
+    "value": 6159
+  },
+  "i_zero_cases": [
+    {
+      "n": 2,
+      "agrees": true
+    },
+    {
+      "n": 3,
+      "agrees": true
+    },
+    {
+      "n": 4,
+      "agrees": true
+    },
+    {
+      "n": 5,
+      "agrees": true
+    },
+    {
+      "n": 6,
+      "agrees": true
+    },
+    {
+      "n": 7,
+      "agrees": true
+    }
+  ],
+  "verdict": "PASS",
+  "note": "At i = 0 both sides collapse to a sum over psc 2 s with psc 2 U a singleton, so the i = 0 cases are a built-in sanity check that the statement is the right shape rather than merely true. nonzero_cases > 0 shows it is not 0 = 0."
+}

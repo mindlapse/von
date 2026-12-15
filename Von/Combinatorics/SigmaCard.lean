@@ -3,6 +3,8 @@ module
 public import Mathlib.Data.Finset.Sigma
 public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
+set_option autoImplicit false
+
 /-!
 # The cardinality of a sigma-type Finset
 

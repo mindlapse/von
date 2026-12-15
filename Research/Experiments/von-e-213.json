@@ -1,0 +1,72 @@
+{
+ "experiment": "von-e-213",
+ "question": "is the linearity of the deficit the same as 'no elbow' \u2014 a node both above an omission and below one?",
+ "claim (E2)": "at rung 2, D = P exactly when no node is the top of one omitted pair and the bottom of another",
+ "profile": [
+  1,
+  1,
+  2,
+  1,
+  1
+ ],
+ "families": 768,
+ "rows": [
+  {
+   "rung": 1,
+   "families": 768,
+   "no_elbow": 336,
+   "conjecture_agrees": 336,
+   "conjecture_disagrees": 432,
+   "first_disagreement": {
+    "rung": 1,
+    "D": 9,
+    "P": 9,
+    "elbows": 2,
+    "linear": true
+   }
+  },
+  {
+   "rung": 2,
+   "families": 768,
+   "no_elbow": 336,
+   "conjecture_agrees": 768,
+   "conjecture_disagrees": 0,
+   "first_disagreement": null
+  },
+  {
+   "rung": 3,
+   "families": 768,
+   "no_elbow": 336,
+   "conjecture_agrees": 592,
+   "conjecture_disagrees": 176,
+   "first_disagreement": {
+    "rung": 3,
+    "D": 5,
+    "P": 5,
+    "elbows": 2,
+    "linear": true
+   }
+  },
+  {
+   "rung": 4,
+   "families": 768,
+   "no_elbow": 336,
+   "conjecture_agrees": 336,
+   "conjecture_disagrees": 432,
+   "first_disagreement": {
+    "rung": 4,
+    "D": 1,
+    "P": 1,
+    "elbows": 2,
+    "linear": true
+   }
+  }
+ ],
+ "first_non_elbow_disagreement": {
+  "rung": 1,
+  "D": 9,
+  "P": 9,
+  "elbows": 2,
+  "linear": true
+ }
+}

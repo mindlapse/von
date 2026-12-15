@@ -8,6 +8,10 @@ module
 public import Von.SetTheory.HF
 public import Mathlib.SetTheory.Lists
 
+
+universe u
+set_option autoImplicit false
+
 @[expose] public section
 
 /-!

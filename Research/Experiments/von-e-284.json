@@ -1,0 +1,279 @@
+{
+  "N_range": "k+2 .. 10",
+  "all_ones_failures": [
+    {
+      "N": 4,
+      "identity": "x1_recorded_NEGATIVE_CONTROL",
+      "k": 2
+    },
+    {
+      "N": 5,
+      "identity": "x1_recorded_NEGATIVE_CONTROL",
+      "k": 2
+    },
+    {
+      "N": 6,
+      "identity": "x1_recorded_NEGATIVE_CONTROL",
+      "k": 2
+    },
+    {
+      "N": 7,
+      "identity": "x1_recorded_NEGATIVE_CONTROL",
+      "k": 2
+    },
+    {
+      "N": 7,
+      "identity": "pair_sq_unordered_NEGATIVE_CONTROL",
+      "k": 2
+    },
+    {
+      "N": 8,
+      "identity": "x1_recorded_NEGATIVE_CONTROL",
+      "k": 2
+    },
+    {
+      "N": 8,
+      "identity": "pair_sq_unordered_NEGATIVE_CONTROL",
+      "k": 2
+    },
+    {
+      "N": 9,
+      "identity": "x1_recorded_NEGATIVE_CONTROL",
+      "k": 2
+    },
+    {
+      "N": 9,
+      "identity": "pair_sq_unordered_NEGATIVE_CONTROL",
+      "k": 2
+    },
+    {
+      "N": 10,
+      "identity": "x1_recorded_NEGATIVE_CONTROL",
+      "k": 2
+    },
+    {
+      "N": 10,
+      "identity": "pair_sq_unordered_NEGATIVE_CONTROL",
+      "k": 2
+    },
+    {
+      "N": 5,
+      "identity": "x1_recorded_NEGATIVE_CONTROL",
+      "k": 3
+    },
+    {
+      "N": 6,
+      "identity": "x1_recorded_NEGATIVE_CONTROL",
+      "k": 3
+    },
+    {
+      "N": 7,
+      "identity": "x1_recorded_NEGATIVE_CONTROL",
+      "k": 3
+    },
+    {
+      "N": 8,
+      "identity": "x1_recorded_NEGATIVE_CONTROL",
+      "k": 3
+    },
+    {
+      "N": 9,
+      "identity": "x1_recorded_NEGATIVE_CONTROL",
+      "k": 3
+    },
+    {
+      "N": 9,
+      "identity": "pair_sq_unordered_NEGATIVE_CONTROL",
+      "k": 3
+    },
+    {
+      "N": 10,
+      "identity": "x1_recorded_NEGATIVE_CONTROL",
+      "k": 3
+    },
+    {
+      "N": 10,
+      "identity": "pair_sq_unordered_NEGATIVE_CONTROL",
+      "k": 3
+    },
+    {
+      "N": 6,
+      "identity": "x1_recorded_NEGATIVE_CONTROL",
+      "k": 4
+    }
+  ],
+  "experiment": "von-e-284",
+  "identities_failing": [
+    "x1_recorded_NEGATIVE_CONTROL",
+    "pair_sq_unordered_NEGATIVE_CONTROL"
+  ],
+  "identities_holding_at_every_test": [
+    "capstone",
+    "x1_fitted",
+    "cond_one",
+    "cond_two",
+    "cond_three",
+    "lemma_five",
+    "lemma4",
+    "pair_mul",
+    "pair_sq"
+  ],
+  "k_range": [
+    2,
+    6
+  ],
+  "negative_control_failed_as_required": true,
+  "per_identity": {
+    "capstone": {
+      "failures": 0,
+      "failures_by_vector": {},
+      "first_failures": [],
+      "tests": 150
+    },
+    "cond_one": {
+      "failures": 0,
+      "failures_by_vector": {},
+      "first_failures": [],
+      "tests": 150
+    },
+    "cond_three": {
+      "failures": 0,
+      "failures_by_vector": {},
+      "first_failures": [],
+      "tests": 150
+    },
+    "cond_two": {
+      "failures": 0,
+      "failures_by_vector": {},
+      "first_failures": [],
+      "tests": 150
+    },
+    "lemma4": {
+      "failures": 0,
+      "failures_by_vector": {},
+      "first_failures": [],
+      "tests": 150
+    },
+    "lemma_five": {
+      "failures": 0,
+      "failures_by_vector": {},
+      "first_failures": [],
+      "tests": 150
+    },
+    "pair_mul": {
+      "failures": 0,
+      "failures_by_vector": {},
+      "first_failures": [],
+      "tests": 150
+    },
+    "pair_sq": {
+      "failures": 0,
+      "failures_by_vector": {},
+      "first_failures": [],
+      "tests": 150
+    },
+    "pair_sq_unordered_NEGATIVE_CONTROL": {
+      "failures": 30,
+      "failures_by_vector": {
+        "arith": 6,
+        "ones": 6,
+        "pow2": 6,
+        "random": 6,
+        "two_vals": 6
+      },
+      "first_failures": [
+        {
+          "N": 7,
+          "k": 2,
+          "lhs": "210",
+          "rhs": "420",
+          "vector": "ones"
+        },
+        {
+          "N": 7,
+          "k": 2,
+          "lhs": "86304",
+          "rhs": "407232",
+          "vector": "two_vals"
+        },
+        {
+          "N": 7,
+          "k": 2,
+          "lhs": "42842113200",
+          "rhs": "394500414000",
+          "vector": "arith"
+        }
+      ],
+      "tests": 150
+    },
+    "x1_fitted": {
+      "failures": 0,
+      "failures_by_vector": {},
+      "first_failures": [],
+      "tests": 150
+    },
+    "x1_recorded_NEGATIVE_CONTROL": {
+      "failures": 137,
+      "failures_by_vector": {
+        "arith": 25,
+        "ones": 25,
+        "pow2": 25,
+        "random": 25,
+        "sparse": 12,
+        "two_vals": 25
+      },
+      "first_failures": [
+        {
+          "N": 4,
+          "k": 2,
+          "lhs": "0",
+          "rhs": "-60",
+          "vector": "ones"
+        },
+        {
+          "N": 4,
+          "k": 2,
+          "lhs": "12",
+          "rhs": "-186",
+          "vector": "two_vals"
+        },
+        {
+          "N": 4,
+          "k": 2,
+          "lhs": "32",
+          "rhs": "-16",
+          "vector": "sparse"
+        }
+      ],
+      "tests": 150
+    }
+  },
+  "question": "which recorded symmetric-function identities fail an adversarial weight vector",
+  "total_tests": 1650,
+  "verdict": "instrument sound: the refuted `-000604` form fails and every other identity holds",
+  "weight_vectors": [
+    "ones",
+    "two_vals",
+    "sparse",
+    "arith",
+    "pow2",
+    "random"
+  ],
+  "which_vector_discriminates": {
+    "pair_sq_unordered_NEGATIVE_CONTROL": {
+      "arith": 6,
+      "ones": 6,
+      "pow2": 6,
+      "random": 6,
+      "two_vals": 6
+    },
+    "x1_recorded_NEGATIVE_CONTROL": {
+      "arith": 25,
+      "ones": 25,
+      "pow2": 25,
+      "random": 25,
+      "sparse": 12,
+      "two_vals": 25
+    }
+  }
+}

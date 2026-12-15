@@ -2,6 +2,8 @@ module
 
 public import Mathlib
 
+set_option autoImplicit false
+
 /-!
 # Summing `2 ^ card` over the subsets of a finset
 
@@ -19,9 +21,11 @@ namespace Von
 
 /-- **The general three-state identity.**  Summing `k ^ |t|` over the subsets of `s` gives `(k + 1) ^ |s|`: each element
 of `s` is either in the subset, in its complement, or outside `s`, and the base `k` counts the ways to colour the elements of
-`s \ t` — for `k = 2` this is the classical three-state count `3 ^ |s|`. -/
-public theorem sum_pow_card_powerset {α : Type*} [DecidableEq α] (s : Finset α) (k : ℕ) :
-    (s.powerset.sum fun t => k ^ t.card) = (k + 1) ^ s.card := by
+`s \ t` — for `k = 2` this is the classical three-state count `3 ^ |s|`. 
+Stated over an arbitrary commutative semiring, because the identity is used at `k = X` in `ℕ[X]` (`VON-C-000371`), where it
+is the step of the chain-profile generating function; the `ℕ` case is the specialisation `R = ℕ`. -/
+public theorem sum_pow_card_powerset {α : Type*} [DecidableEq α] {R : Type*} [CommSemiring R]
+    (s : Finset α) (k : R) : (s.powerset.sum fun t => k ^ t.card) = (k + 1) ^ s.card := by
   induction s using Finset.induction with
   | empty => simp
   | insert a s ha ih =>
@@ -52,7 +56,9 @@ public theorem sum_pow_card_powerset {α : Type*} [DecidableEq α] (s : Finset �
 /-- **The three-state identity** (`k = 2`): each element of `s` is in the subset, in the complement, or outside. -/
 public theorem sum_two_pow_card_powerset {α : Type*} [DecidableEq α] (s : Finset α) :
     (s.powerset.sum fun t => 2 ^ t.card) = 3 ^ s.card := by
-  simpa using sum_pow_card_powerset s 2
+  have h := sum_pow_card_powerset (R := ℕ) s 2
+  norm_num at h
+  exact h
 
 /-- **The comparable-pair count.**  Over the power set of `s`, the number of ordered pairs `x ⊆ y` is `3 ^ |s|`: group the
 pairs by their second coordinate, where `y` contributes exactly `2 ^ |y|` choices of `x`, and apply the three-state identity. -/

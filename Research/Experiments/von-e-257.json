@@ -1,0 +1,65 @@
+{
+  "experiment": "von-e-257",
+  "question": "is Newton at k=2 self-inductive on the relaxed domain of non-negative triples?",
+  "parameters": {
+    "seed": 11,
+    "draws_per_n": 200000,
+    "n": [
+      4,
+      5,
+      6,
+      8
+    ]
+  },
+  "result": {
+    "4": {
+      "premise_instances": 63212,
+      "conclusion_failures": 21193,
+      "failure_fraction": 0.3353,
+      "first_counterexample": {
+        "e1": 1,
+        "e2": 49,
+        "e3": 29,
+        "w": 20
+      },
+      "first_counterexample_maclaurin_ok": false
+    },
+    "5": {
+      "premise_instances": 75012,
+      "conclusion_failures": 20263,
+      "failure_fraction": 0.2701,
+      "first_counterexample": {
+        "e1": 5,
+        "e2": 53,
+        "e3": 58,
+        "w": 6
+      },
+      "first_counterexample_maclaurin_ok": false
+    },
+    "6": {
+      "premise_instances": 80023,
+      "conclusion_failures": 19550,
+      "failure_fraction": 0.2443,
+      "first_counterexample": {
+        "e1": 6,
+        "e2": 22,
+        "e3": 38,
+        "w": 6
+      },
+      "first_counterexample_maclaurin_ok": false
+    },
+    "8": {
+      "premise_instances": 84692,
+      "conclusion_failures": 18953,
+      "failure_fraction": 0.2238,
+      "first_counterexample": {
+        "e1": 0,
+        "e2": 44,
+        "e3": 27,
+        "w": 21
+      },
+      "first_counterexample_maclaurin_ok": false
+    }
+  },
+  "verdict": "NOT self-inductive: the (n-1) statement does not imply the n one for arbitrary non-negative triples, so the sum-of-squares identity is necessary and an nlinarith induction cannot close #890"
+}

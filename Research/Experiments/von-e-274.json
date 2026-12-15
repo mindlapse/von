@@ -1,0 +1,28 @@
+{
+  "experiment": "von-e-274",
+  "question": "is Von.sum_pair_prod_sdiff non-vacuous and is the coefficient C(|B|,2)?",
+  "identity": "sum_{P in psc 2 B} P.prod*w * (B\\P).prod*w = C(|B|,2) * B.prod*w",
+  "range": {
+    "n": [
+      2,
+      7
+    ],
+    "subset sizes": [
+      0,
+      7
+    ]
+  },
+  "weights": "w[x] = 3 + 7x + x^2 (deterministic, distinct)",
+  "checks": 252,
+  "failures": [],
+  "nonzero_cases": 219,
+  "zero_cases": 33,
+  "nonzero_sample": {
+    "n": 2,
+    "|B|": 2,
+    "choose2": 1,
+    "value": 33
+  },
+  "verdict": "PASS",
+  "note": "A zero with |B|>=2 is recorded as a failure: the identity should only vanish for |B|<2. That makes the zero count self-policing rather than merely reported."
+}

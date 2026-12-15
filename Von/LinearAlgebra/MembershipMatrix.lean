@@ -9,6 +9,8 @@ public import Von.SetTheory.Membership
 public import Von.SetTheory.CanonicalGraph
 public import Von.LinearAlgebra.WalkMatrix
 
+set_option autoImplicit false
+
 @[expose] public section
 
 /-!

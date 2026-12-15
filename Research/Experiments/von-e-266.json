@@ -1,0 +1,66 @@
+{
+  "experiment": "von-e-266",
+  "question": "are the three x-coefficients of D_k(lam u {x}) the identity itself (twice) plus one linear term?",
+  "N": "n+1",
+  "x0": "D_k(N) -- the identity itself",
+  "x2": "D_k(N) with e_j -> e_{j-1} -- the identity, indices shifted",
+  "x1": "[2k(N-k) - (k+1)(N-k+1)] e_{k-1}e_k - (k+1)(N-k+1) e_{k-2}e_{k+1}",
+  "cases": [
+    {
+      "k": 2,
+      "n": 6,
+      "x0_is_identity_at_N": true,
+      "x1_formula": true,
+      "x2_is_identity_shifted": true,
+      "reconstruction_matches": true,
+      "points": 40
+    },
+    {
+      "k": 3,
+      "n": 6,
+      "x0_is_identity_at_N": true,
+      "x1_formula": true,
+      "x2_is_identity_shifted": true,
+      "reconstruction_matches": true,
+      "points": 40
+    },
+    {
+      "k": 4,
+      "n": 7,
+      "x0_is_identity_at_N": true,
+      "x1_formula": true,
+      "x2_is_identity_shifted": true,
+      "reconstruction_matches": true,
+      "points": 40
+    },
+    {
+      "k": 5,
+      "n": 8,
+      "x0_is_identity_at_N": true,
+      "x1_formula": true,
+      "x2_is_identity_shifted": true,
+      "reconstruction_matches": true,
+      "points": 40
+    },
+    {
+      "k": 6,
+      "n": 9,
+      "x0_is_identity_at_N": true,
+      "x1_formula": true,
+      "x2_is_identity_shifted": true,
+      "reconstruction_matches": true,
+      "points": 40
+    },
+    {
+      "k": 7,
+      "n": 10,
+      "x0_is_identity_at_N": true,
+      "x1_formula": true,
+      "x2_is_identity_shifted": true,
+      "reconstruction_matches": true,
+      "points": 40
+    }
+  ],
+  "consequence": "induction in n discharges x^0 and x^2 by the inductive hypothesis, leaving ONE new condition; reduces #903 from three coupled recursions to one and explains why the identity propagates in n",
+  "verdict": "CONFIRMED k=2..7: two of the three coefficients are the identity itself, so only the linear term is new"
+}

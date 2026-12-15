@@ -69,7 +69,7 @@ import json as _json, pathlib as _pl
 _payload = {}
 for _n in ("best", "E", "D", "DR", "Bl", "size6", "r3", "gap", "tab", "rows", "res"):
     _v = globals().get(_n)
-    if _v is None:
+    if _v is None or callable(_v):
         continue
     try:
         if isinstance(_v, dict):

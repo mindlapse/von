@@ -1,0 +1,18 @@
+{
+  "experiment": "von-e-254",
+  "question": "is e_k/e_{k+1} <= sum_{j<=k} 1/w_j, with equality only at the top rung?",
+  "parameters": {
+    "max_weight": 7,
+    "max_height": 6
+  },
+  "checked": 800660,
+  "violations": 0,
+  "verdict": "holds",
+  "first_violation": null,
+  "equalities": {
+    "top_rung": 137249,
+    "interior": 0,
+    "verdict": "equality only at the top"
+  },
+  "mean_slack": 0.6336171231477528
+}

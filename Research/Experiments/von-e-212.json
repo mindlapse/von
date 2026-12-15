@@ -1,0 +1,74 @@
+{
+ "experiment": "von-e-212",
+ "question": "does the code layer meet (hmono), (hle), (hocc) for the graded characterisation?",
+ "codes_checked": 20000,
+ "hmono_failures": 0,
+ "hmono_first_failures": [],
+ "hle_failures": 0,
+ "hle_first_failures": [],
+ "min_code_of_height": {
+  "0": 0,
+  "1": 1,
+  "2": 2,
+  "3": 4,
+  "4": 16
+ },
+ "reach": [
+  {
+   "n": 10,
+   "max_level_with_rep_at_most_n": 3,
+   "min_code_by_level": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 4,
+    "4": 16
+   }
+  },
+  {
+   "n": 100,
+   "max_level_with_rep_at_most_n": 4,
+   "min_code_by_level": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 4,
+    "4": 16
+   }
+  },
+  {
+   "n": 1000,
+   "max_level_with_rep_at_most_n": 4,
+   "min_code_by_level": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 4,
+    "4": 16
+   }
+  },
+  {
+   "n": 10000,
+   "max_level_with_rep_at_most_n": 4,
+   "min_code_by_level": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 4,
+    "4": 16
+   }
+  },
+  {
+   "n": 20000,
+   "max_level_with_rep_at_most_n": 4,
+   "min_code_by_level": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 4,
+    "4": 16
+   }
+  }
+ ],
+ "note": "hmono and hle hold on every code checked; the smallest code of height k is a tower (0,1,2,4,16,65536,...), so (hocc) inside {0,...,n} fails for every level above log*(n) \u2014 the characterisation therefore reaches only very small rungs on a code fibre."
+}

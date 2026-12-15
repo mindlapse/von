@@ -7,6 +7,8 @@ module
 
 public import Von.SetTheory.HF
 
+set_option autoImplicit false
+
 @[expose] public section
 
 /-!
@@ -54,15 +56,15 @@ namespace Reach
 
 variable {x y z : ZFSet.{u}}
 
-theorem of_mem (hy : y ∈ x) : Reach x y := step refl hy
+public theorem of_mem (hy : y ∈ x) : Reach x y := step refl hy
 
-theorem trans (hxy : Reach x y) (hyz : Reach y z) : Reach x z := by
+public theorem trans (hxy : Reach x y) (hyz : Reach y z) : Reach x z := by
   induction hyz generalizing x with
   | refl => exact hxy
   | step _ hz ih => exact step (ih hxy) hz
 
 /-- Reachable sets are elements of every witness of hereditarily finiteness. -/
-theorem mem_choose (h : HF x) (hy : Reach x y) : y ∈ Classical.choose h := by
+public theorem mem_choose (h : HF x) (hy : Reach x y) : y ∈ Classical.choose h := by
   induction hy with
   | refl => exact (Classical.choose_spec h).1
   | step _ hz ih => exact (Classical.choose_spec h).2 _ ih _ hz
@@ -75,30 +77,30 @@ open Classical
 
 /-- The transitive closure of a hereditarily finite set: the finset of sets reachable from it by a
 descending membership chain. -/
-noncomputable def tc (x : ZFSet.{u}) (h : HF x) : Finset ZFSet.{u} :=
+public noncomputable def tc (x : ZFSet.{u}) (h : HF x) : Finset ZFSet.{u} :=
   (Classical.choose h).filter (fun y => Reach x y)
 
 variable {x y z : ZFSet.{u}}
 
-theorem mem_tc {h : HF x} : y ∈ tc x h ↔ Reach x y := by
+public theorem mem_tc {h : HF x} : y ∈ tc x h ↔ Reach x y := by
   rw [tc, Finset.mem_filter]
   exact ⟨fun hy => hy.2, fun hy => ⟨Reach.mem_choose h hy, hy⟩⟩
 
 /-- The transitive closure does not depend on the witness of hereditarily finiteness. -/
-theorem tc_congr (h h' : HF x) : tc x h = tc x h' := by
+public theorem tc_congr (h h' : HF x) : tc x h = tc x h' := by
   ext y
   simp only [mem_tc]
 
-theorem self_mem_tc (h : HF x) : x ∈ tc x h := mem_tc.mpr Reach.refl
+public theorem self_mem_tc (h : HF x) : x ∈ tc x h := mem_tc.mpr Reach.refl
 
-theorem mem_tc_of_mem (h : HF x) (hy : y ∈ x) : y ∈ tc x h := mem_tc.mpr (Reach.of_mem hy)
+public theorem mem_tc_of_mem (h : HF x) (hy : y ∈ x) : y ∈ tc x h := mem_tc.mpr (Reach.of_mem hy)
 
 /-- The transitive closure is closed under taking elements. -/
-theorem tc_closed (h : HF x) (hy : y ∈ tc x h) (hz : z ∈ y) : z ∈ tc x h :=
+public theorem tc_closed (h : HF x) (hy : y ∈ tc x h) (hz : z ∈ y) : z ∈ tc x h :=
   mem_tc.mpr (Reach.step (mem_tc.mp hy) hz)
 
 /-- Every element of the transitive closure has rank at most that of the root. -/
-theorem rank_le_of_mem_tc (h : HF x) (hy : y ∈ tc x h) : rank y ≤ rank x := by
+public theorem rank_le_of_mem_tc (h : HF x) (hy : y ∈ tc x h) : rank y ≤ rank x := by
   have hr : Reach x y := mem_tc.mp hy
   clear hy
   induction hr with
@@ -106,11 +108,11 @@ theorem rank_le_of_mem_tc (h : HF x) (hy : y ∈ tc x h) : rank y ≤ rank x := 
   | step _ hz ih => exact (rank_lt_of_mem hz).le.trans ih
 
 /-- The elements of `x` all lie in the transitive closure of `x`. -/
-theorem elems_subset_tc (h : HF x) : elems x h ⊆ tc x h := fun _ hy =>
+public theorem elems_subset_tc (h : HF x) : elems x h ⊆ tc x h := fun _ hy =>
   mem_tc_of_mem h ((mem_elems (x := x) (h := h)).mp hy)
 
 /-- Any element of `x` is in the transitive closure of `x`. -/
-theorem mem_tc_of_mem_elems (h : HF x) {w : ZFSet.{u}} (hw : w ∈ elems x h) : w ∈ tc x h :=
+public theorem mem_tc_of_mem_elems (h : HF x) {w : ZFSet.{u}} (hw : w ∈ elems x h) : w ∈ tc x h :=
   elems_subset_tc h hw
 
 end
@@ -121,7 +123,7 @@ end
 A membership chain `x ∋ x₁ ∋ ⋯ ∋ xₙ` of length `n` contributes `n` distinct elements below `x`, and `x`
 itself is in `tc x`, giving `n + 1`.  Distinctness comes from the ranks strictly decreasing along the chain;
 `x` is not in `tc xᵢ` because everything in `tc xᵢ` has rank at most `rank xᵢ < rank x`. -/
-theorem memChain_succ_le_card_tc {x : ZFSet.{u}} (hx : HF x) {n : ℕ}
+public theorem memChain_succ_le_card_tc {x : ZFSet.{u}} (hx : HF x) {n : ℕ}
     (hc : MemChain x n) : n + 1 ≤ (tc x hx).card := by
   induction n generalizing x with
   | zero =>
@@ -146,7 +148,7 @@ theorem memChain_succ_le_card_tc {x : ZFSet.{u}} (hx : HF x) {n : ℕ}
     omega
 
 /-- The same with the rank as the parameter. -/
-theorem rank_succ_le_card_tc {x : ZFSet.{u}} (hx : HF x) {r : ℕ}
+public theorem rank_succ_le_card_tc {x : ZFSet.{u}} (hx : HF x) {r : ℕ}
     (hr : ZFSet.rank x = (r : Ordinal.{u})) : r + 1 ≤ (tc x hx).card := by
   have hc : MemChain x r := (memChain_iff x r).mpr (le_of_eq hr.symm)
   exact memChain_succ_le_card_tc hx hc
@@ -154,7 +156,7 @@ theorem rank_succ_le_card_tc {x : ZFSet.{u}} (hx : HF x) {r : ℕ}
 /-- **Reachability is monotone away from the root.**  If `x ⊆ y`, then everything reachable from `x` other
 than `x` itself is reachable from `y`: the first step of any nonempty chain lands inside `x`, hence inside
 `y`. -/
-theorem Reach.mono_of_ne {x y : ZFSet.{u}} (hxy : x ⊆ y) :
+public theorem Reach.mono_of_ne {x y : ZFSet.{u}} (hxy : x ⊆ y) :
     ∀ {v : ZFSet.{u}}, Reach x v → v ≠ x → Reach y v := by
   intro v hv
   induction hv with
@@ -167,7 +169,7 @@ theorem Reach.mono_of_ne {x y : ZFSet.{u}} (hxy : x ⊆ y) :
     · exact Reach.step (ih hwx) hz
 
 /-- **Everything in the transitive closure of a hereditarily finite set is hereditarily finite.** -/
-theorem HF.of_mem_tc {x : ZFSet.{u}} (h : HF x) {v : ZFSet.{u}} (hv : v ∈ tc x h) : HF v := by
+public theorem HF.of_mem_tc {x : ZFSet.{u}} (h : HF x) {v : ZFSet.{u}} (hv : v ∈ tc x h) : HF v := by
   have hr : Reach x v := mem_tc.mp hv
   clear hv
   induction hr with
@@ -175,7 +177,7 @@ theorem HF.of_mem_tc {x : ZFSet.{u}} (h : HF x) {v : ZFSet.{u}} (hv : v ∈ tc x
   | step hw hz ih => exact ih.mem hz
 
 /-- **The edge count**: the number of membership edges of `x`, summed over its whole closure. -/
-noncomputable def edgeCount (x : ZFSet.{u}) (h : ZFSet.HF x) : ℕ :=
+public noncomputable def edgeCount (x : ZFSet.{u}) (h : ZFSet.HF x) : ℕ :=
   Finset.sum (ZFSet.tc x h).attach
     (fun v : {v // v ∈ ZFSet.tc x h} => (ZFSet.elems v.1 (ZFSet.HF.of_mem_tc h v.2)).card)
 
@@ -184,26 +186,26 @@ noncomputable def edgeCount (x : ZFSet.{u}) (h : ZFSet.HF x) : ℕ :=
 `elems` needs a proof of `HF v`, which makes sums over closures *dependently typed*: the index type of
 `edgeCount`'s sum is `{v // v ∈ tc x h}`, so two closures cannot be compared term by term.  This totalisation removes
 the dependency: `setCard` is a plain function `ZFSet → ℕ`, and on HF sets it agrees with `elems.card`. -/
-noncomputable def setCard (v : ZFSet.{u}) : ℕ := by
+public noncomputable def setCard (v : ZFSet.{u}) : ℕ := by
   classical
   exact if h : HF v then (ZFSet.elems v h).card else 0
 
 /-- `setCard` agrees with the cardinality of the element set on hereditarily finite sets. -/
-theorem setCard_eq {v : ZFSet.{u}} (hv : HF v) : setCard v = (ZFSet.elems v hv).card := by
+public theorem setCard_eq {v : ZFSet.{u}} (hv : HF v) : setCard v = (ZFSet.elems v hv).card := by
   simp only [setCard]
   split
   · next h => exact congrArg Finset.card (congrArg (ZFSet.elems v) (Subsingleton.elim _ _))
   · next h => exact absurd hv h
 
 /-- **The edge count as a sum over the closure.** -/
-theorem edgeCount_eq_sum_setCard (x : ZFSet.{u}) (h : ZFSet.HF x) :
+public theorem edgeCount_eq_sum_setCard (x : ZFSet.{u}) (h : ZFSet.HF x) :
     edgeCount x h = ∑ v ∈ tc x h, setCard v := by
   rw [edgeCount, ← Finset.sum_attach (f := setCard)]
   exact Finset.sum_congr rfl fun v _ => (setCard_eq (HF.of_mem_tc h v.2)).symm
 
 /-- **Membership form of "inserting an element"**: no `Finset` insert in the type, so no `DecidableEq` instance is needed
 where this lemma is stated. -/
-theorem mem_elems_insert {a s : ZFSet.{u}} (hs : HF s) (h : HF (insert a s)) {z : ZFSet.{u}} :
+public theorem mem_elems_insert {a s : ZFSet.{u}} (hs : HF s) (h : HF (insert a s)) {z : ZFSet.{u}} :
     z ∈ elems (insert a s) h ↔ z = a ∨ z ∈ elems s hs := by
   rw [mem_elems, mem_insert_iff, mem_elems]
 

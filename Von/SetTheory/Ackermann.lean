@@ -9,6 +9,8 @@ public import Von.SetTheory.HF
 public import Mathlib.Combinatorics.Colex
 public import Mathlib.Data.Nat.Bitwise
 
+set_option autoImplicit false
+
 @[expose] public section
 
 /-!
@@ -48,6 +50,7 @@ namespace Von
 open Classical
 
 variable {x y : ZFSet.{u}}
+variable {S T : ZFSet.{u}}
 
 /-- **The Ackermann encoding.**  `enc x = ∑_{y ∈ x} 2 ^ enc y`.  Built by well-founded recursion on
 membership; the finiteness witness is needed to enumerate the elements. -/
@@ -61,7 +64,7 @@ theorem enc_eq (hx : ZFSet.HF x) :
   rw [enc, WellFounded.fix_eq]
 
 /-- The empty set has code zero. -/
-theorem enc_empty : enc (∅ : ZFSet.{u}) hf_empty = 0 := by
+theorem enc_empty : enc (∅ : ZFSet.{u}) ZFSet.hf_empty = 0 := by
   rw [enc_eq]
   refine Finset.sum_eq_zero fun p _ => ?_
   exact absurd (ZFSet.mem_elems.mp p.2) (by simp)
@@ -242,6 +245,7 @@ theorem enc_ofFinset (s : Finset ZFSet.{u}) (h : ZFSet.HF (ZFSet.ofFinset s)) :
   rw [enc_eq_sum, elems_ofFinset]
 
 /-- **The encoding is a left inverse of the decoding.** -/
+@[simp]
 theorem enc_decAux (n : ℕ) : enc (decAux n).1 (decAux n).2 = n := by
   induction n using Nat.strong_induction_on with
   | _ n ih =>
@@ -295,11 +299,6 @@ noncomputable def ackermannEquiv : ℕ ≃ {x : ZFSet.{u} // ZFSet.HF x} where
 @[simp]
 theorem ackermannEquiv_symm_apply (x : {x : ZFSet.{u} // ZFSet.HF x}) :
     ackermannEquiv.symm x = enc x.1 x.2 := rfl
-
-/-- The encoding of the decoded number is that number. -/
-@[simp]
-theorem enc_decAux_apply (n : ℕ) : enc (decAux n).1 (decAux n).2 = n := enc_decAux n
-
 
 /-- Sanity check on the inverse: the code `0` decodes to the empty set. -/
 theorem decAux_zero : (decAux 0).1 = (∅ : ZFSet.{u}) := by

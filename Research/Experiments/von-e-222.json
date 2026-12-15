@@ -1,0 +1,76 @@
+{
+  "blocks": {
+    "1": {
+      "M": 1,
+      "N": 2,
+      "deficit1_below_M": 0,
+      "layer1_halfbit_exact": true,
+      "layer1_halfbit_predicted": 0,
+      "layer1_omittedWeight": 0,
+      "layer2_child_omitted": 0,
+      "layer2_halfbit_exact": true,
+      "layer2_halfbit_predicted": 0,
+      "layers_sum_to_total": true,
+      "sum_deficit2": 0,
+      "sum_omitted_below_M": 0,
+      "sum_ow1_below_M": 0
+    },
+    "2": {
+      "M": 2,
+      "N": 4,
+      "deficit1_below_M": 0,
+      "layer1_halfbit_exact": true,
+      "layer1_halfbit_predicted": 0,
+      "layer1_omittedWeight": 0,
+      "layer2_child_omitted": 0,
+      "layer2_halfbit_exact": true,
+      "layer2_halfbit_predicted": 0,
+      "layers_sum_to_total": true,
+      "sum_deficit2": 0,
+      "sum_omitted_below_M": 0,
+      "sum_ow1_below_M": 0
+    },
+    "3": {
+      "M": 4,
+      "N": 16,
+      "deficit1_below_M": 1,
+      "layer1_halfbit_exact": false,
+      "layer1_halfbit_predicted": 0,
+      "layer1_omittedWeight": 22,
+      "layer2_child_omitted": 8,
+      "layer2_halfbit_exact": true,
+      "layer2_halfbit_predicted": 8,
+      "layers_sum_to_total": true,
+      "sum_deficit2": 30,
+      "sum_omitted_below_M": 1,
+      "sum_ow1_below_M": 0
+    },
+    "4": {
+      "M": 16,
+      "N": 65536,
+      "deficit1_below_M": 21,
+      "layer1_halfbit_exact": false,
+      "layer1_halfbit_predicted": 720896,
+      "layer1_omittedWeight": 1735918,
+      "layer2_child_omitted": 688128,
+      "layer2_halfbit_exact": true,
+      "layer2_halfbit_predicted": 688128,
+      "layers_sum_to_total": true,
+      "sum_deficit2": 2424046,
+      "sum_omitted_below_M": 21,
+      "sum_ow1_below_M": 22
+    }
+  },
+  "closed_form_000444_cross_check": true,
+  "max_height": 5,
+  "nmax": 65536,
+  "q1_checks": 301,
+  "q1_failures": [],
+  "verdict": {
+    "closed_forms_match_direct": true,
+    "layer1_is_halfbit_law": false,
+    "layer2_is_halfbit_law": true,
+    "layers_sum_to_deficit2": true,
+    "note": "Q1 checks this implementation against a direct count; Q2-Q5 are the measurements."
+  }
+}

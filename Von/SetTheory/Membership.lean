@@ -10,6 +10,8 @@ public import Von.SetTheory.TransitiveClosure
 public import Von.GraphTheory.Digraph
 public import Mathlib.Logic.Relation
 
+set_option autoImplicit false
+
 @[expose] public section
 
 /-!

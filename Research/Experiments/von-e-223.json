@@ -1,0 +1,276 @@
+{
+  "blocks": {
+    "1": {
+      "block_size": 2,
+      "peak_over_r_leq_h": {
+        "rung": 1,
+        "share": 0.0
+      },
+      "rows": [
+        {
+          "census": 2,
+          "deficit": 0,
+          "rung": 0,
+          "share": 0.0
+        },
+        {
+          "census": 1,
+          "deficit": 0,
+          "rung": 1,
+          "share": 0.0
+        },
+        {
+          "census": 0,
+          "deficit": 0,
+          "rung": 2,
+          "share": null
+        },
+        {
+          "census": 0,
+          "deficit": 0,
+          "rung": 3,
+          "share": null
+        },
+        {
+          "census": 0,
+          "deficit": 0,
+          "rung": 4,
+          "share": null
+        },
+        {
+          "census": 0,
+          "deficit": 0,
+          "rung": 5,
+          "share": null
+        },
+        {
+          "census": 0,
+          "deficit": 0,
+          "rung": 6,
+          "share": null
+        },
+        {
+          "census": 0,
+          "deficit": 0,
+          "rung": 7,
+          "share": null
+        }
+      ],
+      "rung1_share": 0.0,
+      "rungs": [
+        1
+      ],
+      "share_equals_one_from": 2,
+      "share_monotone_in_rung": true,
+      "total_from_h_plus_one": true
+    },
+    "2": {
+      "block_size": 4,
+      "peak_over_r_leq_h": {
+        "rung": 1,
+        "share": 0.2
+      },
+      "rows": [
+        {
+          "census": 4,
+          "deficit": 0,
+          "rung": 0,
+          "share": 0.0
+        },
+        {
+          "census": 5,
+          "deficit": 1,
+          "rung": 1,
+          "share": 0.2
+        },
+        {
+          "census": 2,
+          "deficit": 0,
+          "rung": 2,
+          "share": 0.0
+        },
+        {
+          "census": 0,
+          "deficit": 0,
+          "rung": 3,
+          "share": null
+        },
+        {
+          "census": 0,
+          "deficit": 0,
+          "rung": 4,
+          "share": null
+        },
+        {
+          "census": 0,
+          "deficit": 0,
+          "rung": 5,
+          "share": null
+        },
+        {
+          "census": 0,
+          "deficit": 0,
+          "rung": 6,
+          "share": null
+        },
+        {
+          "census": 0,
+          "deficit": 0,
+          "rung": 7,
+          "share": null
+        }
+      ],
+      "rung1_share": 0.2,
+      "rungs": [
+        1,
+        2
+      ],
+      "share_equals_one_from": 3,
+      "share_monotone_in_rung": false,
+      "total_from_h_plus_one": true
+    },
+    "3": {
+      "block_size": 16,
+      "peak_over_r_leq_h": {
+        "rung": 2,
+        "share": 0.4838709677419355
+      },
+      "rows": [
+        {
+          "census": 16,
+          "deficit": 0,
+          "rung": 0,
+          "share": 0.0
+        },
+        {
+          "census": 53,
+          "deficit": 21,
+          "rung": 1,
+          "share": 0.39622641509433965
+        },
+        {
+          "census": 62,
+          "deficit": 30,
+          "rung": 2,
+          "share": 0.4838709677419355
+        },
+        {
+          "census": 24,
+          "deficit": 8,
+          "rung": 3,
+          "share": 0.3333333333333333
+        },
+        {
+          "census": 0,
+          "deficit": 0,
+          "rung": 4,
+          "share": null
+        },
+        {
+          "census": 0,
+          "deficit": 0,
+          "rung": 5,
+          "share": null
+        },
+        {
+          "census": 0,
+          "deficit": 0,
+          "rung": 6,
+          "share": null
+        },
+        {
+          "census": 0,
+          "deficit": 0,
+          "rung": 7,
+          "share": null
+        }
+      ],
+      "rung1_share": 0.39622641509433965,
+      "rungs": [
+        1,
+        2,
+        3
+      ],
+      "share_equals_one_from": 4,
+      "share_monotone_in_rung": false,
+      "total_from_h_plus_one": true
+    },
+    "4": {
+      "block_size": 65536,
+      "peak_over_r_leq_h": {
+        "rung": 3,
+        "share": 0.7418739894797581
+      },
+      "rows": [
+        {
+          "census": 65536,
+          "deficit": 0,
+          "rung": 0,
+          "share": 0.0
+        },
+        {
+          "census": 1048373,
+          "deficit": 524085,
+          "rung": 1,
+          "share": 0.49990318331357253
+        },
+        {
+          "census": 3472622,
+          "deficit": 2424046,
+          "rung": 2,
+          "share": 0.6980448779049375
+        },
+        {
+          "census": 4062264,
+          "deficit": 3013688,
+          "rung": 3,
+          "share": 0.7418739894797581
+        },
+        {
+          "census": 1572480,
+          "deficit": 1048192,
+          "rung": 4,
+          "share": 0.6665852665852666
+        },
+        {
+          "census": 0,
+          "deficit": 0,
+          "rung": 5,
+          "share": null
+        },
+        {
+          "census": 0,
+          "deficit": 0,
+          "rung": 6,
+          "share": null
+        },
+        {
+          "census": 0,
+          "deficit": 0,
+          "rung": 7,
+          "share": null
+        }
+      ],
+      "rung1_share": 0.49990318331357253,
+      "rungs": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "share_equals_one_from": 5,
+      "share_monotone_in_rung": false,
+      "total_from_h_plus_one": true
+    }
+  },
+  "max_height": 5,
+  "nmax": 65536,
+  "verdict": {
+    "deficit_total_from_h_plus_one": true,
+    "note": "Q5 checks VON-C-000466 against this implementation; Q2-Q4 are the empirical content.",
+    "peak_at_h_minus_one": true,
+    "rung1_share_approaches_half": true,
+    "rung1_share_at_most_half": true,
+    "share_monotone_in_rung": false
+  }
+}

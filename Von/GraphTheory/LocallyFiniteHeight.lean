@@ -2,6 +2,8 @@ module
 
 public import Mathlib
 
+set_option autoImplicit false
+
 /-!
 # Heights in locally finite relations
 

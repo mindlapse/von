@@ -1,0 +1,259 @@
+{
+ "experiment": "von-e-217",
+ "question": "is the chain count an elementary symmetric function of the free-level multiplicities?",
+ "formula_corrected": "#chains = sum over s-subsets L of free levels of prod_{h in L} mult(h)",
+ "pairs_checked": 1742,
+ "corrected_mismatches": 0,
+ "corrected_mismatch_examples": [],
+ "old_binomial_wrong": 9,
+ "old_binomial_example": {
+  "profile": [
+   1,
+   1,
+   2,
+   1,
+   1
+  ],
+  "rung": 4,
+  "pairs": [
+   [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ]
+  ],
+  "brute": 2,
+  "binomial": 1
+ },
+ "report": [
+  {
+   "profile": [
+    1,
+    1,
+    2,
+    1,
+    1
+   ],
+   "rung": 1,
+   "chains": 14,
+   "pairs": 91,
+   "corrected_mismatches": 0
+  },
+  {
+   "profile": [
+    1,
+    1,
+    2,
+    1,
+    1
+   ],
+   "rung": 2,
+   "chains": 16,
+   "pairs": 91,
+   "corrected_mismatches": 0
+  },
+  {
+   "profile": [
+    1,
+    1,
+    2,
+    1,
+    1
+   ],
+   "rung": 3,
+   "chains": 9,
+   "pairs": 91,
+   "corrected_mismatches": 0
+  },
+  {
+   "profile": [
+    1,
+    1,
+    2,
+    1,
+    1
+   ],
+   "rung": 4,
+   "chains": 2,
+   "pairs": 91,
+   "corrected_mismatches": 0
+  },
+  {
+   "profile": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "rung": 1,
+   "chains": 19,
+   "pairs": 171,
+   "corrected_mismatches": 0
+  },
+  {
+   "profile": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "rung": 2,
+   "chains": 25,
+   "pairs": 171,
+   "corrected_mismatches": 0
+  },
+  {
+   "profile": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "rung": 3,
+   "chains": 16,
+   "pairs": 171,
+   "corrected_mismatches": 0
+  },
+  {
+   "profile": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "rung": 4,
+   "chains": 4,
+   "pairs": 171,
+   "corrected_mismatches": 0
+  },
+  {
+   "profile": [
+    1,
+    1,
+    3,
+    1
+   ],
+   "rung": 1,
+   "chains": 12,
+   "pairs": 66,
+   "corrected_mismatches": 0
+  },
+  {
+   "profile": [
+    1,
+    1,
+    3,
+    1
+   ],
+   "rung": 2,
+   "chains": 10,
+   "pairs": 66,
+   "corrected_mismatches": 0
+  },
+  {
+   "profile": [
+    1,
+    1,
+    3,
+    1
+   ],
+   "rung": 3,
+   "chains": 3,
+   "pairs": 66,
+   "corrected_mismatches": 0
+  },
+  {
+   "profile": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "rung": 1,
+   "chains": 14,
+   "pairs": 91,
+   "corrected_mismatches": 0
+  },
+  {
+   "profile": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "rung": 2,
+   "chains": 16,
+   "pairs": 91,
+   "corrected_mismatches": 0
+  },
+  {
+   "profile": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "rung": 3,
+   "chains": 9,
+   "pairs": 91,
+   "corrected_mismatches": 0
+  },
+  {
+   "profile": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "rung": 4,
+   "chains": 2,
+   "pairs": 91,
+   "corrected_mismatches": 0
+  },
+  {
+   "profile": [
+    2,
+    2,
+    2
+   ],
+   "rung": 1,
+   "chains": 12,
+   "pairs": 66,
+   "corrected_mismatches": 0
+  },
+  {
+   "profile": [
+    2,
+    2,
+    2
+   ],
+   "rung": 2,
+   "chains": 8,
+   "pairs": 66,
+   "corrected_mismatches": 0
+  }
+ ]
+}

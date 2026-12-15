@@ -1,0 +1,26 @@
+{
+  "experiment": "von-e-255",
+  "question": "does the concavity method that proves Newton at (4,2) generalise to (5,3)?",
+  "parameters": {
+    "seed": 7,
+    "trials_discriminant": 20000,
+    "trials_concavity": 2000
+  },
+  "A_discriminant": {
+    "tested": 20000,
+    "violations": 0,
+    "verdict": "holds",
+    "first_violation": null
+  },
+  "B_concavity": {
+    "ranges_scanned": 2000,
+    "not_concave": 1998,
+    "example": {
+      "a1": 5,
+      "a3": 32,
+      "a4": 3,
+      "a2_from": 19
+    },
+    "verdict": "does NOT generalise \u2014 the (4,2) method is an accident of the small case"
+  }
+}

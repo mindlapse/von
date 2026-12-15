@@ -1,0 +1,119 @@
+{
+  "claims": {
+    "strict_super_increasing_implies_peak_at_h_minus_1": true,
+    "nonstrict_can_still_peak_at_top": true,
+    "nonstrict_never_peaks_at_top": false
+  },
+  "populations": {
+    "strict_exhaustive_w_le_24": [
+      {
+        "h": 3,
+        "families": 231,
+        "peak_not_at_h_minus_1": null
+      },
+      {
+        "h": 4,
+        "families": 525,
+        "peak_not_at_h_minus_1": null
+      },
+      {
+        "h": 5,
+        "families": 118,
+        "peak_not_at_h_minus_1": null
+      },
+      {
+        "h": 6,
+        "families": 0,
+        "peak_not_at_h_minus_1": null
+      }
+    ],
+    "nonstrict_exhaustive_w_le_24": [
+      {
+        "h": 3,
+        "families": 23,
+        "with_peak_at_h_minus_1": 23,
+        "example_peak_at_top": [
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "h": 4,
+        "families": 231,
+        "with_peak_at_h_minus_1": 231,
+        "example_peak_at_top": [
+          1,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "h": 5,
+        "families": 525,
+        "with_peak_at_h_minus_1": 518,
+        "example_peak_at_top": [
+          1,
+          1,
+          2,
+          4,
+          15
+        ]
+      },
+      {
+        "h": 6,
+        "families": 118,
+        "with_peak_at_h_minus_1": 46,
+        "example_peak_at_top": [
+          1,
+          1,
+          2,
+          5,
+          14,
+          23
+        ]
+      }
+    ],
+    "strict_random_deep": [
+      {
+        "h": 7,
+        "families": 400,
+        "seed": 20261214,
+        "peak_not_at_h_minus_1": null
+      },
+      {
+        "h": 8,
+        "families": 400,
+        "seed": 20261214,
+        "peak_not_at_h_minus_1": null
+      },
+      {
+        "h": 9,
+        "families": 400,
+        "seed": 20261214,
+        "peak_not_at_h_minus_1": null
+      },
+      {
+        "h": 10,
+        "families": 400,
+        "seed": 20261214,
+        "peak_not_at_h_minus_1": null
+      }
+    ]
+  },
+  "notes": [
+    "Strict super-increasingness over integers is a strong condition: each weight exceeds the sum of all earlier ones, so the family is dominated by its last term. The question is whether that alone locates the peak, or whether the ladder's much faster tower growth is genuinely needed.",
+    "The non-strict population is not merely a converse test: `refW = (1,1,2,4,8)` is in it, and `VON-C-000495` already shows its peak at `h-2`. A population count of families that still peak at `h-1` is the honest way to see whether equality is what breaks it or whether something else does.",
+    "`von-e-242` swept `c` upward rather than sampling; this experiment instead exhausts the small lengths, because a law about all families cannot be established by one parametrised shape."
+  ],
+  "witnesses": {
+    "strict_unsatisfiable_under_cap": [
+      {
+        "h": 6,
+        "families": 0,
+        "peak_not_at_h_minus_1": null
+      }
+    ]
+  }
+}

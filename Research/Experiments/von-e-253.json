@@ -1,0 +1,65 @@
+{
+  "experiment": "von-e-253",
+  "question": "what hypothesis does Newton's induction step need?",
+  "parameters": {
+    "trials_per_seed": 20000,
+    "weight_bounds": [
+      3,
+      12,
+      60
+    ],
+    "seed": 5
+  },
+  "A_unrestricted": {
+    "tested": 7162,
+    "failures": 712,
+    "verdict": "FALSE without positivity",
+    "counterexample": {
+      "a": [
+        3,
+        2,
+        0,
+        0,
+        3,
+        0
+      ],
+      "x": 1,
+      "m": 5
+    }
+  },
+  "B_strictly_positive": {
+    "tested": 2688,
+    "failures": 0,
+    "verdict": "holds"
+  },
+  "per_bound": {
+    "unrestricted": {
+      "3": {
+        "tested": 4326,
+        "failures": 600
+      },
+      "12": {
+        "tested": 1635,
+        "failures": 110
+      },
+      "60": {
+        "tested": 1201,
+        "failures": 2
+      }
+    },
+    "positive": {
+      "3": {
+        "tested": 636,
+        "failures": 0
+      },
+      "12": {
+        "tested": 964,
+        "failures": 0
+      },
+      "60": {
+        "tested": 1088,
+        "failures": 0
+      }
+    }
+  }
+}

@@ -25,33 +25,84 @@ FAIL = 0.93
 ALLOW: set[frozenset[str]] = set()
 
 DECL = re.compile(r"^(?:@\[[^\]]*\]\s*)*(?:public\s+|private\s+|protected\s+|noncomputable\s+)*"
-                  r"(?:theorem|lemma|def|abbrev)\s+([\w'\u03b1-\u03c9]+)")
+                  r"(theorem|lemma|def|abbrev)\s+([\w'\u03b1-\u03c9]+)")
 
 
-def statements() -> dict[str, tuple[str, str]]:
-    """name -> (statement text, file)."""
-    out: dict[str, tuple[str, str]] = {}
+# How many lines a statement may occupy. Longer ones are marked incomplete rather than silently truncated.
+STMT_LIMIT = 200
+
+
+def cut_stmt(text: str) -> tuple[str, bool]:
+    """The statement before its terminator, and whether a terminator was found.
+
+    The terminator must be at bracket depth 0. Cutting at the first `:=` anywhere is wrong: statements such as
+    `memMatrixTC (x := x) (h := hx) R` use `:=` for named arguments, so `split(":=")` stopped inside them and three
+    different nilpotency theorems in `NilpotencyCode.lean` compared equal on their shared prefix (`VON-C-000480`).
+    """
+    depth = 0
+    for i, ch in enumerate(text):
+        if ch in "([{⟨":
+            depth += 1
+        elif ch in ")]}⟩":
+            depth -= 1
+        elif depth == 0:
+            if text[i:i + 2] == ":=":
+                return text[:i], True
+            if (text[i:i + 2] == "by" and (i == 0 or not (text[i - 1].isalnum() or text[i - 1] in "_'"))
+                    and (i + 2 >= len(text) or not (text[i + 2].isalnum() or text[i + 2] in "_'"))):
+                return text[:i], True
+    return text, False
+
+
+def statements() -> dict[str, tuple[str, str, str, bool]]:
+    """name -> (statement text, file, kind, complete)."""
+    out: dict[str, tuple[str, str, str, bool]] = {}
     for path in sorted(VON.rglob("*.lean")):
         lines = path.read_text(encoding="utf-8").splitlines()
         for i, line in enumerate(lines):
             m = DECL.match(line)
             if not m:
                 continue
-            name = m.group(1)
-            # accumulate until the proof starts
-            chunk = [line]
-            j = i
-            while ":=" not in "\n".join(chunk) and "by" not in chunk[-1] and j + 1 < len(lines) and j - i < 25:
-                j += 1
+            kind, name = m.group(1), m.group(2)
+            text, complete = "", False
+            chunk: list[str] = []
+            for j in range(i, min(i + STMT_LIMIT, len(lines))):
                 chunk.append(lines[j])
-            text = "\n".join(chunk).split(":=")[0]
+                text, complete = cut_stmt("\n".join(chunk))
+                if complete:
+                    break
             text = re.sub(r"--.*", "", text)
-            out.setdefault(name, (text, str(path.relative_to(ROOT))))
+            out.setdefault(name, (text, str(path.relative_to(ROOT)), kind, complete))
     return out
 
 
 def toks(text: str) -> list[str]:
     return [t for t in re.split(r"[^A-Za-z0-9_\u03b1-\u03c9']+", text.lower()) if t and len(t) > 1]
+
+
+def signature(text: str, name: str) -> str:
+    """Exact-duplicate signature: the statement with its own name erased and binders alpha-normalised.
+
+    Why this exists (`VON-C-000480`): the Jaccard check below could not see the library's exact duplicates, because
+    every declaration's own name is a token in its own statement — a long distinctive name dilutes Jaccard to about 0.7,
+    below WARN. `sum_kids_two_pow` and `kids_sum_two_pow` are the same theorem and were never reported. Erasing the
+    name and alpha-renaming single-letter binders by first occurrence makes identical statements collide exactly, while
+    `mem_kids_two_pow_add_two_pow_left`/`_right` stay distinct (their binders are in different positions).
+
+    Applied to `theorem`/`lemma` only: for a `def` the type is not the statement, so two defs sharing a type
+    (`def f (_ : ℕ) : ℕ`) are not duplicates, and including them made the check useless (7 false positives per real one).
+    """
+    t = " ".join(text.replace(name, "_NAME_").split()).lower()
+    seen: dict[str, str] = {}
+
+    def rep(m: re.Match[str]) -> str:
+        w = m.group(0)
+        if w not in seen:
+            seen[w] = f"_v{len(seen)}"
+        return seen[w]
+
+    return re.sub(r"(?<![A-Za-z0-9_'])[a-z](?![A-Za-z0-9_'])", rep, t)
+
 
 
 def subject(text: str) -> list[str]:
@@ -80,11 +131,11 @@ def subject(text: str) -> list[str]:
 
 def main() -> int:
     decls = statements()
-    items = [(name, toks(txt), path) for name, (txt, path) in decls.items()]
+    items = [(name, toks(txt), path) for name, (txt, path, _k, _c) in decls.items()]
     warns: list[str] = []
     fails: list[str] = []
     # same-subject pairs: identical conclusion subject, different full statement -> a rediscovery risk
-    subs = [(name, set(subject(txt)), path) for name, (txt, path) in decls.items()]
+    subs = [(name, set(subject(txt)), path) for name, (txt, path, _k, _c) in decls.items()]
     for (n1, s1, p1), (n2, s2, p2) in combinations(subs, 2):
         if len(s1) < 2 or s1 != s2:
             continue
@@ -108,12 +159,22 @@ def main() -> int:
             continue
         msg = f"{j:.2f}  {n1} ({p1})  ~  {n2} ({p2})"
         (fails if j >= FAIL else warns).append(msg)
+    # exact-statement duplicates among theorems and lemmas only (see `signature`)
+    groups: dict[str, list[str]] = {}
+    for name, (txt, path, kind, complete) in decls.items():
+        if kind not in ("theorem", "lemma") or not complete:
+            continue
+        groups.setdefault(signature(txt, name), []).append(f"{name} ({path})")
+    exact = [sorted(v) for v in groups.values() if len(v) > 1]
+    for group in sorted(exact, key=len, reverse=True):
+        print(f"EXACT {'  =  '.join(group)}")
     for w in sorted(warns, reverse=True)[:15]:
         print(f"WARN  {w}")
     for f in sorted(fails, reverse=True)[:15]:
         print(f"FAIL  {f}")
-    print(f"{len(decls)} declarations compared; {len(warns)} near-duplicate statements, {len(fails)} strong")
-    return 1 if fails else 0
+    print(f"{len(decls)} declarations compared; {len(exact)} groups of exactly-duplicate theorem statements, "
+          f"{len(warns)} near-duplicate statements, {len(fails)} strong")
+    return 1 if (fails or exact) else 0
 
 
 if __name__ == "__main__":

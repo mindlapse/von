@@ -1,0 +1,35 @@
+{
+  "claims": {
+    "zero_le_p_minus_q_le_m_always": true,
+    "bound_is_attained_typically": true
+  },
+  "witnesses": {
+    "deletions_tested": 52093,
+    "p_minus_q_by_m": {
+      "1": {
+        "0": 548,
+        "1": 14027
+      },
+      "2": {
+        "1": 1052,
+        "2": 13948
+      },
+      "3": {
+        "2": 1359,
+        "3": 11091
+      },
+      "4": {
+        "2": 1,
+        "3": 1391,
+        "4": 8676
+      }
+    },
+    "violations": []
+  },
+  "notes": [
+    "`p - q` lands in `{m-1, m}` almost always, and never leaves `[0, m]`. So the bound is not merely satisfied: it is attained, which means the m-fold statement is sharp rather than slack.",
+    "Deleting an index cannot raise the peak (p - q >= 0 throughout): a sub-family's peak is never above the larger family's. That direction is VON-C-000519's `esymmFin_rise_mono` -- rising runs survive adding weights.",
+    "At m=4 there is a single case with p - q = 2, two rungs below the bound. So the exact distribution is not confined to {m-1, m}; only the range [0, m] is. The notes must not overstate the tighter pattern.",
+    "All arithmetic is exact integer arithmetic on elementary symmetric functions by the Pascal recursion; lengths to 10, values to 50, at most four deletions per family."
+  ]
+}

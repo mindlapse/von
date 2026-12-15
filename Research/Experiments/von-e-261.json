@@ -1,0 +1,162 @@
+{
+  "experiment": "von-e-261",
+  "decisive_k6": {
+    "k": 6,
+    "n": 12,
+    "free_index_counts": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "solved_coefficients": [
+      "1",
+      "1",
+      "2",
+      "5",
+      "14",
+      "42"
+    ],
+    "catalan_prediction": [
+      1,
+      1,
+      2,
+      5,
+      14,
+      42
+    ],
+    "bell_prediction": [
+      1,
+      1,
+      2,
+      5,
+      15,
+      52
+    ],
+    "matches_catalan": true,
+    "matches_bell": false
+  },
+  "beyond_k6": {
+    "k": 7,
+    "n": 14,
+    "free_index_counts": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "catalan_coefficients": [
+      1,
+      1,
+      2,
+      5,
+      14,
+      42,
+      132
+    ],
+    "points": 3,
+    "mismatches": 0,
+    "kind": "assumed coefficients (not solved) \u2014 a pattern check, weaker than the k=6 solve"
+  },
+  "claim": "Newton at k is a Catalan-weighted sum of squares over k families",
+  "newton_at_k": "k(n-k)e_k^2 >= (k+1)(n-k+1)e_{k-1}e_{k+1}",
+  "formula": "D_k = sum_{j=k-1}^{2k-2} Catalan(j-k+1) * F_j",
+  "families": "F_j sums over |S|=j, with 2(k-1)-j indices squared and the rest linear, times P_S",
+  "coefficients_so_far": {
+    "k=2": [
+      1,
+      1
+    ],
+    "k=3": [
+      1,
+      1,
+      2
+    ],
+    "k=4": [
+      1,
+      1,
+      2,
+      5
+    ],
+    "k=5": [
+      1,
+      1,
+      2,
+      5,
+      14
+    ]
+  },
+  "catalan": [
+    1,
+    1,
+    2,
+    5,
+    14
+  ],
+  "parameters": {
+    "seed": 4,
+    "points_per_k": 8
+  },
+  "result": {
+    "3": {
+      "n": 7,
+      "free_index_counts": [
+        2,
+        3,
+        4
+      ],
+      "catalan_coefficients": [
+        1,
+        1,
+        2
+      ],
+      "points": 8,
+      "mismatches": 0,
+      "verification_level": "symbolic (von-e-260) + numeric"
+    },
+    "4": {
+      "n": 8,
+      "free_index_counts": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "catalan_coefficients": [
+        1,
+        1,
+        2,
+        5
+      ],
+      "points": 8,
+      "mismatches": 0,
+      "verification_level": "symbolic solve at n=8 + numeric"
+    },
+    "5": {
+      "n": 10,
+      "free_index_counts": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "catalan_coefficients": [
+        1,
+        1,
+        2,
+        5,
+        14
+      ],
+      "points": 8,
+      "mismatches": 0,
+      "verification_level": "numeric only"
+    }
+  },
+  "verdict": "the Catalan-weighted decomposition matches Newton at k=3,4,5,6 exactly, and k=2 is the same formula (coefficients Catalan(0..1)); the decisive k=6 solve gives (1,1,2,5,14,42) = Catalan, refuting Bell (1,1,2,5,15,52); the general-k statement is CONJECTURAL \u2014 verified k=2..6, proved in Lean only at k=2"
+}

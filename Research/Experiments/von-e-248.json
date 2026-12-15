@@ -1,0 +1,126 @@
+{
+ "max_weight": 8,
+ "lengths": [
+  2,
+  3,
+  4,
+  5
+ ],
+ "indices": [
+  1,
+  2
+ ],
+ "cells": [
+  {
+   "h": 2,
+   "k": 1,
+   "families": 64,
+   "equality": 8,
+   "violations": 0,
+   "min_ratio": "1",
+   "min_ratio_family": [
+    1,
+    1
+   ]
+  },
+  {
+   "h": 2,
+   "k": 2,
+   "families": 0,
+   "equality": 0,
+   "violations": 0,
+   "min_ratio": null,
+   "min_ratio_family": null
+  },
+  {
+   "h": 3,
+   "k": 1,
+   "families": 512,
+   "equality": 8,
+   "violations": 0,
+   "min_ratio": "1",
+   "min_ratio_family": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "h": 3,
+   "k": 2,
+   "families": 512,
+   "equality": 8,
+   "violations": 0,
+   "min_ratio": "1",
+   "min_ratio_family": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "h": 4,
+   "k": 1,
+   "families": 4096,
+   "equality": 8,
+   "violations": 0,
+   "min_ratio": "1",
+   "min_ratio_family": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "h": 4,
+   "k": 2,
+   "families": 4096,
+   "equality": 8,
+   "violations": 0,
+   "min_ratio": "1",
+   "min_ratio_family": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "h": 5,
+   "k": 1,
+   "families": 32768,
+   "equality": 8,
+   "violations": 0,
+   "min_ratio": "1",
+   "min_ratio_family": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "h": 5,
+   "k": 2,
+   "families": 32768,
+   "equality": 8,
+   "violations": 0,
+   "min_ratio": "1",
+   "min_ratio_family": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "total_families": 74816,
+ "total_equality": 56,
+ "total_violations": 0,
+ "nonuniform_equality": [],
+ "nonuniform_equality_count": 0,
+ "verdict": "holds everywhere; equality iff uniform"
+}

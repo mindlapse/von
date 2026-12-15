@@ -1,0 +1,269 @@
+{
+ "experiment": "von-e-215",
+ "question": "when two omitted edges share a chain: is disjointness of level interiors necessary?",
+ "totals": {
+  "realised": 135376,
+  "realised_but_overlap": 0,
+  "geo_but_not_realised": 450368
+ },
+ "report": [
+  {
+   "profile": [
+    1,
+    1,
+    2,
+    1,
+    1
+   ],
+   "rung": 1,
+   "families": 768,
+   "identity_holds": 768,
+   "realised": 0,
+   "realised_but_overlap": 0,
+   "geo_but_not_realised": 1280
+  },
+  {
+   "profile": [
+    1,
+    1,
+    2,
+    1,
+    1
+   ],
+   "rung": 2,
+   "families": 768,
+   "identity_holds": 768,
+   "realised": 640,
+   "realised_but_overlap": 0,
+   "geo_but_not_realised": 640
+  },
+  {
+   "profile": [
+    1,
+    1,
+    2,
+    1,
+    1
+   ],
+   "rung": 3,
+   "families": 768,
+   "identity_holds": 768,
+   "realised": 256,
+   "realised_but_overlap": 0,
+   "geo_but_not_realised": 1024
+  },
+  {
+   "profile": [
+    1,
+    1,
+    2,
+    1,
+    1
+   ],
+   "rung": 4,
+   "families": 768,
+   "identity_holds": 768,
+   "realised": 0,
+   "realised_but_overlap": 0,
+   "geo_but_not_realised": 1280
+  },
+  {
+   "profile": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "rung": 1,
+   "families": 27648,
+   "identity_holds": 27648,
+   "realised": 0,
+   "realised_but_overlap": 0,
+   "geo_but_not_realised": 144384
+  },
+  {
+   "profile": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "rung": 2,
+   "families": 27648,
+   "identity_holds": 27648,
+   "realised": 62976,
+   "realised_but_overlap": 0,
+   "geo_but_not_realised": 81408
+  },
+  {
+   "profile": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "rung": 3,
+   "families": 27648,
+   "identity_holds": 27648,
+   "realised": 58368,
+   "realised_but_overlap": 0,
+   "geo_but_not_realised": 86016
+  },
+  {
+   "profile": [
+    1,
+    1,
+    2,
+    2,
+    1
+   ],
+   "rung": 4,
+   "families": 27648,
+   "identity_holds": 27648,
+   "realised": 12288,
+   "realised_but_overlap": 0,
+   "geo_but_not_realised": 132096
+  },
+  {
+   "profile": [
+    1,
+    1,
+    3,
+    1
+   ],
+   "rung": 1,
+   "families": 224,
+   "identity_holds": 224,
+   "realised": 0,
+   "realised_but_overlap": 0,
+   "geo_but_not_realised": 432
+  },
+  {
+   "profile": [
+    1,
+    1,
+    3,
+    1
+   ],
+   "rung": 2,
+   "families": 224,
+   "identity_holds": 224,
+   "realised": 144,
+   "realised_but_overlap": 0,
+   "geo_but_not_realised": 288
+  },
+  {
+   "profile": [
+    1,
+    1,
+    3,
+    1
+   ],
+   "rung": 3,
+   "families": 224,
+   "identity_holds": 224,
+   "realised": 0,
+   "realised_but_overlap": 0,
+   "geo_but_not_realised": 432
+  },
+  {
+   "profile": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "rung": 1,
+   "families": 768,
+   "identity_holds": 768,
+   "realised": 0,
+   "realised_but_overlap": 0,
+   "geo_but_not_realised": 448
+  },
+  {
+   "profile": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "rung": 2,
+   "families": 768,
+   "identity_holds": 768,
+   "realised": 448,
+   "realised_but_overlap": 0,
+   "geo_but_not_realised": 0
+  },
+  {
+   "profile": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "rung": 3,
+   "families": 768,
+   "identity_holds": 768,
+   "realised": 256,
+   "realised_but_overlap": 0,
+   "geo_but_not_realised": 192
+  },
+  {
+   "profile": [
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "rung": 4,
+   "families": 768,
+   "identity_holds": 768,
+   "realised": 0,
+   "realised_but_overlap": 0,
+   "geo_but_not_realised": 448
+  }
+ ],
+ "examples": {
+  "realised_but_overlap": null,
+  "geo_but_not_realised": {
+   "profile": [
+    1,
+    1,
+    2,
+    1,
+    1
+   ],
+   "rung": 1,
+   "pairs": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      0
+     ]
+    ],
+    [
+     [
+      2,
+      0
+     ],
+     [
+      4,
+      0
+     ]
+    ]
+   ]
+  }
+ },
+ "reading": "realised_but_overlap counts pairs of omitted edges that DO share a chain while their level intervals overlap in the interior \u2014 the criterion's failures.  geo_but_not_realised counts pairs the geometry permits but no chain realises, i.e. capacity failures, which the criterion deliberately does not model."
+}
